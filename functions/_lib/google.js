@@ -21,7 +21,7 @@ async function getGoogleKeys() {
   const data = await response.json();
   cachedKeys = data.keys || [];
   const cacheControl = response.headers.get("cache-control") || "";
-  const maxAge = Number((cacheControl.match(/max-age=(\\d+)/) || [])[1] || 3600);
+  const maxAge = Number((cacheControl.match(/max-age=(\d+)/) || [])[1] || 3600);
   keysExpiresAt = Date.now() + Math.min(maxAge, 3600) * 1000;
   return cachedKeys;
 }
