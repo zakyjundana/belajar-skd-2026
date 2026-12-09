@@ -14,6 +14,20 @@ async function sendEmail(env, to, subject, html, text) {
     throw new Error("Email delivery is not configured");
   }
 
+  const payload = {
+    from: env.EMAIL_FROM,
+    to: [to],
+    subject,
+    html,
+    text
+  };
+
+  // Replies go to the owner's existing inbox (for example, a personal Gmail).
+  // The sender subdomain does not need a separate mailbox for outbound mail.
+  if (env.EMAIL_REPLY_TO) {
+    payload.reply_to = env.EMAIL_REPLY_TO;
+  }
+
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -21,13 +35,7 @@ async function sendEmail(env, to, subject, html, text) {
       "Content-Type": "application/json",
       "User-Agent": "Belajar-SKD-2026/1.0"
     },
-    body: JSON.stringify({
-      from: env.EMAIL_FROM,
-      to: [to],
-      subject,
-      html,
-      text
-    })
+    body: JSON.stringify(payload)
   });
 
   if (!response.ok) {
