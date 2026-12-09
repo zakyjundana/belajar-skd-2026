@@ -12,7 +12,7 @@ window.SKD_LEGACY_RATIONALES = (window.SKD_LEGACY_RATIONALES || []).concat([
   "Benar. Tidak naik bus berarti jalan tidak licin melalui modus tollens pada premis kedua. Karena hujan akan membuat jalan licin, jalan yang tidak licin berarti hari ini tidak hujan.",
   "Bertentangan dengan rangkaian premis. Jika hujan, jalan licin dan Dodi naik bus, sedangkan diketahui Dodi tidak naik bus.",
   "Tidak konsisten dengan informasi bahwa jalan licin mengakibatkan Dodi naik bus. Dodi tidak naik bus, sehingga jalan tidak licin.",
-  "Moda perjalanan Dodi setelah tidak naik kereta tidak disebutkan. Premis hanya memberi kemungkinan ojek daring.",
+  "Tidak ada premis yang menyatakan Dodi naik motor. Premis hanya memberi hubungan antara hujan, jalan licin, dan kewajiban naik bus.",
   "Jika jalan licin, Dodi harus naik bus menurut premis. Fakta bahwa ia tidak naik bus menolak kemungkinan jalan licin."
  ]},
  {k:"sil",needle:"Tidak ada atlet yang merokok.",field:"option_explanations",why:[
