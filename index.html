@@ -528,7 +528,9 @@ const qm='<svg viewBox="-40 -40 80 80"><text x="0" y="12" text-anchor="middle" f
 const key=t=>[t.s,((t.r%360)+360)%360,t.f,t.n].join('|');
 function figOpts(ans,muts){const m=new Map([[key(ans),ans]]);for(const f of shuf(muts)){if(m.size>=5)break;const t=f({...ans});m.set(key(t),t)}
  let guard=0;while(m.size<5&&guard++<50){const t={...ans,n:R(0,4),f:R(0,1),r:ans.r+pick([0,90,180,270])};m.set(key(t),t)}
- const o=shuf([...m.values()]);return{o:o.map(tile),a:o.findIndex(x=>key(x)==key(ans))}}
+ const states=shuf([...m.values()]),o=states.map(tile),a=states.findIndex(x=>key(x)==key(ans));
+ const option_explanations=Object.fromEntries(states.map((t,i)=>{const dif=[];if(t.s!==ans.s)dif.push('bentuk');if(((t.r%360)+360)%360!==((ans.r%360)+360)%360)dif.push('arah rotasi');if(t.f!==ans.f)dif.push('arsiran');if(t.n!==ans.n)dif.push('jumlah titik');return[L[i],key(t)===key(ans)?'Benar. Opsi ini sesuai dengan seluruh perubahan bentuk, arah, arsiran, dan jumlah titik pada pola gambar.':'Opsi ini tidak sesuai pada atribut '+dif.join(', ')+'. Periksa atribut tersebut terhadap pola perubahan pada gambar.']}));
+ return{o,a,option_explanations}}
 function gSer(){const s=pick(ASYM),st=pick([45,90,-90,135]),r0=pick([0,45,90]),fm=R(0,1),seq=[];
  for(let i=0;i<5;i++)seq.push({s,r:r0+st*i,f:fm?i%2:1,n:i});
  const ans=seq[4];return{...figOpts(ans,[t=>({...t,r:t.r-st}),t=>({...t,r:t.r+st}),t=>({...t,n:(t.n+1)%5}),t=>({...t,f:1-t.f}),t=>({...t,r:t.r+180}),t=>({...t,n:Math.max(0,t.n-1)})]),
@@ -583,7 +585,7 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
  const ops=it.o.map((o,i)=>{const optionContent=isFig?o:esc(o);let c='opt',mark='';if(sel===i)c+=' sel';
   if(reveal){if(it.tkp){if(it.w[i]==5)c+=' ok'}else if(i===it.a){c+=' ok';mark='<svg class="ico" aria-label="Jawaban benar"><use href="#i-check"/></svg>'}else if(sel===i){c+=' no';mark='<svg class="ico" aria-label="Jawabanmu"><use href="#i-x"/></svg>'}}
   return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
- const sourceNotes=reveal&&it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null;
+ const sourceNotes=reveal?(it.option_explanations||(it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null)):null;
  const optionNotes=sourceNotes&&it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})).filter(x=>x.text):[];
  const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
  return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
@@ -592,7 +594,9 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
 function practiceFeedback(it,sel){
  const tkp=!!it.tkp,score=tkp?Number(it.w[sel]):(sel===it.a?5:0),passed=tkp?score===5:sel===it.a;
  const order=it.optionIndexes||it.o.map((_,i)=>i);
- const notes=it.raw?(tkp?it.raw.score_rationales:it.raw.option_explanations):null;
+ const storedNotes=it.option_explanations||(it.raw?(tkp?it.raw.score_rationales:it.raw.option_explanations):null);
+ const generatedNotes=it.gen&&!storedNotes&&!tkp&&!String(it.o[0]||'').startsWith('<svg')?Object.fromEntries(it.o.map((value,i)=>[L[i],i===it.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan.':'Nilai '+String(value)+' tidak memenuhi hasil perhitungan atau pola pada soal. Langkah yang benar menghasilkan '+String(it.o[it.a])+'.'])):null;
+ const notes=storedNotes||generatedNotes;
  const hasDetailedNotes=!!(notes&&Object.keys(notes).length);
  const scales={
   5:'Respons paling efektif: proaktif, menyelesaikan kebutuhan utama, dan tetap sesuai prinsip serta prosedur.',
