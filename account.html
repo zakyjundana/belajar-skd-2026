@@ -124,7 +124,25 @@
     let resetToken = "";
     let verifyToken = "";
     const requestedNext = new URLSearchParams(location.search).get("next") || "";
-    const safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
+    const pendingNextKey = "bskd_auth_pending_next";
+    let safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
+    try {
+      if (safeNext) {
+        localStorage.setItem(pendingNextKey, JSON.stringify({
+          path: safeNext,
+          expiresAt: Date.now() + 2 * 60 * 60 * 1000
+        }));
+      } else {
+        const pending = JSON.parse(localStorage.getItem(pendingNextKey) || "null");
+        if (pending && pending.expiresAt > Date.now() &&
+            typeof pending.path === "string" &&
+            pending.path.startsWith("/") && !pending.path.startsWith("//")) {
+          safeNext = pending.path;
+        } else {
+          localStorage.removeItem(pendingNextKey);
+        }
+      }
+    } catch {}
 
     function setMessage(message, type) {
       const el = $("#message");
@@ -254,7 +272,10 @@
         $("#signedIn").classList.remove("hidden");
         $("#userEmail").textContent = result.user.email;
         $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
-        if (safeNext) location.replace(safeNext);
+        if (safeNext) {
+          try { localStorage.removeItem(pendingNextKey); } catch {}
+          location.replace(safeNext);
+        }
       } catch {}
     }
 
