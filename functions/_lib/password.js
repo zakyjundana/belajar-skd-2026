@@ -1,4 +1,6 @@
-const PBKDF2_ITERATIONS = 600000;
+// Cloudflare Workers WebCrypto rejects PBKDF2 iteration counts above 100,000.
+// Keep new hashes at the maximum supported runtime value to avoid production 1101 exceptions.
+const PBKDF2_ITERATIONS = 100000;
 const HASH_BITS = 256;
 
 function bytesToHex(bytes) {
@@ -60,7 +62,7 @@ export async function verifyPassword(password, saltHex, hashHex, iterations = PB
     const salt = hexToBytes(saltHex);
     const expected = hexToBytes(hashHex);
     if (salt.length !== 16 || expected.length !== HASH_BITS / 8 ||
-        !Number.isInteger(iterations) || iterations < 100000 || iterations > 1000000) {
+        !Number.isInteger(iterations) || iterations !== PBKDF2_ITERATIONS) {
       return false;
     }
     const actual = await derive(password, salt, iterations);

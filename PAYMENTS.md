@@ -7,7 +7,7 @@ This document describes the account and payment foundation currently deployed to
 - Cloudflare Pages Functions: account and payment API routes.
 - Cloudflare D1: separate databases for Preview and Production.
 - Email/password accounts: PBKDF2-HMAC-SHA-256 password hashes with per-user random salt.
-- Resend: transactional email for account verification and password recovery (credentials still need to be configured).
+- Resend: transactional email for account verification and password recovery (sending subdomain DNS verified; sender, reply-to and API-key Secret entries configured in Cloudflare Preview and Production; end-to-end delivery test pending).
 - KlikQRIS In-House: dynamic QRIS invoice creation and provider status verification.
 - Sessions: signed, HttpOnly, Secure, SameSite=Lax cookies. Password reset increments the user's session version and invalidates prior sessions.
 
@@ -26,11 +26,11 @@ The account UI is at `/account.html` and is linked from the main navigation.
 
 Registration requires an 8-128 character password and email verification. Verification links expire after 24 hours; password-reset links expire after 30 minutes. Both are single-use, and only their SHA-256 token hashes are stored in D1.
 
-Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte random salt per account. Auth endpoints use D1-backed rate limits.
+Passwords use PBKDF2-HMAC-SHA-256 with 100,000 iterations and a unique 16-byte random salt per account. This is the maximum iteration count supported by the current Cloudflare Workers WebCrypto runtime; requesting more throws `NotSupportedError` and causes registration to fail. It is below OWASP's 600,000-iteration PBKDF2-HMAC-SHA-256 recommendation, so treat it as a platform-constrained compromise while this app runs on this runtime. Auth endpoints use D1-backed rate limits.
 
-## Transactional email — action still required
+## Transactional email — end-to-end test pending
 
-The backend sends email through the Resend HTTP API. Account registration, resend-verification and password recovery remain unavailable until these variables are configured in the matching Cloudflare Pages environment:
+The backend sends email through the Resend HTTP API. The following variables must remain configured in each Cloudflare Pages environment. Cloudflare currently has entries for these settings in Preview and Production; the API key values are redacted by Cloudflare, so successful delivery still needs to be confirmed with an end-to-end test:
 
 - `RESEND_API_KEY` — Secret; use a Resend key with Sending Access scoped to the verified sending domain.
 - `EMAIL_FROM` — plain text; recommended sender: `Belajar SKD 2026 <akun@mail.vibeshotstud.xyz>`.
@@ -41,14 +41,11 @@ The backend sends email through the Resend HTTP API. Account registration, resen
 
 Use `mail.vibeshotstud.xyz` as the dedicated sending subdomain in Resend. The Cloudflare zone for `vibeshotstud.xyz` is active. Its apex currently has Titan MX and SPF records, so do not replace or edit the root-domain mail records for this integration.
 
-1. In Resend, add `mail.vibeshotstud.xyz` as a sending domain. Do not configure inbound receiving for this task.
-2. Copy the exact SPF/DKIM and any return-path DNS records shown by Resend for that subdomain.
-3. Add only those generated records in Cloudflare DNS. Do not replace the existing apex MX or SPF records. If Resend reports a record-name conflict, stop and inspect it before changing anything.
-4. Verify the subdomain in Resend and confirm its sending status is ready.
-5. Create a restricted Sending Access API key for that verified domain.
-6. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first. `EMAIL_REPLY_TO` is already configured.
-7. Test registration, email verification, login, forgot password and reset password with a real inbox.
-8. Only after Preview passes, add the production Resend key and sender under **Production**.
+1. Completed: `mail.vibeshotstud.xyz` was added to Resend, and its DKIM and both SPF CNAME records show Verified. Resend's Enable Sending toggle is on; Enable Receiving is off.
+2. Completed: the DNS records were added only to the `mail` subdomain; existing apex Titan MX/SPF records were left unchanged.
+3. Completed: a restricted Sending Access API key was created and Secret entries exist in both Cloudflare Preview and Production. Do not expose the key in GitHub or chat.
+4. Pending: test registration, email verification, login, forgot password and reset password in Preview with a real inbox.
+5. Only after Preview passes, perform the equivalent end-to-end smoke test on Production.
 
 A dedicated paid mailbox is not required just to send from the verified subdomain. The primary inbox is used as `EMAIL_REPLY_TO`, so replies are delivered to an address that can receive mail.
 
@@ -66,7 +63,7 @@ The migrations below have already been applied to both databases:
 | Preview | `belajar-skd-payments` | `DB` | Migrated; separate from Production |
 | Production | `belajar-skd-production` | `DB` | Migrated; separate from Preview |
 
-Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, an `EMAIL_REPLY_TO`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend API key or sender has been configured yet, so email delivery is not live.
+Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, `EMAIL_FROM`, `EMAIL_REPLY_TO`, and a `RESEND_API_KEY` Secret entry; `PAYMENTS_ENABLED=false`. Preview and Production health checks have returned `database: true`. The Secret values are not readable through the Cloudflare API, and email delivery has not yet been confirmed end to end.
 
 Two draft package rows are seeded inactive:
 - `premium_30d`: Rp49,000 / 30 days
