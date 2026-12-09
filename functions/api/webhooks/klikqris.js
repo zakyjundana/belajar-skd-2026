@@ -1,5 +1,6 @@
 import { applyVerifiedPayment, verifyPaymentWithProvider, normalizeProviderStatus } from "../../_lib/payment.js";
 import { errorResponse, json, readJson } from "../../_lib/http.js";
+import { safeEqual } from "../../_lib/klikqris.js";
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB || !env.KLIKQRIS_API_KEY || !env.KLIKQRIS_MERCHANT_ID) {
@@ -18,7 +19,7 @@ export async function onRequestPost({ request, env }) {
     "SELECT order_id, user_id, plan_code, amount_requested, amount_due, status, provider_signature FROM payments WHERE order_id = ? LIMIT 1"
   ).bind(orderId).first();
   if (!payment) return errorResponse("Transaksi tidak dikenal.", 404);
-  if (!payment.provider_signature || signature !== payment.provider_signature) {
+  if (!payment.provider_signature || !safeEqual(signature, payment.provider_signature)) {
     return errorResponse("Signature callback tidak cocok.", 401);
   }
 
