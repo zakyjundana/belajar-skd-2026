@@ -537,9 +537,9 @@ const draw=(k,n)=>{
 
 /* ---------- render soal ---------- */
 function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg');
- const ops=it.o.map((o,i)=>{let c='opt',mark='';if(sel===i)c+=' sel';
+ const ops=it.o.map((o,i)=>{const optionContent=isFig?o:esc(o);let c='opt',mark='';if(sel===i)c+=' sel';
   if(reveal){if(it.tkp){if(it.w[i]==5)c+=' ok'}else if(i===it.a){c+=' ok';mark='<svg class="ico" aria-label="Jawaban benar"><use href="#i-check"/></svg>'}else if(sel===i){c+=' no';mark='<svg class="ico" aria-label="Jawabanmu"><use href="#i-x"/></svg>'}}
-  return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${esc(o)}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
+  return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
  const sourceNotes=reveal&&it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null;
  const optionNotes=sourceNotes&&it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})).filter(x=>x.text):[];
  const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
