@@ -33,19 +33,26 @@ Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte r
 The backend sends email through the Resend HTTP API. Account registration, resend-verification and password recovery remain unavailable until these variables are configured in the matching Cloudflare Pages environment:
 
 - `RESEND_API_KEY` — Secret; use a Resend key with Sending Access scoped to the verified sending domain.
-- `EMAIL_FROM` — plain text; for example `Belajar SKD <akun@your-verified-domain.com>`.
+- `EMAIL_FROM` — plain text; recommended sender: `Belajar SKD 2026 <akun@mail.vibeshotstud.xyz>`.
+- `EMAIL_REPLY_TO` — optional plain-text email address for replies. Set this to the owner's existing primary inbox (for example, a personal Gmail). Replies then go to that inbox; the sender subdomain itself does not need a mailbox.
 - `PUBLIC_APP_URL` — already configured separately for Preview and Production.
 
-Setup:
-1. Create a Resend account.
-2. Add a domain you own under Resend Domains.
-3. Publish the SPF/DKIM DNS records Resend gives you, then verify the domain in Resend.
-4. Create a restricted Sending Access API key for that domain.
-5. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first.
-6. Test register, email verification, login, forgot password and reset password with a real inbox.
-7. Only after Preview passes, add the production Resend key and sender under **Production**.
+### Domain and DNS setup
 
-Never put the API key in GitHub, frontend code, or chat. Do not use a made-up sender address. The sending domain must be verified and controlled by the account owner.
+Use `mail.vibeshotstud.xyz` as the dedicated sending subdomain in Resend. The Cloudflare zone for `vibeshotstud.xyz` is active. Its apex currently has Titan MX and SPF records, so do not replace or edit the root-domain mail records for this integration.
+
+1. In Resend, add `mail.vibeshotstud.xyz` as a sending domain. Do not configure inbound receiving for this task.
+2. Copy the exact SPF/DKIM and any return-path DNS records shown by Resend for that subdomain.
+3. Add only those generated records in Cloudflare DNS. Do not replace the existing apex MX or SPF records. If Resend reports a record-name conflict, stop and inspect it before changing anything.
+4. Verify the subdomain in Resend and confirm its sending status is ready.
+5. Create a restricted Sending Access API key for that verified domain.
+6. Add `RESEND_API_KEY`, `EMAIL_FROM`, and `EMAIL_REPLY_TO` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first.
+7. Test registration, email verification, login, forgot password and reset password with a real inbox.
+8. Only after Preview passes, add the production Resend key and sender under **Production**.
+
+A dedicated paid mailbox is not required just to send from the verified subdomain. The primary inbox is used as `EMAIL_REPLY_TO`, so replies are delivered to an address that can receive mail.
+
+Never put the API key in GitHub, frontend code, or chat. Do not use a made-up sender address. The sending domain must be verified and controlled by the account owner. Resend's guide: https://resend.com/guides/email/custom-domain-email-without-mailbox
 
 ## D1 databases and environment status
 
