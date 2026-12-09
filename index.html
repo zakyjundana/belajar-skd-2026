@@ -219,6 +219,32 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .nums button.c{outline:2px solid var(--red);outline-offset:1px}
 .sub{font-size:13px;color:var(--mut);margin:16px 0 4px}.sub:first-of-type{margin-top:0}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:24px 0}
+.eval-section{margin:34px 0}
+.eval-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:14px}
+.eval-head h2{margin:0;font-size:21px}
+.eval-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:14px 0 22px}
+.eval-card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px}
+.eval-card h3{font-size:16px;margin:0 0 8px}
+.eval-muted{color:var(--mut);font-size:13px}
+.eval-delta{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.eval-delta.up{color:var(--ok)}.eval-delta.down{color:var(--bad)}.eval-delta.flat{color:var(--mut)}
+.eval-topic{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.eval-topic:last-child{border-bottom:0}
+.eval-topic .bar{grid-column:1/-1}.eval-topic .bar i{background:var(--red)}
+.eval-topic .pct{font-variant-numeric:tabular-nums;font-weight:600}
+.eval-topic small{display:block;color:var(--mut);font-size:12px}
+.eval-rec{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.eval-rec:last-child{border-bottom:0}
+.eval-rec p{font-size:13px;color:var(--sec);margin:5px 0}
+.eval-rec button{min-height:36px;padding:6px 10px;white-space:nowrap;font-size:13px}
+.eval-table{width:100%;border-collapse:collapse;font-size:14px}
+.eval-table th,.eval-table td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left}
+.eval-table th{font-size:12px;color:var(--mut);font-weight:500}
+.eval-table .n{text-align:right;font-variant-numeric:tabular-nums}
+.eval-group{margin:8px 0 12px}.eval-group summary{font-weight:600}
+.eval-group .eval-topic-list{padding:0 8px 8px}
+@media(max-width:560px){.eval-head{align-items:flex-start;flex-direction:column}.eval-table{font-size:13px}.eval-table th,.eval-table td{padding:8px 5px}.eval-rec{flex-direction:column}.eval-rec button{align-self:flex-start}}
+
 .res .panel{padding:20px}.res .top{display:flex;justify-content:space-between;font-weight:500;margin-bottom:12px}
 .big{font-size:clamp(48px,8vw,72px);font-weight:600;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .start{max-width:680px}.start dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:20px 0;font-size:15px}.start dt{color:var(--mut)}.start dd{margin:0;font-variant-numeric:tabular-nums}
@@ -620,12 +646,62 @@ function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const 
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
  const h=LS.get('skd26.hist',[]);h.unshift({d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
+function evaluationDashboard(){
+ const by={};
+ TO.items.forEach((it,i)=>{
+  const key=it.k||'lainnya',meta=T[key]||{n:'Topik lainnya',s:it.s||'Lainnya'};
+  if(!by[key])by[key]={k:key,n:meta.n,s:meta.s,count:0,answered:0,correct:0,score:0,max:0,tkp:!!it.tkp};
+  const x=by[key],a=TO.ans[i];
+  x.count++;x.max+=5;
+  if(a!==undefined&&a!==null){
+   x.answered++;
+   if(it.tkp)x.score+=Number(it.w?.[a]||0);
+   else if(a===it.a){x.correct++;x.score+=5}
+  }
+ });
+ const topics=Object.values(by).map(x=>({...x,pct:x.max?Math.round(x.score/x.max*100):0}))
+  .sort((a,b)=>a.pct-b.pct||a.n.localeCompare(b.n,'id'));
+ const weak=topics.slice(0,3);
+ const fmtDelta=n=>n>0?`<span class="eval-delta up">+${n} poin</span>`:n<0?`<span class="eval-delta down">${n} poin</span>`:`<span class="eval-delta flat">0 poin</span>`;
+ const current={TWK:TO.sc.TWK,TIU:TO.sc.TIU,TKP:TO.sc.TKP};
+ const total=current.TWK+current.TIU+current.TKP;
+ const history=LS.get('skd26.hist',[]),previous=history[1]||null;
+ const previousTotal=previous?previous.TWK+previous.TIU+previous.TKP:0;
+ const weakHtml=weak.map(x=>{
+  const detail=x.tkp?`${x.score} dari ${x.max} poin · ${x.answered}/${x.count} dijawab`:`${x.correct} benar dari ${x.count} soal · ${x.answered}/${x.count} dijawab`;
+  const rec=M[x.k];
+  const notes=rec?rec.r.slice(0,2).map(y=>`<li>${y}</li>`).join(''):'';
+  return `<div class="eval-rec"><div style="flex:1"><b>${x.s} · ${esc(x.n)}</b><div class="eval-muted">${x.tkp?'Pencapaian skor':'Akurasi'} ${x.pct}% · ${detail}</div>${notes?`<ul class="sm" style="margin:7px 0 0;padding-left:18px">${notes}</ul>`:''}</div><button data-eval-materi="${esc(x.k)}">Pelajari</button></div>`;
+ }).join('');
+ const groups=['TWK','TIU','TKP'].map(s=>{
+  const rows=topics.filter(x=>x.s===s);
+  if(!rows.length)return '';
+  return `<details class="eval-group" ${s==='TWK'?'open':''}><summary>${s} · ${rows.length} subtopik</summary><div class="eval-topic-list">${rows.map(x=>{
+   const metric=x.tkp?`${x.score}/${x.max} poin`:`${x.correct}/${x.count} benar`;
+   return `<div class="eval-topic"><div><b>${esc(x.n)}</b><small>${metric} · ${x.answered}/${x.count} dijawab</small></div><span class="pct">${x.pct}%</span><div class="bar"><i style="width:${x.pct}%"></i></div></div>`;
+  }).join('')}</div></details>`;
+ }).join('');
+ const compare=previous?`<div class="eval-grid">
+  <div class="eval-card"><div class="eval-muted">Tryout sekarang</div><div class="big" style="font-size:38px;margin:8px 0">${total}</div><div class="eval-muted">Tryout sebelumnya: ${previousTotal}</div><div style="margin-top:7px">${fmtDelta(total-previousTotal)} dari sebelumnya</div></div>
+  <div class="eval-card"><h3>Perubahan per subtes</h3><table class="eval-table"><thead><tr><th>Subtes</th><th class="n">Sekarang</th><th class="n">Sebelumnya</th><th class="n">Selisih</th></tr></thead><tbody>${['TWK','TIU','TKP'].map(k=>`<tr><td>${k}</td><td class="n">${current[k]}</td><td class="n">${previous[k]}</td><td class="n">${fmtDelta(current[k]-previous[k])}</td></tr>`).join('')}</tbody></table><p class="eval-muted" style="margin-top:8px">Dibandingkan tryout tersimpan sebelumnya (${esc(previous.d||'tanggal tidak tersedia')}).</p></div>
+ </div>`:`<div class="eval-card"><b>Ini tryout pertama yang tercatat.</b><p class="eval-muted" style="margin-top:6px">Setelah tryout berikutnya selesai, bagian ini akan membandingkan perubahan nilai total dan setiap subtes.</p></div>`;
+ return `<section class="eval-section" id="tryout-evaluation">
+  <div class="eval-head"><div><div class="eyebrow">Evaluasi performa</div><h2>Langkah belajar berikutnya</h2></div><span class="eval-muted">Berdasarkan ${TO.items.length} soal tryout ini</span></div>
+  <div class="eval-grid">
+   <div class="eval-card"><h3>Topik yang perlu diprioritaskan</h3><p class="eval-muted">Tiga subtopik dengan pencapaian terendah dalam tryout ini.</p>${weakHtml||'<p class="eval-muted">Data topik belum tersedia.</p>'}</div>
+   <div class="eval-card"><h3>Ringkasan pengerjaan</h3>${['TWK','TIU','TKP'].map(k=>{const items=TO.items.filter(x=>x.s===k),answered=items.filter(x=>TO.ans[TO.items.indexOf(x)]!=null).length;return `<div class="eval-topic"><div><b>${k}</b><small>${answered} dari ${items.length} dijawab</small></div><span class="pct">${current[k]} poin</span><div class="bar"><i style="width:${Math.round(current[k]/({TWK:150,TIU:175,TKP:225}[k])*100)}%"></i></div></div>`}).join('')}<p class="eval-muted" style="margin-top:8px">Soal kosong bernilai 0. TKP memakai bobot 1–5.</p></div>
+  </div>
+  <div class="eval-card"><h3>Akurasi dan pencapaian skor per subtopik</h3><p class="eval-muted">TWK/TIU dihitung dari jawaban benar. TKP dihitung dari poin dibandingkan skor maksimal.</p>${groups}</div>
+  <div style="margin-top:22px"><div class="eval-head"><div><div class="eyebrow">Perkembangan</div><h2>Perbandingan tryout</h2></div></div>${compare}</div>
+ </section>`;
+}
 function result(){const sc=TO.sc,tot=sc.TWK+sc.TIU+sc.TKP,ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166;
  $('#tbody').innerHTML=`<div class="head"><div><h1>Hasil tryout</h1><p class="lead ${ok?'pass':'fail'}" style="font-weight:500">${ok?'Lolos semua ambang batas formasi umum':'Belum lolos, ada subtes di bawah ambang batas'}</p></div></div>
  <div class="big">${tot}<span class="mut" style="font-size:20px;letter-spacing:0"> / 550</span></div>
  <div class="res">${PG.map(([s,p,m])=>`<div class="panel"><div class="top"><span>${s}</span><span class="num ${sc[s]>=p?'pass':'fail'}">${sc[s]} / ${m}</span></div><div class="bar"><i style="width:${sc[s]/m*100}%"></i><s style="left:${p/m*100}%"></s></div><p class="sm mut" style="margin-top:8px">Ambang ${p}${sc[s]<p?` · kurang ${p-sc[s]} poin`:''}</p></div>`).join('')}</div>
  <div class="row" style="margin-top:0"><button class="pri" id="tnew">Tryout baru</button><button id="thome">Lihat di papan soal</button></div>
- <h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
+ ${evaluationDashboard()}<h2 style="margin:48px 0 8px">Pembahasan</h2>${TO.items.map((it,i)=>{const a=TO.ans[i],st=a==null?'kosong':it.tkp?'skor '+it.w[a]:a===it.a?'benar':'salah',c=a==null?'mut':it.tkp?(it.w[a]>=4?'pass':'fail'):a===it.a?'pass':'fail';return `<details><summary><span class="num mut" style="width:32px">${i+1}</span><span>${it.s} · ${T[it.k]?T[it.k].n:''}</span><span class="st ${c}">${st}</span></summary><div class="qcard">${qHTML(it,a??null,true)}</div></details>`}).join('')}`;
+ $('#tryout-evaluation').onclick=e=>{const b=e.target.closest('[data-eval-materi]');if(b){const key=b.dataset.evalMateri;mSel=T[key]?.s||'TWK';location.hash='materi'}};
  $('#tnew').onclick=()=>{TO=null;tryout(1)};$('#thome').onclick=()=>location.hash='beranda'}
 function ask(t,x,fn){const d=$('#modal');$('#mtitle').textContent=t;$('#mtext').textContent=x;$('#myes').onclick=()=>{d.close();fn()};$('#mno').onclick=()=>d.close();try{d.showModal()}catch(e){d.setAttribute('open','')}}
 
