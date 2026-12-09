@@ -33,19 +33,26 @@ Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte r
 The backend sends email through the Resend HTTP API. Account registration, resend-verification and password recovery remain unavailable until these variables are configured in the matching Cloudflare Pages environment:
 
 - `RESEND_API_KEY` — Secret; use a Resend key with Sending Access scoped to the verified sending domain.
-- `EMAIL_FROM` — plain text; for example `Belajar SKD <akun@your-verified-domain.com>`.
+- `EMAIL_FROM` — plain text; recommended sender: `Belajar SKD 2026 <akun@mail.vibeshotstud.xyz>`.
+- `EMAIL_REPLY_TO` — optional plain-text email address for replies. This is already configured in both Preview and Production to the owner's primary inbox. The code reads this variable; do not hardcode the mailbox address.
 - `PUBLIC_APP_URL` — already configured separately for Preview and Production.
 
-Setup:
-1. Create a Resend account.
-2. Add a domain you own under Resend Domains.
-3. Publish the SPF/DKIM DNS records Resend gives you, then verify the domain in Resend.
-4. Create a restricted Sending Access API key for that domain.
-5. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first.
-6. Test register, email verification, login, forgot password and reset password with a real inbox.
-7. Only after Preview passes, add the production Resend key and sender under **Production**.
+### Domain and DNS setup
 
-Never put the API key in GitHub, frontend code, or chat. Do not use a made-up sender address. The sending domain must be verified and controlled by the account owner.
+Use `mail.vibeshotstud.xyz` as the dedicated sending subdomain in Resend. The Cloudflare zone for `vibeshotstud.xyz` is active. Its apex currently has Titan MX and SPF records, so do not replace or edit the root-domain mail records for this integration.
+
+1. In Resend, add `mail.vibeshotstud.xyz` as a sending domain. Do not configure inbound receiving for this task.
+2. Copy the exact SPF/DKIM and any return-path DNS records shown by Resend for that subdomain.
+3. Add only those generated records in Cloudflare DNS. Do not replace the existing apex MX or SPF records. If Resend reports a record-name conflict, stop and inspect it before changing anything.
+4. Verify the subdomain in Resend and confirm its sending status is ready.
+5. Create a restricted Sending Access API key for that verified domain.
+6. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first. `EMAIL_REPLY_TO` is already configured.
+7. Test registration, email verification, login, forgot password and reset password with a real inbox.
+8. Only after Preview passes, add the production Resend key and sender under **Production**.
+
+A dedicated paid mailbox is not required just to send from the verified subdomain. The primary inbox is used as `EMAIL_REPLY_TO`, so replies are delivered to an address that can receive mail.
+
+Never put the API key in GitHub, frontend code, or chat. Do not use a made-up sender address. The sending domain must be verified and controlled by the account owner. Resend's guide: https://resend.com/guides/email/custom-domain-email-without-mailbox
 
 ## D1 databases and environment status
 
@@ -59,7 +66,7 @@ The migrations below have already been applied to both databases:
 | Preview | `belajar-skd-payments` | `DB` | Migrated; separate from Production |
 | Production | `belajar-skd-production` | `DB` | Migrated; separate from Preview |
 
-Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend key or sender has been configured yet, so email delivery is not live.
+Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, an `EMAIL_REPLY_TO`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend API key or sender has been configured yet, so email delivery is not live.
 
 Two draft package rows are seeded inactive:
 - `premium_30d`: Rp49,000 / 30 days
