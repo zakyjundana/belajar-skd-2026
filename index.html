@@ -93,7 +93,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="/donate.html">Donasi</a><a href="account.html">Akun</a></nav>
+ <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="account.html">Akun</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -140,7 +140,6 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <div><b id="cd">–</b><span>hari ke SKD</span></div>
    </div>
    <div class="row"><button class="pri" onclick="location.hash='tryout'">Mulai tryout</button><button onclick="location.hash='latihan'">Latihan per topik</button></div>
-   <div class="row"><a href="/donate.html" style="align-self:center;font-size:14px">Dukung lewat donasi →</a></div>
    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
   </div>
   <div class="panel">
@@ -887,7 +886,7 @@ const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
 const accessState={checking:true,error:false,authenticated:false,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
- const login=$('#access-login'),donate=$('#access-donate');
+ const login=$('#access-login');
  if(accessState.checking){
   title.textContent='Memeriksa akses';copy.textContent='Kami sedang memeriksa status akses akunmu.';
  }else if(accessState.error){
@@ -895,10 +894,9 @@ function renderAccessGate(){
  }else if(!accessState.authenticated){
   title.textContent='Masuk untuk membuka akses';copy.textContent='Buat akun atau masuk terlebih dahulu. Setelah itu kamu bisa memberikan donasi sukarela untuk membuka seluruh fitur.';
  }else{
-  title.textContent='Buka semua fitur dengan donasi sukarela';copy.textContent='Tidak ada paket atau langganan. Tentukan sendiri nominal donasimu; setelah pembayaran terkonfirmasi, akses penuh aktif permanen.';
+  title.textContent='Akses belajar belum tersedia';copy.textContent='Silakan hubungi pengelola layanan untuk bantuan membuka akses.';
  }
  login.classList.toggle('hidden',accessState.authenticated||accessState.checking||accessState.error);
- donate.classList.toggle('hidden',!accessState.authenticated||accessState.checking||accessState.error);
 }
 function route(){
  const requested=location.hash.slice(1),target=V.includes(requested)?requested:'beranda';
