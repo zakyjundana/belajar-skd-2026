@@ -93,7 +93,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="/donate.html">Donasi</a><a href="account.html">Akun</a></nav>
+ <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="account.html">Akun</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -140,7 +140,6 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <div><b id="cd">–</b><span>hari ke SKD</span></div>
    </div>
    <div class="row"><button class="pri" onclick="location.hash='tryout'">Mulai tryout</button><button onclick="location.hash='latihan'">Latihan per topik</button></div>
-   <div class="row"><a href="/donate.html" style="align-self:center;font-size:14px">Dukung lewat donasi →</a></div>
    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
   </div>
   <div class="panel">
@@ -329,11 +328,9 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
   <h1 id="access-title" style="font-size:clamp(26px,4vw,34px)">Memeriksa akses</h1>
   <p id="access-copy">Kami sedang memeriksa status akses akunmu.</p>
   <div class="access-actions">
-   <a id="access-login" class="primary" href="/account.html?next=/donate.html">Masuk atau daftar</a>
-   <a id="access-donate" class="primary" href="/donate.html">Donasi sekarang</a>
-   <a href="/donate.html">Tentang donasi</a>
+   <a id="access-login" class="primary" href="/account.html">Masuk atau daftar</a>
   </div>
-  <p class="access-help">Satu donasi terkonfirmasi membuka semua materi, latihan, tryout, dan sumber belajar tanpa masa kedaluwarsa.</p>
+  <p class="access-help">Hubungi pengelola layanan jika akses akunmu bermasalah.</p>
  </div></div>
 </section>
 
@@ -887,18 +884,17 @@ const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
 const accessState={checking:true,error:false,authenticated:false,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
- const login=$('#access-login'),donate=$('#access-donate');
+ const login=$('#access-login');
  if(accessState.checking){
   title.textContent='Memeriksa akses';copy.textContent='Kami sedang memeriksa status akses akunmu.';
  }else if(accessState.error){
   title.textContent='Akses belum dapat diperiksa';copy.textContent='Koneksi ke layanan akun sedang bermasalah. Coba periksa lagi sebelum melanjutkan.';
  }else if(!accessState.authenticated){
-  title.textContent='Masuk untuk membuka akses';copy.textContent='Buat akun atau masuk terlebih dahulu. Setelah itu kamu bisa memberikan donasi sukarela untuk membuka seluruh fitur.';
+  title.textContent='Masuk ke akun';copy.textContent='Silakan masuk atau buat akun untuk melanjutkan belajar.';
  }else{
-  title.textContent='Buka semua fitur dengan donasi sukarela';copy.textContent='Tidak ada paket atau langganan. Tentukan sendiri nominal donasimu; setelah pembayaran terkonfirmasi, akses penuh aktif permanen.';
+  title.textContent='Akses belajar belum tersedia';copy.textContent='Silakan hubungi pengelola layanan untuk bantuan membuka akses.';
  }
  login.classList.toggle('hidden',accessState.authenticated||accessState.checking||accessState.error);
- donate.classList.toggle('hidden',!accessState.authenticated||accessState.checking||accessState.error);
 }
 function route(){
  const requested=location.hash.slice(1),target=V.includes(requested)?requested:'beranda';

@@ -50,6 +50,14 @@ Keep the gate disabled until the Preview D1 migration is applied, sandbox creden
 
 As last recorded in the rollout notes, Preview and Production still had `PAYMENTS_ENABLED=false`, `KLIKQRIS_MODE=sandbox`, and no KlikQRIS API credentials configured. Secret values cannot be read back through the Cloudflare API; credential presence must be checked in the dashboard or through a successful sandbox transaction.
 
+## Temporarily hidden public donation UI
+
+- Main navigation, homepage, and account page do not advertise donations.
+- When `PAYMENTS_ENABLED=false` (Production), `/donate.html` displays a temporary-unavailable message and cannot create invoices.
+- Preview remains available for owner-controlled integration testing when `PAYMENTS_ENABLED=true`.
+- Preview can use `KLIKQRIS_MODE=live` with the matching Live PG KlikQRIS API Key and Merchant ID. This calls the real payment gateway: invoice creation can create a real payable transaction. Do not scan/pay the invoice unless intentionally testing a real transaction.
+- Production must stay `PAYMENTS_ENABLED=false` and the donation access gate must remain off until the full flow has been verified.
+
 ## KlikQRIS integration
 
 Production base URL: `https://klikqris.com/api`  

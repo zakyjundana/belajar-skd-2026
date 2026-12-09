@@ -41,6 +41,10 @@
     .note{font-size:12px;color:var(--mut);margin-top:16px}
     .gate{display:none;margin-top:14px;padding:13px;border-radius:10px;background:#f5f5f4;font-size:13px}
     .gate.show{display:block}
+    [hidden]{display:none!important}
+    .unavailable{max-width:620px;margin:40px auto;text-align:center;padding:32px}
+    .live-warning{display:none;margin:14px 0 0;padding:12px;border-radius:9px;background:#fff7ed;color:#9a3412;font-size:13px}
+    .live-warning.show{display:block}
     @media(max-width:760px){main{padding-top:28px}.layout{grid-template-columns:1fr}.intro{padding-bottom:4px}}
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +53,12 @@
 <body>
   <header class="top"><div class="wrap"><a class="brand" href="/">Belajar SKD 2026</a><a class="back" href="/">← Kembali ke belajar</a></div></header>
   <main class="wrap">
-    <div class="layout">
+    <section id="donationUnavailable" class="card unavailable" hidden>
+      <h2>Fitur donasi disembunyikan sementara.</h2>
+      <p>Halaman donasi belum tersedia dari situs utama saat ini.</p>
+      <p><a href="/">Kembali ke Belajar SKD 2026</a></p>
+    </section>
+    <div class="layout" id="donationLayout">
       <section class="intro">
         <h1>Dukung belajar gratis, buka akses penuh.</h1>
         <p>Belajar SKD dikembangkan secara mandiri. Donasi sepenuhnya sukarela: tidak ada paket, harga langganan, atau nominal wajib. Tentukan sendiri nominal yang ingin kamu berikan.</p>
@@ -63,8 +72,9 @@
         <div id="accessStatus" class="status" hidden></div>
         <h2>Donasi sukarela</h2>
         <p class="muted">Pembayaran menggunakan QRIS melalui KlikQRIS.</p>
+        <div id="liveWarning" class="live-warning">Mode LIVE aktif. Invoice menggunakan sistem pembayaran nyata. Jangan lanjutkan pembayaran kecuali memang sedang melakukan pengujian transaksi.</div>
         <div id="authGate" class="gate">Untuk mencatat donasi dan membuka akses pada akunmu, silakan <a href="/account.html?next=/donate.html">masuk atau buat akun</a> terlebih dahulu.</div>
-        <div id="paymentGate" class="gate">Pembayaran QRIS belum diaktifkan. Sistem donasi sudah disiapkan, tetapi transaksi belum bisa dibuat sampai kredensial KlikQRIS dan pengujian sandbox selesai.</div>
+        <div id="paymentGate" class="gate">Pembayaran QRIS belum diaktifkan.</div>
         <form id="donationForm">
           <label for="amount">Nominal donasi (Rupiah)</label>
           <input id="amount" type="number" inputmode="numeric" min="1" max="9999000" step="1" placeholder="Contoh: 5000" required>
@@ -134,6 +144,12 @@
       const response = await fetch("/api/access", { credentials: "same-origin", cache: "no-store" });
       const data = await response.json().catch(() => ({}));
       currentAccess = data;
+      if (!data.paymentEnabled) {
+        $("#donationLayout").hidden = true;
+        $("#donationUnavailable").hidden = false;
+        return;
+      }
+      if (data.paymentMode === "live") $("#liveWarning").classList.add("show");
       if (!data.authenticated) {
         $("#authGate").classList.add("show");
         $("#donationForm").hidden = true;
@@ -142,10 +158,6 @@
         $("#accessStatus").hidden = false;
         $("#accessStatus").textContent = "Donasi sudah tercatat — akses penuh permanen aktif.";
         $("#accessStatus").className = "status";
-      }
-      if (!data.paymentEnabled) {
-        $("#paymentGate").classList.add("show");
-        $("#createButton").disabled = true;
       }
     } catch {
       message("Status akun tidak dapat diperiksa. Muat ulang halaman dan coba lagi.", "error");

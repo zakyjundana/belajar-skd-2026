@@ -15,7 +15,8 @@ export async function onRequestGet({ request, env }) {
       requiresDonation,
       donated: false,
       fullAccess: !requiresDonation,
-      paymentEnabled: env.PAYMENTS_ENABLED === "true"
+      paymentEnabled: env.PAYMENTS_ENABLED === "true",
+      paymentMode: env.KLIKQRIS_MODE === "live" ? "live" : "sandbox"
     }, 401);
   }
 
@@ -37,6 +38,7 @@ export async function onRequestGet({ request, env }) {
     legacyPremium,
     premiumUntil,
     fullAccess: !requiresDonation || donated || legacyPremium,
-    paymentEnabled: env.PAYMENTS_ENABLED === "true"
+    paymentEnabled: env.PAYMENTS_ENABLED === "true",
+    paymentMode: env.KLIKQRIS_MODE === "live" ? "live" : "sandbox"
   });
 }
