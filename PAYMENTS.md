@@ -1,108 +1,98 @@
-# KlikQRIS In-House Payment Foundation
+# Belajar SKD 2026 — Accounts & Payment Infrastructure
 
-This branch adds a server-side payment foundation and email/password account foundation for Belajar SKD 2026.
-It does not enable production checkout. The migration seeds draft plans as inactive.
+This document describes the account and payment foundation currently deployed to Cloudflare Pages. Production checkout remains disabled; Premium plan rows are draft values and inactive.
 
 ## Architecture
 
-- Cloudflare Pages Functions: API endpoints.
-- Cloudflare D1: users, plans, payments, subscriptions, auth tokens, auth rate limits and webhook event history.
-- KlikQRIS In-House: dynamic QRIS create + status verification.
-- Email/password accounts: PBKDF2-HMAC-SHA-256 password hashes with per-user random salt; verification and password-reset links.
-- Resend: transactional email delivery for verification and password resets.
-- Session: signed, HttpOnly, Secure, SameSite=Lax cookie; password reset increments session version and invalidates previous sessions.
+- Cloudflare Pages Functions: account and payment API routes.
+- Cloudflare D1: separate databases for Preview and Production.
+- Email/password accounts: PBKDF2-HMAC-SHA-256 password hashes with per-user random salt.
+- Resend: transactional email for account verification and password recovery (credentials still need to be configured).
+- KlikQRIS In-House: dynamic QRIS invoice creation and provider status verification.
+- Sessions: signed, HttpOnly, Secure, SameSite=Lax cookies. Password reset increments the user's session version and invalidates prior sessions.
 
-## Account routes
+## Account page and API routes
 
-- POST /api/auth/register
-- POST /api/auth/login
-- POST /api/auth/verify-email
-- POST /api/auth/resend-verification
-- POST /api/auth/forgot-password
-- POST /api/auth/reset-password
-- GET /api/auth/me
-- POST /api/auth/logout
+The account UI is at `/account.html` and is linked from the main navigation.
 
-The account UI lives at /account.html and is linked from the main navigation. Registration requires a 12-128 character password and an email verification link. Verification tokens expire after 24 hours; password-reset tokens expire after 30 minutes. Tokens are random, single-use, and only their SHA-256 hashes are stored in D1.
+- POST `/api/auth/register`
+- POST `/api/auth/login`
+- POST `/api/auth/verify-email`
+- POST `/api/auth/resend-verification`
+- POST `/api/auth/forgot-password`
+- POST `/api/auth/reset-password`
+- GET `/api/auth/me`
+- POST `/api/auth/logout`
 
-The password hash uses PBKDF2-HMAC-SHA-256 with 600,000 iterations and a per-account 16-byte random salt. Login and recovery endpoints have D1-backed per-IP/per-email rate limits. Do not lower the iteration count without a deliberate security and performance review.
+Registration requires a 12-128 character password and email verification. Verification links expire after 24 hours; password-reset links expire after 30 minutes. Both are single-use, and only their SHA-256 token hashes are stored in D1.
 
-## Transactional email
+Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte random salt per account. Auth endpoints use D1-backed rate limits.
 
-The implementation sends email through the Resend HTTP API from the server only. It requires:
-- RESEND_API_KEY (Secret)
-- EMAIL_FROM (plain text, e.g. "Belajar SKD <akun@your-verified-domain.com>")
-- PUBLIC_APP_URL (plain text; optional, defaults to the current Pages origin)
+## Transactional email — action still required
 
-Before real users register:
-1. Create a Resend account and API key.
-2. Verify a domain you control in Resend and configure the DNS records Resend provides.
-3. Configure the sender address using that verified domain.
-4. Add the variables above under Cloudflare Pages > Settings > Variables and Secrets > Preview.
-5. Set PUBLIC_APP_URL to the stable Preview branch URL if you need email links to always point at that hostname.
+The backend sends email through the Resend HTTP API. Account registration, resend-verification and password recovery remain unavailable until these variables are configured in the matching Cloudflare Pages environment:
 
-Do not place email API keys in browser code or GitHub. If these Preview variables are not set, registration, resend verification and password reset are deliberately unavailable.
+- `RESEND_API_KEY` — Secret; use a Resend key with Sending Access scoped to the verified sending domain.
+- `EMAIL_FROM` — plain text; for example `Belajar SKD <akun@your-verified-domain.com>`.
+- `PUBLIC_APP_URL` — already configured separately for Preview and Production.
+
+Setup:
+1. Create a Resend account.
+2. Add a domain you own under Resend Domains.
+3. Publish the SPF/DKIM DNS records Resend gives you, then verify the domain in Resend.
+4. Create a restricted Sending Access API key for that domain.
+5. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first.
+6. Test register, email verification, login, forgot password and reset password with a real inbox.
+7. Only after Preview passes, add the production Resend key and sender under **Production**.
+
+Never put the API key in GitHub, frontend code, or chat. Do not use a made-up sender address. The sending domain must be verified and controlled by the account owner.
+
+## D1 databases and environment status
+
+The migrations below have already been applied to both databases:
+
+1. `migrations/0001_payment_foundation.sql`
+2. `migrations/0002_email_password_auth.sql`
+
+| Environment | D1 database | Binding | Status |
+|---|---|---|---|
+| Preview | `belajar-skd-payments` | `DB` | Migrated; separate from Production |
+| Production | `belajar-skd-production` | `DB` | Migrated; separate from Preview |
+
+Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend key or sender has been configured yet, so email delivery is not live.
+
+Two draft package rows are seeded inactive:
+- `premium_30d`: Rp49,000 / 30 days
+- `premium_90d`: Rp99,000 / 90 days
+
+These are planning values only, not approved prices. Keep `is_active = 0` until pricing and Premium access rules are confirmed.
 
 ## KlikQRIS endpoints
 
-Production base URL: https://klikqris.com/api
-Sandbox base URL: https://klikqris.com/api/sandbox
+Production base URL: `https://klikqris.com/api`  
+Sandbox base URL: `https://klikqris.com/api/sandbox`
 
-- POST /qris/create
-- GET /qris/status/{order_id}
-- Callback: POST /api/webhooks/klikqris
+- POST `/qris/create`
+- GET `/qris/status/{order_id}`
+- Callback: POST `/api/webhooks/klikqris`
 
-The backend stores the returned transaction signature and compares it with the callback signature. It also calls the KlikQRIS status endpoint and checks order ID, signature and total amount before creating a subscription. The displayed amount must come from the provider's total_amount because KlikQRIS may add a unique amount.
+The backend stores the returned transaction signature, compares it with the callback signature, and calls the KlikQRIS status endpoint before recording a payment. It checks order ID, signature and total amount. The displayed amount must come from the provider's `total_amount` because KlikQRIS may add a unique amount.
 
-## D1 migrations
+## Current safety switches
 
-Apply these migrations in order to the D1 database named belajar-skd-payments:
-1. migrations/0001_payment_foundation.sql
-2. migrations/0002_email_password_auth.sql
+Preview and Production:
+- `PAYMENTS_ENABLED=false`
+- `KLIKQRIS_MODE=sandbox`
+- Plan rows remain inactive.
+- No KlikQRIS API credentials have been configured as part of this rollout.
 
-Two draft package rows are seeded inactive:
-- premium_30d: Rp49,000 / 30 days
-- premium_90d: Rp99,000 / 90 days
-
-These are planning values, not approved sale prices. Keep is_active = 0 until pricing and product access rules are confirmed.
-
-## Preview-only configuration
-
-The Cloudflare Pages preview environment is expected to use:
-- D1 binding: DB
-- KLIKQRIS_MODE=sandbox
-- PAYMENTS_ENABLED=false
-- SESSION_SECRET (Secret)
-- RESEND_API_KEY (Secret)
-- EMAIL_FROM (plain text)
-- PUBLIC_APP_URL (plain text; optional)
-- KLIKQRIS_API_KEY (Secret; sandbox credentials, only when ready)
-- KLIKQRIS_MERCHANT_ID (plain text; sandbox merchant ID)
-
-Production remains unchanged and has no payment database binding or auth secrets.
-
-## Before enabling sandbox payments
-
-1. Apply both D1 migrations to the Preview D1 database.
-2. Configure Resend sender domain and Preview email secrets.
-3. Ensure KlikQRIS sandbox credentials are enabled for this merchant account.
-4. Configure the KlikQRIS global webhook URL or use the per-invoice callback URL generated by checkout.
-5. Test create, pending, paid, expired, duplicate callback and amount/signature mismatch.
-6. Confirm a successful callback creates exactly one subscription.
-
-Keep PAYMENTS_ENABLED=false until those tests pass.
-
-## Production gate
-
-Do not enable live mode until:
-- A production D1 binding is configured and both migrations are applied.
-- A verified production email sender and Resend API key are configured in Production secrets.
-- Live KlikQRIS API key and merchant ID are stored as Cloudflare secrets.
-- Pricing and Premium access rules are finalized.
-- A complete real-money smoke test and refund/support procedure are agreed.
-
-Set KLIKQRIS_MODE=live only in the Production environment. Keep Preview in sandbox mode.
+Do not turn on payments or live mode until sandbox create/status/callback tests pass, exactly one subscription is created for a paid transaction, prices are approved, and support/refund procedures are ready.
 
 ## Remaining product work
 
-The learning application still stores learning progress in localStorage and has no server-side Premium feature enforcement. The account screen is now available, but Premium checkout UI and access enforcement in the learning interface are separate follow-up work.
+- Configure and verify Resend in Preview; run the complete email-auth test.
+- Add the production Resend key and sender only after Preview passes.
+- Run the complete production account smoke test.
+- Implement server-side Premium entitlements and learning-feature restrictions.
+- Complete KlikQRIS sandbox testing before enabling any checkout.
+- The learning app still stores learning progress in localStorage; account login does not yet sync progress between devices.
