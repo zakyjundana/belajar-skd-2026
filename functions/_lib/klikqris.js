@@ -36,7 +36,15 @@ export async function createKlikQrisInvoice(env, input) {
   });
   const result = await response.json().catch(() => null);
   if (!response.ok || !result || result.status !== true || !result.data) {
-    throw new Error("KlikQRIS invoice creation failed");
+    const diagnostic = {
+      httpStatus: response.status,
+      providerStatus: result && typeof result.status !== "undefined" ? result.status : null,
+      providerMessage: typeof result?.message === "string" ? result.message.slice(0, 180) : null,
+      jsonResponse: Boolean(result && typeof result === "object")
+    };
+    const error = new Error("KlikQRIS invoice creation rejected");
+    error.diagnostic = diagnostic;
+    throw error;
   }
   return result.data;
 }
