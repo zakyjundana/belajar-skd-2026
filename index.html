@@ -54,6 +54,27 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid va
 </svg>
 
 <style>
+.skd-countdown-dialog{position:relative;max-width:520px;width:calc(100% - 28px);padding:clamp(22px,4vw,32px);border:1px solid var(--line2);border-radius:22px;box-shadow:0 24px 80px rgba(0,0,0,.22);overflow:visible}
+.skd-countdown-dialog::backdrop{background:rgba(20,18,16,.62);backdrop-filter:blur(5px)}
+.skd-countdown-close{position:absolute;right:14px;top:14px;width:40px;min-height:40px;padding:0;border-radius:50%;font-size:22px;line-height:1}
+.skd-countdown-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--red);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+.skd-countdown-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px var(--redbg)}
+.skd-countdown-dialog h2{max-width:390px;padding-right:28px;font-size:clamp(25px,5vw,32px);letter-spacing:-.03em}
+.skd-countdown-copy{margin-top:10px;color:var(--sec);font-size:14px;max-width:54ch}
+.skd-countdown-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:24px}
+.skd-countdown-unit{padding:14px 6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--raised);text-align:center}
+.skd-countdown-unit strong{display:block;font-size:clamp(25px,5vw,36px);line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.skd-countdown-unit span{display:block;margin-top:5px;color:var(--mut);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.skd-countdown-note{margin-top:18px;padding:12px 14px;border-radius:10px;background:var(--redbg);color:var(--sec);font-size:12px;line-height:1.55}
+.skd-countdown-note b{display:block;margin-bottom:2px;color:var(--ink);font-size:13px;font-weight:600}
+.skd-countdown-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.skd-countdown-actions button{flex:1 1 150px}
+.skd-countdown-source{margin-top:14px;font-size:12px;color:var(--mut)}
+.skd-countdown-source a{color:var(--sec)}
+@media(max-width:420px){.skd-countdown-grid{gap:5px}.skd-countdown-unit{padding:12px 3px 10px}.skd-countdown-unit span{font-size:10px}}
+</style>
+
+<style>
 header{background:var(--card);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
 .logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px;color:var(--ink);text-decoration:none;flex:none}
@@ -115,7 +136,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <div><b>110</b><span>soal</span></div>
     <div><b>100</b><span>menit</span></div>
     <div><b>311</b><span>total ambang</span></div>
-    <div><b id="cd">–</b><span>hari ke Januari</span></div>
+    <div><b id="cd">–</b><span>hari ke SKD</span></div>
    </div>
    <div class="row"><button class="pri" onclick="location.hash='tryout'">Mulai tryout</button><button onclick="location.hash='latihan'">Latihan per topik</button></div>
    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
@@ -210,6 +231,27 @@ dialog h2{font-size:20px}dialog p{color:var(--sec);margin-top:8px}
 </style>
 <section class="view" id="v-tryout"><div id="tbody"></div></section>
 <dialog id="modal"><h2 id="mtitle">Konfirmasi</h2><p id="mtext"></p><div class="row"><button class="pri" id="myes">Ya, lanjutkan</button><button id="mno">Batal</button></div></dialog>
+<dialog id="skd-countdown-dialog" class="skd-countdown-dialog" aria-labelledby="skd-countdown-title" aria-describedby="skd-countdown-copy">
+ <button type="button" class="skd-countdown-close" id="skd-countdown-close" aria-label="Tutup pengingat">×</button>
+ <div class="skd-countdown-kicker">Pengingat jadwal SKD</div>
+ <h2 id="skd-countdown-title">SKD CPNS dimulai dalam</h2>
+ <p id="skd-countdown-copy" class="skd-countdown-copy">Periode nasional Seleksi Kompetensi Dasar dijadwalkan mulai Selasa, 2 Februari 2027.</p>
+ <div class="skd-countdown-grid" role="timer" aria-live="off" aria-label="Hitung mundur menuju awal periode SKD">
+  <div class="skd-countdown-unit"><strong id="skd-cd-days">--</strong><span>Hari</span></div>
+  <div class="skd-countdown-unit"><strong id="skd-cd-hours">--</strong><span>Jam</span></div>
+  <div class="skd-countdown-unit"><strong id="skd-cd-minutes">--</strong><span>Menit</span></div>
+  <div class="skd-countdown-unit"><strong id="skd-cd-seconds">--</strong><span>Detik</span></div>
+ </div>
+ <div class="skd-countdown-note" id="skd-countdown-status">
+  <b>Catatan jadwal</b>
+  Ini adalah awal periode nasional 2–21 Februari 2027, bukan otomatis jadwal sesi ujian pribadi. Cek pengumuman instansi untuk waktu dan tempat tesmu.
+ </div>
+ <div class="skd-countdown-actions">
+  <button type="button" class="pri" id="skd-countdown-start">Mulai latihan</button>
+  <button type="button" id="skd-countdown-later">Nanti saja</button>
+ </div>
+ <p class="skd-countdown-source">Rujukan: <a href="https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Pengadaan_CPNS_2026.pdf" target="_blank" rel="noopener noreferrer">pengumuman jadwal resmi instansi</a>.</p>
+</dialog>
 
 <style>
 .srcl{border-top:1px solid var(--line)}
@@ -501,7 +543,7 @@ const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
 const NEW='<span class="new">baru 2026</span>';
 const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
-function home(){const days=Math.max(0,Math.ceil((new Date(2027,0,1)-new Date())/864e5));$('#cd').textContent=days;
+function home(){const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
@@ -596,13 +638,51 @@ $('#impbtn').onclick=()=>{const m=$('#impmsg');try{const arr=JSON.parse($('#imp'
  EXTRA=EXTRA.concat(ok);LS.set('skd26.extra',EXTRA);m.textContent=`${ok.length} soal ditambahkan, ${arr.length-ok.length} dilewati karena formatnya tidak sesuai. Total soal impor ${EXTRA.length}`;$('#imp').value=''}catch(e){m.textContent='JSON tidak bisa dibaca. Periksa tanda kurung dan koma, lalu coba lagi'}};
 $('#impclr').onclick=()=>ask('Hapus semua soal impor?',`${EXTRA.length} soal impor di browser ini akan dihapus.`,()=>{EXTRA=[];LS.set('skd26.extra',[]);$('#impmsg').textContent='Soal impor dihapus'});
 
+/* ---------- pengingat hitung mundur SKD ---------- */
+const SKD_START_AT=new Date('2027-02-02T00:00:00+07:00').getTime();
+const SKD_PERIOD_END=new Date('2027-02-22T00:00:00+07:00').getTime();
+const SKD_DISMISS_KEY='skd26.countdownDismissedUntil';
+function renderSkdCountdown(){
+ const remaining=Math.max(0,SKD_START_AT-Date.now());
+ const days=Math.floor(remaining/864e5);
+ const hours=Math.floor(remaining%864e5/36e5);
+ const minutes=Math.floor(remaining%36e5/6e4);
+ const seconds=Math.floor(remaining%6e4/1000);
+ $('#skd-cd-days').textContent=String(days).padStart(2,'0');
+ $('#skd-cd-hours').textContent=String(hours).padStart(2,'0');
+ $('#skd-cd-minutes').textContent=String(minutes).padStart(2,'0');
+ $('#skd-cd-seconds').textContent=String(seconds).padStart(2,'0');
+ if(Date.now()>=SKD_START_AT){
+  $('#skd-countdown-title').textContent='Periode SKD sudah dimulai';
+  $('#skd-countdown-copy').textContent='Periode nasional SKD dijadwalkan berlangsung 2–21 Februari 2027. Pastikan kamu mengikuti jadwal sesi dari instansimu.';
+  $('#skd-countdown-status').innerHTML='<b>Sudah masuk periode SKD</b>Waktu dan tempat ujian tiap peserta mengikuti pengumuman instansi masing-masing.';
+ }
+}
+function initSkdCountdown(){
+ const dialog=$('#skd-countdown-dialog');
+ if(!dialog)return;
+ renderSkdCountdown();
+ setInterval(renderSkdCountdown,1000);
+ const dismiss=()=>{LS.set(SKD_DISMISS_KEY,Date.now()+24*60*60*1000);if(dialog.open)dialog.close()};
+ $('#skd-countdown-close').onclick=dismiss;
+ $('#skd-countdown-later').onclick=dismiss;
+ $('#skd-countdown-start').onclick=()=>{dismiss();location.hash='latihan'};
+ dialog.addEventListener('click',event=>{if(event.target===dialog)dismiss()});
+ dialog.addEventListener('cancel',event=>{event.preventDefault();dismiss()});
+ const dismissedUntil=Number(LS.get(SKD_DISMISS_KEY,0))||0;
+ const isHome=!location.hash||location.hash==='#beranda';
+ if(isHome&&Date.now()<SKD_PERIOD_END&&dismissedUntil<=Date.now()){
+  setTimeout(()=>{if(!dialog.open)dialog.showModal()},700);
+ }
+}
+
 /* ---------- router ---------- */
 const V=['beranda','materi','latihan','tryout','sumber'];
 function route(){const h=location.hash.slice(1),v=V.includes(h)?h:'beranda';
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
  ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),sumber:()=>{}})[v]();window.scrollTo(0,0)}
-addEventListener('hashchange',route);route();
+addEventListener('hashchange',route);route();initSkdCountdown();
 }
 </script>
 </body>
