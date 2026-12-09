@@ -49,13 +49,6 @@ export async function onRequestPost({ request, env }) {
     } catch {
       return json({ ok: true, message: genericMessage }, 202);
     }
-  } else {
-    const passwordData = await hashPassword(password);
-    await env.DB.prepare(
-      "UPDATE users SET display_name = COALESCE(display_name, ?), password_hash = ?, password_salt = ?, password_iterations = ?, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ? AND email_verified_at IS NULL"
-    ).bind(
-      displayName, passwordData.hash, passwordData.salt, passwordData.iterations, user.id
-    ).run();
   }
 
   const token = await createAuthToken(env, user.id, "email_verification", 24 * 60 * 60);
