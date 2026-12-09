@@ -26,7 +26,7 @@ The account UI is at `/account.html` and is linked from the main navigation.
 
 Registration requires an 8-128 character password and email verification. Verification links expire after 24 hours; password-reset links expire after 30 minutes. Both are single-use, and only their SHA-256 token hashes are stored in D1.
 
-Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte random salt per account. Auth endpoints use D1-backed rate limits.
+Passwords use PBKDF2-HMAC-SHA-256 with 100,000 iterations and a unique 16-byte random salt per account. This is the maximum iteration count supported by the current Cloudflare Workers WebCrypto runtime; requesting more throws `NotSupportedError` and causes registration to fail. It is below OWASP's 600,000-iteration PBKDF2-HMAC-SHA-256 recommendation, so treat it as a platform-constrained compromise while this app runs on this runtime. Auth endpoints use D1-backed rate limits.
 
 ## Transactional email — action still required
 
