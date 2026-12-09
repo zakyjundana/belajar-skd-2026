@@ -31,7 +31,7 @@ Apply these migrations to both D1 databases in order:
 2. `migrations/0002_email_password_auth.sql`
 3. `migrations/0003_voluntary_donations.sql`
 
-Migration 0003 disables the unused draft premium plans, activates the `donation_once` plan row (its `price_idr = 1` is only a foreign-key placeholder; each actual donation amount is stored on the payment), and adds `payments.qris_image`.
+Migration 0003 disables the unused draft premium plans, activates the `donation_once` plan row (its `price_idr = 1` is only a foreign-key placeholder; each actual donation amount is stored on the payment), ; the provider QR URL remains stored in `payments.qris_url`.
 
 | Environment | D1 database | Binding |
 |---|---|---|
