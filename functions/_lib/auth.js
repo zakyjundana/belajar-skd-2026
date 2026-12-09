@@ -28,9 +28,10 @@ function getCookie(request, name) {
   return part ? part.slice(prefix.length) : null;
 }
 
-export async function createSessionCookie(userId, secret) {
+export async function createSessionCookie(userId, secret, sessionVersion = 0) {
   const payload = encodeBase64Url(new TextEncoder().encode(JSON.stringify({
     sub: userId,
+    ver: Number(sessionVersion) || 0,
     exp: Math.floor(Date.now() / 1000) + 60 * 60 * 24 * 7
   })));
   const signature = encodeBase64Url(await sign(payload, secret));
@@ -60,13 +61,19 @@ export async function getCurrentUser(request, env) {
     if (diff !== 0) return null;
 
     const payload = JSON.parse(new TextDecoder().decode(decodeBase64Url(parts[0])));
-    if (!payload.sub || !Number.isInteger(payload.exp) || payload.exp <= Math.floor(Date.now() / 1000)) {
+    if (!payload.sub || !Number.isInteger(payload.exp) ||
+        payload.exp <= Math.floor(Date.now() / 1000) || !Number.isInteger(payload.ver)) {
       return null;
     }
 
-    return await env.DB.prepare(
-      "SELECT id, email, display_name FROM users WHERE id = ? LIMIT 1"
+    const user = await env.DB.prepare(
+      "SELECT id, email, display_name, email_verified_at, session_version FROM users WHERE id = ? LIMIT 1"
     ).bind(payload.sub).first();
+
+    if (!user || !user.email_verified_at ||
+        Number(user.session_version || 0) !== payload.ver) return null;
+
+    return user;
   } catch {
     return null;
   }
