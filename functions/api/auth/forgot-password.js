@@ -7,7 +7,7 @@ const genericMessage = "Kalau email terdaftar, link reset password akan dikirim 
 
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
-  if (!env.DB || !emailDeliveryConfigured(env)) return errorResponse("Layanan email belum dikonfigurasi.", 503);
+  if (!env.DB || !env.SESSION_SECRET || !emailDeliveryConfigured(env)) return errorResponse("Layanan email belum dikonfigurasi.", 503);
 
   const body = await readJson(request);
   const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
