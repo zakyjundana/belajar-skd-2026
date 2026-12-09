@@ -229,7 +229,7 @@
     $("#resetForm").addEventListener("submit", async (event) => {
       event.preventDefault();
       const password = $("#newPassword").value;
-      if (password.length < 12) return setMessage("Password minimal 8 karakter.", "error");
+      if (password.length < 8) return setMessage("Password minimal 8 karakter.", "error");
       if (password !== $("#confirmPassword").value) return setMessage("Konfirmasi password belum sama.", "error");
       const result = await submitForm(event.currentTarget, "/api/auth/reset-password", {
         token: resetToken,
