@@ -122,7 +122,8 @@
     const $ = (selector) => document.querySelector(selector);
     const forms = ["loginForm","registerForm","forgotForm","resetForm"];
     let resetToken = "";
-    let verifyToken = "";\n    const requestedNext = new URLSearchParams(location.search).get("next") || "";
+    let verifyToken = "";
+    const requestedNext = new URLSearchParams(location.search).get("next") || "";
     const safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
 
     function setMessage(message, type) {
