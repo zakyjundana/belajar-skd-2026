@@ -24,7 +24,7 @@ The account UI is at `/account.html` and is linked from the main navigation.
 - GET `/api/auth/me`
 - POST `/api/auth/logout`
 
-Registration requires a 12-128 character password and email verification. Verification links expire after 24 hours; password-reset links expire after 30 minutes. Both are single-use, and only their SHA-256 token hashes are stored in D1.
+Registration requires an 8-128 character password and email verification. Verification links expire after 24 hours; password-reset links expire after 30 minutes. Both are single-use, and only their SHA-256 token hashes are stored in D1.
 
 Passwords use PBKDF2-HMAC-SHA-256 with 600,000 iterations and a unique 16-byte random salt per account. Auth endpoints use D1-backed rate limits.
 
