@@ -272,17 +272,9 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
     <li>Pantau pengumuman di <a href="https://sscasn.bkn.go.id">sscasn.bkn.go.id</a> dan <a href="https://www.bkn.go.id">bkn.go.id</a> menjelang SKD Januari–Maret 2027.</li>
     <li>Baca KepmenPANRB 674/2026 di <a href="https://jdih.menpan.go.id">JDIH KemenPANRB</a>, terutama lampiran kisi-kisi dan ambang batas.</li>
     <li>Cocokkan soal Bahasa Indonesia dengan EYD Edisi V dan KBBI daring, yang dimutakhirkan dua kali setahun.</li>
-    <li>Tambahkan soal baru dari sumber terbuka lewat impor di bawah.</li>
+    <li>Gunakan sumber rujukan resmi untuk memeriksa dan memperbarui pemahaman materi.</li>
    </ol>
-   <h2 style="margin:40px 0 8px">Impor soal (JSON)</h2>
-   <p class="sm sec">Soal tersimpan di browser ini dan langsung muncul di latihan dan tryout. Kode topik untuk kolom <code>k</code>: <span id="codes"></span>.</p>
-<pre>[{"k":"kon","q":"Pasal 1 ayat (3) UUD 1945 menyatakan Indonesia adalah ...",
-  "o":["negara hukum","negara kesatuan","negara kepulauan","negara agraris","negara maritim"],
-  "a":0,"p":"Pasal 1 ayat (3): Negara Indonesia adalah negara hukum."},
- {"k":"pel","q":"Soal TKP ...","o":["skor 5","skor 4","skor 3","skor 2","skor 1"],"tkp":true}]</pre>
-   <textarea id="imp" aria-label="JSON soal tambahan" placeholder="Tempel JSON di sini"></textarea>
-   <div class="row" style="margin-top:12px"><button class="pri" id="impbtn">Impor soal</button><button id="impclr">Hapus soal impor</button></div>
-   <p id="impmsg" class="sm sec" style="margin-top:8px" role="status"></p>
+
   </div>
  </div>
 </section>
@@ -516,10 +508,8 @@ function gMat(){const sh=shuf(SYM).slice(0,3),fc=shuf([0,1,R(0,1)]),rule=R(0,1),
   q:'Tentukan gambar yang tepat untuk kotak kosong pada matriks berikut.<div class="mx">'+cells.map((c,i)=>i==8?qm:tile(c)).join('')+'</div>',p:rule?'Setiap bentuk muncul sekali di tiap baris dan kolom (pola Latin), warna isi ditentukan oleh kolom, dan jumlah titik ditentukan oleh baris.':'Bentuk ditentukan baris, jumlah titik sama dengan nomor kolom, dan isi berselang-seling seperti papan catur.'}}
 const GEN={hit:gHit,der:gDer,fan:gAna,fse:gSer,fma:gMat};
 
-/* ---------- soal impor ---------- */
-let EXTRA=LS.get('skd26.extra',[]);
-const pool=k=>Q.concat(EXTRA).filter(x=>x.k==k);
-function inst(raw){if(!raw){return null}
+const pool=k=>Q.filter(x=>x.k==k);
+function inst(raw){if(!raw)return null;
  if(raw.gen)return{...raw.gen(),k:raw.k,gen:1};
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw};
  if(raw.tkp){const idx=shuf([0,1,2,3,4]);return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>5-i)}}
@@ -631,12 +621,7 @@ const SRC=[
  ['detikFinance: kisi-kisi SKD 2026','https://finance.detik.com/cpns/d-8775516/simak-ini-bocoran-skd-cpns-2026','Rincian subtopik TWK, TIU, TKP 2026'],
  ['CNBC Indonesia: passing grade 2026','https://cnbcindonesia.com/news/20261128091856-4-789277/passing-grade-cpns-2026-resmi-ditetapkan-ini-rinciannya','Komposisi 30/35/45 dan ambang batas']];
 $('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<small>${d}</small></span>${ico('ext')}</a>`).join('');
-$('#codes').innerHTML=Object.values(T).filter(t=>!GEN[t.k]).map(t=>`<code>${t.k}</code> ${t.n.toLowerCase()}`).join(', ');
-$('#impbtn').onclick=()=>{const m=$('#impmsg');try{const arr=JSON.parse($('#imp').value);if(!Array.isArray(arr))throw 0;
- const ok=arr.filter(x=>x&&T[x.k]&&!GEN[x.k]&&typeof x.q=='string'&&Array.isArray(x.o)&&x.o.length==5&&(x.tkp||Number.isInteger(x.a)&&x.a>=0&&x.a<5))
-  .map(x=>({k:x.k,q:esc(x.q),o:x.o.map(esc),a:x.a,tkp:x.tkp?1:0,p:esc(x.p||'')}));
- EXTRA=EXTRA.concat(ok);LS.set('skd26.extra',EXTRA);m.textContent=`${ok.length} soal ditambahkan, ${arr.length-ok.length} dilewati karena formatnya tidak sesuai. Total soal impor ${EXTRA.length}`;$('#imp').value=''}catch(e){m.textContent='JSON tidak bisa dibaca. Periksa tanda kurung dan koma, lalu coba lagi'}};
-$('#impclr').onclick=()=>ask('Hapus semua soal impor?',`${EXTRA.length} soal impor di browser ini akan dihapus.`,()=>{EXTRA=[];LS.set('skd26.extra',[]);$('#impmsg').textContent='Soal impor dihapus'});
+$('#srclist').innerHTML=SRC.map(([n,u,d])=>`<a href="${u}"><span class="t">${n}<small>${d}</small></span>${ico('ext')}</a>`).join('');
 
 /* ---------- pengingat hitung mundur SKD ---------- */
 const SKD_START_AT=new Date('2027-02-02T00:00:00+07:00').getTime();
