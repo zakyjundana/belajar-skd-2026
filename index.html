@@ -561,7 +561,7 @@ window.SKD_LEGACY_RATIONALES_UNMATCHED=rationaleUnmatched;
 
 const pool=k=>Q.filter(x=>x.k==k);
 function inst(raw){if(!raw)return null;
- if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):'Nilai '+String(v)+' tidak memenuhi hasil perhitungan atau pola pada soal. Langkah yang benar menghasilkan '+String(item.o[item.a])+'. '+(item.p||'')]));return item}
+ if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
  if(raw.tkp){
   const idx=shuf([0,1,2,3,4]);
@@ -591,11 +591,37 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
  return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
 
 
+function generatedNumericRationale(it,value){
+ const correct=String(it.o[it.a]),candidate=String(value),q=String(it.q||''),p=it.p||'';
+ const number=s=>Number(String(s).replace(/\./g,'').replace(',','.'));
+ const v=number(candidate);
+ let m=q.match(/Perkalian setara: (\d+) × (\d+) = (\d+) × \.\.\./);
+ if(m&&Number.isFinite(v)){
+  const left=Number(m[1])*Number(m[2]),right=Number(m[3])*v;
+  return 'Jika '+candidate+' dipilih, sisi kanan menjadi '+m[3]+' × '+candidate+' = '+right+', sedangkan sisi kiri '+m[1]+' × '+m[2]+' = '+left+'. Kedua sisi tidak sama. Nilai yang memenuhi adalah '+correct+'.';
+ }
+ m=q.match(/Pembagian setara: (\d+) : (\d+) = (\d+) : \.\.\./);
+ if(m&&Number.isFinite(v)&&v!==0){
+  const left=Number(m[1])/Number(m[2]),right=Number(m[3])/v;
+  return 'Jika '+candidate+' dipilih, ruas kanan menjadi '+m[3]+' : '+candidate+' = '+right.toFixed(4)+', sedangkan rasio ruas kiri adalah '+m[1]+' : '+m[2]+' = '+left+'. Kedua rasio tidak sama. Nilai yang memenuhi adalah '+correct+'.';
+ }
+ if(q.startsWith('Bilangan berikutnya dari deret:')){
+  return 'Pola yang dijelaskan pada soal adalah '+p+' Nilai '+candidate+' tidak cocok sebagai suku berikutnya; pola menghasilkan '+correct+'.';
+ }
+ if(q.startsWith('Matriks deret / pola bilangan tabel.')){
+  return 'Kolom atau baris harus mengikuti aturan yang dijelaskan: '+p+' Jika '+candidate+' ditempatkan pada sel kosong, aturan tersebut tidak terpenuhi. Hasil yang sesuai adalah '+correct+'.';
+ }
+ if(q.includes('% dari')||q.includes(' / ')||q.includes('/')){
+  return 'Nilai '+candidate+' bukan hasil akhir setelah operasi dan penyederhanaan dilakukan. Perhitungannya: '+p+' Hasil yang sesuai adalah '+correct+'.';
+ }
+ return 'Nilai '+candidate+' tidak sesuai dengan aturan hitung pada soal. '+p+' Hasil yang memenuhi adalah '+correct+'.';
+}
+
 function practiceFeedback(it,sel){
  const tkp=!!it.tkp,score=tkp?Number(it.w[sel]):(sel===it.a?5:0),passed=tkp?score===5:sel===it.a;
  const order=it.optionIndexes||it.o.map((_,i)=>i);
  const storedNotes=it.option_explanations||(it.raw?(tkp?it.raw.score_rationales:it.raw.option_explanations):null);
- const generatedNotes=it.gen&&!storedNotes&&!tkp&&!String(it.o[0]||'').startsWith('<svg')?Object.fromEntries(it.o.map((value,i)=>[L[i],i===it.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan.':'Nilai '+String(value)+' tidak memenuhi hasil perhitungan atau pola pada soal. Langkah yang benar menghasilkan '+String(it.o[it.a])+'.'])):null;
+ const generatedNotes=it.gen&&!storedNotes&&!tkp&&!String(it.o[0]||'').startsWith('<svg')?Object.fromEntries(it.o.map((value,i)=>[L[i],i===it.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan.':generatedNumericRationale(it,value)])):null;
  const notes=storedNotes||generatedNotes;
  const hasDetailedNotes=!!(notes&&Object.keys(notes).length);
  const scales={
