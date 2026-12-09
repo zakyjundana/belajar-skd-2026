@@ -48,7 +48,7 @@ export async function applyVerifiedPayment(env, payment, verification, eventPayl
         "COALESCE((SELECT MAX(s.ends_at) FROM subscriptions s WHERE s.user_id = p.user_id AND s.ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), " +
         "strftime('%Y-%m-%dT%H:%M:%fZ', COALESCE((SELECT MAX(s.ends_at) FROM subscriptions s WHERE s.user_id = p.user_id AND s.ends_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), '+' || pl.duration_days || ' days') " +
         "FROM payments p JOIN plans pl ON pl.code = p.plan_code " +
-        "WHERE p.order_id = ? AND p.status = 'PAID' AND NOT EXISTS (SELECT 1 FROM subscriptions s WHERE s.payment_id = p.id)"
+        "WHERE p.order_id = ? AND p.status = 'PAID' AND p.plan_code <> 'donation_once' AND NOT EXISTS (SELECT 1 FROM subscriptions s WHERE s.payment_id = p.id)"
       ).bind(payment.order_id),
       env.DB.prepare(
         "INSERT OR IGNORE INTO payment_events (id, order_id, provider_status, signature, payload_json) VALUES (?, ?, ?, ?, ?)"

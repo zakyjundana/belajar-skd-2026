@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#faf9f7">
+  <title>Donasi — Belajar SKD 2026</title>
+  <style>
+    :root{color-scheme:light;--ink:#1c1917;--sec:#57534e;--mut:#736c66;--line:#e7e5e4;--bg:#faf9f7;--card:#fff;--red:#c8102e;--redbg:#fdf0f1;--green:#15803d;--greenbg:#edf7f0}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+    a{color:var(--red);text-underline-offset:3px}
+    .top{height:64px;border-bottom:1px solid var(--line);background:var(--card);display:flex;align-items:center}
+    .wrap{width:min(920px,calc(100% - 32px));margin:auto}
+    .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:700;color:var(--ink);text-decoration:none}.back{font-size:13px;color:var(--mut)}
+    main{padding:42px 0 72px}
+    .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);gap:28px;align-items:start}
+    .intro h1{font-size:clamp(30px,5vw,42px);line-height:1.1;letter-spacing:-.04em;margin:0}
+    .intro>p{color:var(--sec);margin:14px 0 22px;max-width:58ch}
+    .benefits{list-style:none;margin:0;padding:0;display:grid;gap:10px;color:var(--sec)}
+    .benefits li{display:flex;gap:10px;align-items:flex-start}.tick{color:var(--green);font-weight:700}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 14px 38px rgba(28,25,23,.05)}
+    .card h2{font-size:20px;margin:0 0 5px}.muted{color:var(--mut);font-size:13px;margin:0 0 18px}
+    label{display:block;font-weight:600;font-size:13px;margin:16px 0 7px}
+    input{width:100%;height:48px;border:1px solid #d6d3d1;border-radius:9px;padding:0 13px;font:inherit;font-size:17px;color:var(--ink);background:#fff}
+    input:focus{outline:2px solid #f1b4bf;border-color:var(--red)}
+    .amount-help{font-size:12px;color:var(--mut);margin-top:7px}
+    button,.btn{min-height:46px;border-radius:9px;padding:9px 15px;font:inherit;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+    .primary{border:1px solid var(--red);background:var(--red);color:#fff;width:100%;margin-top:18px}
+    .primary:disabled{opacity:.55;cursor:not-allowed}
+    .secondary{border:1px solid var(--line);background:#fff;color:var(--ink)}
+    .message{display:none;border-radius:9px;background:#f5f5f4;padding:11px 13px;font-size:13px;margin:14px 0 0;color:var(--sec)}
+    .message.show{display:block}.message.error{background:var(--redbg);color:#9f1239}.message.success{background:var(--greenbg);color:#166534}
+    .status{display:flex;align-items:center;gap:9px;padding:12px;border-radius:10px;background:var(--greenbg);color:#166534;font-size:13px;margin-bottom:18px}
+    .invoice{display:none;margin-top:22px;border-top:1px solid var(--line);padding-top:20px}
+    .invoice.show{display:block}.invoice h3{font-size:16px;margin:0 0 8px}.due{font-size:26px;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+    .qr{width:min(100%,260px);aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;margin:16px auto;display:block}
+    .invoice-actions{display:grid;gap:9px;margin-top:14px}.invoice-actions a{min-height:44px;text-align:center;padding:10px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-size:13px}
+    .note{font-size:12px;color:var(--mut);margin-top:16px}
+    .gate{display:none;margin-top:14px;padding:13px;border-radius:10px;background:#f5f5f4;font-size:13px}
+    .gate.show{display:block}
+    @media(max-width:760px){main{padding-top:28px}.layout{grid-template-columns:1fr}.intro{padding-bottom:4px}}
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="top"><div class="wrap"><a class="brand" href="/">Belajar SKD 2026</a><a class="back" href="/">← Kembali ke belajar</a></div></header>
+  <main class="wrap">
+    <div class="layout">
+      <section class="intro">
+        <h1>Dukung belajar gratis, buka akses penuh.</h1>
+        <p>Belajar SKD dikembangkan secara mandiri. Donasi sepenuhnya sukarela: tidak ada paket, harga langganan, atau nominal wajib. Tentukan sendiri nominal yang ingin kamu berikan.</p>
+        <ul class="benefits">
+          <li><span class="tick">✓</span><span>Satu kali donasi terkonfirmasi membuka semua fitur belajar.</span></li>
+          <li><span class="tick">✓</span><span>Akses penuh berlaku permanen, tanpa biaya berulang.</span></li>
+          <li><span class="tick">✓</span><span>Materi, latihan per topik, tryout, dan sumber belajar terbuka dalam akun yang sama.</span></li>
+        </ul>
+      </section>
+      <section class="card" aria-live="polite">
+        <div id="accessStatus" class="status" hidden></div>
+        <h2>Donasi sukarela</h2>
+        <p class="muted">Pembayaran menggunakan QRIS melalui KlikQRIS.</p>
+        <div id="authGate" class="gate">Untuk mencatat donasi dan membuka akses pada akunmu, silakan <a href="/account.html?next=/donate.html">masuk atau buat akun</a> terlebih dahulu.</div>
+        <div id="paymentGate" class="gate">Pembayaran QRIS belum diaktifkan. Sistem donasi sudah disiapkan, tetapi transaksi belum bisa dibuat sampai kredensial KlikQRIS dan pengujian sandbox selesai.</div>
+        <form id="donationForm">
+          <label for="amount">Nominal donasi (Rupiah)</label>
+          <input id="amount" type="number" inputmode="numeric" min="1" max="9999000" step="1" placeholder="Contoh: 5000" required>
+          <p class="amount-help">Isi nominal sesuai kemampuanmu. QRIS maksimal Rp10.000.000 per transaksi; KlikQRIS dapat menambahkan kode unik ke total pembayaran.</p>
+          <button class="primary" id="createButton" type="submit">Lanjut ke pembayaran QRIS</button>
+        </form>
+        <div id="message" class="message" role="status"></div>
+        <section id="invoice" class="invoice">
+          <h3 id="invoiceTitle">Selesaikan pembayaran</h3>
+          <p class="muted">Nominal akhir yang harus dibayar</p>
+          <div id="amountDue" class="due">–</div>
+          <img id="qrImage" class="qr" alt="Kode QRIS donasi" hidden>
+          <div class="invoice-actions">
+            <a id="qrLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Buka QRIS / halaman pembayaran</a>
+            <a id="directLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Buka pembayaran KlikQRIS</a>
+          </div>
+          <p class="note" id="invoiceStatus">Menunggu pembayaran terkonfirmasi dari KlikQRIS.</p>
+        </section>
+        <p class="note">Akses baru terbuka setelah server menerima dan memverifikasi status pembayaran PAID dari KlikQRIS. Jangan mengirim bukti transfer sebagai pengganti verifikasi otomatis.</p>
+      </section>
+    </div>
+  </main>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const rupiah = (value) => "Rp" + Number(value || 0).toLocaleString("id-ID");
+  let activeOrder = "";
+  let pollTimer = null;
+  let currentAccess = null;
+
+  function message(text, type) {
+    const el = $("#message");
+    el.textContent = text || "";
+    el.className = "message" + (text ? " show" : "") + (type ? " " + type : "");
+  }
+  function stopPolling() {
+    if (pollTimer) clearInterval(pollTimer);
+    pollTimer = null;
+  }
+  function showInvoice(payment) {
+    $("#invoice").classList.add("show");
+    $("#amountDue").textContent = rupiah(payment.amountDue || payment.amount_due);
+    $("#invoiceTitle").textContent = payment.status === "PAID" ? "Donasi berhasil diterima" : "Selesaikan pembayaran";
+    const imageUrl = payment.qrisImage || payment.qris_image || payment.qrisUrl || payment.qris_url || "";
+    const qr = $("#qrImage");
+    qr.hidden = true;
+    qr.removeAttribute("src");
+    if (/^https:\/\//i.test(imageUrl) || /^data:image\//i.test(imageUrl)) {
+      qr.src = imageUrl;
+      qr.hidden = false;
+    }
+    const qrLink = $("#qrLink");
+    const link = payment.qrisUrl || payment.qris_url;
+    qrLink.hidden = !/^https:\/\//i.test(link || "");
+    if (!qrLink.hidden) qrLink.href = link;
+    const direct = $("#directLink");
+    direct.hidden = !/^https:\/\//i.test(payment.directUrl || payment.direct_url || "");
+    if (!direct.hidden) direct.href = payment.directUrl || payment.direct_url;
+    $("#invoiceStatus").textContent = payment.status === "PAID"
+      ? "Pembayaran terverifikasi. Akses penuh akunmu sudah aktif permanen."
+      : payment.status === "EXPIRED" ? "QRIS kedaluwarsa. Buat donasi baru untuk mendapatkan kode pembayaran."
+      : payment.status === "FAILED" ? "Invoice gagal dibuat. Silakan coba transaksi baru."
+      : "Menunggu pembayaran terkonfirmasi dari KlikQRIS.";
+  }
+  async function loadAccess() {
+    try {
+      const response = await fetch("/api/access", { credentials: "same-origin", cache: "no-store" });
+      const data = await response.json().catch(() => ({}));
+      currentAccess = data;
+      if (!data.authenticated) {
+        $("#authGate").classList.add("show");
+        $("#donationForm").hidden = true;
+      }
+      if (data.donated) {
+        $("#accessStatus").hidden = false;
+        $("#accessStatus").textContent = "Donasi sudah tercatat — akses penuh permanen aktif.";
+        $("#accessStatus").className = "status";
+      }
+      if (!data.paymentEnabled) {
+        $("#paymentGate").classList.add("show");
+        $("#createButton").disabled = true;
+      }
+    } catch {
+      message("Status akun tidak dapat diperiksa. Muat ulang halaman dan coba lagi.", "error");
+      $("#donationForm").hidden = true;
+    }
+  }
+  async function paymentStatus(orderId) {
+    try {
+      const response = await fetch("/api/payments/" + encodeURIComponent(orderId), {
+        credentials: "same-origin", cache: "no-store"
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.payment) throw new Error(data.error || "Status pembayaran belum tersedia.");
+      const payment = data.payment;
+      showInvoice(payment);
+      if (payment.status === "PAID") {
+        stopPolling();
+        await loadAccess();
+        message("Donasi berhasil. Semua fitur sudah terbuka di akunmu.", "success");
+      } else if (payment.status === "EXPIRED" || payment.status === "FAILED") {
+        stopPolling();
+        message("Invoice tidak lagi aktif. Kamu bisa membuat donasi baru.", "error");
+      }
+      return payment;
+    } catch (error) {
+      message(error.message, "error");
+      return null;
+    }
+  }
+  async function createDonation(event) {
+    event.preventDefault();
+    if (!currentAccess?.authenticated) {
+      $("#authGate").classList.add("show");
+      return;
+    }
+    if (!currentAccess.paymentEnabled) {
+      $("#paymentGate").classList.add("show");
+      return;
+    }
+    const amount = Number($("#amount").value);
+    if (!Number.isSafeInteger(amount) || amount < 1 || amount > 9999000) {
+      return message("Masukkan nominal Rupiah dari Rp1 sampai Rp9.999.000.", "error");
+    }
+    const button = $("#createButton");
+    button.disabled = true;
+    button.textContent = "Membuat invoice...";
+    message("", "");
+    try {
+      const key = crypto.randomUUID().replace(/-/g, "");
+      const response = await fetch("/api/checkout/create", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "Idempotency-Key": key },
+        body: JSON.stringify({ amount, idempotency_key: key })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.ok) throw new Error(data.error || "Invoice belum berhasil dibuat.");
+      activeOrder = data.orderId;
+      history.replaceState({}, "", "/donate.html?order=" + encodeURIComponent(activeOrder));
+      showInvoice(data);
+      message("Invoice siap. Selesaikan pembayaran dan halaman ini akan memeriksa statusnya otomatis.", "success");
+      const checked = await paymentStatus(activeOrder);
+      stopPolling();
+      if (checked?.status === "PENDING") pollTimer = setInterval(() => paymentStatus(activeOrder), 5000);
+    } catch (error) {
+      message(error.message, "error");
+    } finally {
+      button.disabled = !currentAccess?.paymentEnabled;
+      button.textContent = "Lanjut ke pembayaran QRIS";
+    }
+  }
+
+  $("#donationForm").addEventListener("submit", createDonation);
+  (async () => {
+    await loadAccess();
+    const order = new URLSearchParams(location.search).get("order");
+    if (order && currentAccess?.authenticated) {
+      activeOrder = order;
+      const payment = await paymentStatus(order);
+      if (payment?.status === "PENDING") pollTimer = setInterval(() => paymentStatus(activeOrder), 5000);
+    }
+  })();
+})();
+</script>
+</body>
+</html>

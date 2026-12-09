@@ -25,6 +25,7 @@
  --ease:cubic-bezier(.23,1,.32,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+.hidden{display:none!important}
 html{scrollbar-color:var(--line2) transparent;accent-color:var(--red)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;caret-color:var(--red)}
 ::selection{background:light-dark(#f6c9d0,#5a2a31);color:var(--ink)}
@@ -92,7 +93,7 @@ main.wrap{padding-top:40px;padding-bottom:80px}
 </style>
 <header><div class="wrap">
  <a class="logo" href="#beranda"><span class="flag" aria-hidden="true"></span>Belajar SKD 2026</a>
- <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="account.html">Akun</a></nav>
+ <nav id="nav" aria-label="Utama"><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#latihan">Latihan</a><a href="#tryout">Tryout</a><a href="/blog/">Artikel</a><a href="#sumber">Sumber</a><a href="/donate.html">Donasi</a><a href="account.html">Akun</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -139,6 +140,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <div><b id="cd">–</b><span>hari ke SKD</span></div>
    </div>
    <div class="row"><button class="pri" onclick="location.hash='tryout'">Mulai tryout</button><button onclick="location.hash='latihan'">Latihan per topik</button></div>
+   <div class="row"><a href="/donate.html" style="align-self:center;font-size:14px">Dukung lewat donasi →</a></div>
    <div class="reco"><h2>Mulai dari sini</h2><div id="reco"></div></div>
   </div>
   <div class="panel">
@@ -309,6 +311,30 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 
   </div>
  </div>
+</section>
+
+<style>
+.access-wrap{max-width:620px;margin:7vh auto;text-align:center}
+.access-wrap .panel{padding:clamp(24px,5vw,42px)}
+.access-mark{width:52px;height:52px;margin:0 auto 18px;border-radius:16px;background:var(--redbg);color:var(--red);display:grid;place-items:center;font-size:25px}
+.access-wrap p{color:var(--sec);margin:12px auto 0;max-width:52ch}
+.access-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+.access-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line2);text-decoration:none;color:var(--ink);font-weight:500}
+.access-actions a.primary{background:var(--btn);border-color:var(--btn);color:var(--btnink)}
+.access-help{margin-top:18px!important;font-size:12px}
+</style>
+<section class="view" id="v-akses">
+ <div class="access-wrap"><div class="panel">
+  <div class="access-mark" aria-hidden="true">♧</div>
+  <h1 id="access-title" style="font-size:clamp(26px,4vw,34px)">Memeriksa akses</h1>
+  <p id="access-copy">Kami sedang memeriksa status akses akunmu.</p>
+  <div class="access-actions">
+   <a id="access-login" class="primary" href="/account.html?next=/donate.html">Masuk atau daftar</a>
+   <a id="access-donate" class="primary" href="/donate.html">Donasi sekarang</a>
+   <a href="/donate.html">Tentang donasi</a>
+  </div>
+  <p class="access-help">Satu donasi terkonfirmasi membuka semua materi, latihan, tryout, dan sumber belajar tanpa masa kedaluwarsa.</p>
+ </div></div>
 </section>
 
 </main>
@@ -855,13 +881,50 @@ function initSkdCountdown(){
  }
 }
 
-/* ---------- router ---------- */
+/* ---------- router + permanent donation access ---------- */
 const V=['beranda','materi','latihan','tryout','sumber'];
-function route(){const h=location.hash.slice(1),v=V.includes(h)?h:'beranda';
+const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
+const accessState={checking:true,error:false,authenticated:false,requiresDonation:false,fullAccess:true};
+function renderAccessGate(){
+ const title=$('#access-title'),copy=$('#access-copy');
+ const login=$('#access-login'),donate=$('#access-donate');
+ if(accessState.checking){
+  title.textContent='Memeriksa akses';copy.textContent='Kami sedang memeriksa status akses akunmu.';
+ }else if(accessState.error){
+  title.textContent='Akses belum dapat diperiksa';copy.textContent='Koneksi ke layanan akun sedang bermasalah. Coba periksa lagi sebelum melanjutkan.';
+ }else if(!accessState.authenticated){
+  title.textContent='Masuk untuk membuka akses';copy.textContent='Buat akun atau masuk terlebih dahulu. Setelah itu kamu bisa memberikan donasi sukarela untuk membuka seluruh fitur.';
+ }else{
+  title.textContent='Buka semua fitur dengan donasi sukarela';copy.textContent='Tidak ada paket atau langganan. Tentukan sendiri nominal donasimu; setelah pembayaran terkonfirmasi, akses penuh aktif permanen.';
+ }
+ login.classList.toggle('hidden',accessState.authenticated||accessState.checking||accessState.error);
+ donate.classList.toggle('hidden',!accessState.authenticated||accessState.checking||accessState.error);
+}
+function route(){
+ const requested=location.hash.slice(1),target=V.includes(requested)?requested:'beranda';
+ const blocked=ACCESS_PROTECTED.has(target)&&(accessState.checking||accessState.error||(accessState.requiresDonation&&!accessState.fullAccess));
+ const v=blocked?'akses':target;
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id=='v-'+v));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+v));
- ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),sumber:()=>{}})[v]();window.scrollTo(0,0)}
-addEventListener('hashchange',route);route();initSkdCountdown();
+ if(blocked)renderAccessGate();
+ else ({beranda:home,materi,latihan:()=>latihan(1),tryout:()=>tryout(1),sumber:()=>{}})[v]();
+ window.scrollTo(0,0);
+}
+async function refreshDonationAccess(){
+ try{
+  const response=await fetch('/api/access',{credentials:'same-origin',cache:'no-store'});
+  const data=await response.json().catch(()=>({}));
+  accessState.checking=false;
+  accessState.error=!response.ok&&response.status!==401;
+  accessState.authenticated=Boolean(data.authenticated);
+  accessState.requiresDonation=Boolean(data.requiresDonation);
+  accessState.fullAccess=Boolean(data.fullAccess);
+ }catch{
+  accessState.checking=false;accessState.error=true;accessState.fullAccess=false;
+ }
+ route();
+}
+addEventListener('hashchange',route);route();refreshDonationAccess();initSkdCountdown();
 }
 </script>
 </body>
