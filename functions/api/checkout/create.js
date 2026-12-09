@@ -35,7 +35,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   const existing = await env.DB.prepare(
-    "SELECT order_id, amount_requested, amount_due, status, qris_url, qris_image, direct_url, expires_at FROM payments WHERE user_id = ? AND idempotency_key = ? LIMIT 1"
+    "SELECT order_id, amount_requested, amount_due, status, qris_url, direct_url, expires_at FROM payments WHERE user_id = ? AND idempotency_key = ? LIMIT 1"
   ).bind(user.id, idempotencyKey).first();
   if (existing) {
     if (Number(existing.amount_requested) !== amount) {
@@ -45,7 +45,7 @@ export async function onRequestPost({ request, env }) {
       ok: true, reused: true, orderId: existing.order_id,
       amountRequested: existing.amount_requested, amountDue: existing.amount_due,
       status: existing.status, qrisUrl: existing.qris_url,
-      qrisImage: existing.qris_image, directUrl: existing.direct_url,
+      qrisImage: existing.qris_url, directUrl: existing.direct_url,
       expiresAt: existing.expires_at
     });
   }
@@ -75,7 +75,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   const amountDue = parseIdr(invoice.total_amount);
-  const qrisImage = invoice.qris_image || invoice.qris_url || null;
+  const qrisUrl = invoice.qris_url || invoice.qris_image || null;
   if (invoice.order_id !== orderId || !invoice.signature || amountDue === null ||
       amountDue < amount || amountDue > MAX_QRIS_TOTAL_IDR ||
       (!invoice.qris_url && !invoice.qris_image && !invoice.direct_url)) {
@@ -86,9 +86,9 @@ export async function onRequestPost({ request, env }) {
   }
 
   await env.DB.prepare(
-    "UPDATE payments SET amount_due = ?, provider_signature = ?, qris_url = ?, qris_image = ?, direct_url = ?, expires_at = ?, provider_create_json = ?, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ?"
+    "UPDATE payments SET amount_due = ?, provider_signature = ?, qris_url = ?, direct_url = ?, expires_at = ?, provider_create_json = ?, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ?"
   ).bind(
-    amountDue, String(invoice.signature), invoice.qris_url || null, qrisImage,
+    amountDue, String(invoice.signature), qrisUrl,
     invoice.direct_url || null, invoice.expired_at || null,
     JSON.stringify({
       order_id: invoice.order_id, amount: invoice.amount,
@@ -100,8 +100,8 @@ export async function onRequestPost({ request, env }) {
 
   return json({
     ok: true, reused: false, orderId, amountRequested: amount,
-    amountDue, status: "PENDING", qrisUrl: invoice.qris_url || null,
-    qrisImage, directUrl: invoice.direct_url || null,
+    amountDue, status: "PENDING", qrisUrl,
+    qrisImage: invoice.qris_image || qrisUrl, directUrl: invoice.direct_url || null,
     expiresAt: invoice.expired_at || null
   }, 201);
 }
