@@ -582,6 +582,7 @@ function practiceFeedback(it,sel){
  const tkp=!!it.tkp,score=tkp?Number(it.w[sel]):(sel===it.a?5:0),passed=tkp?score===5:sel===it.a;
  const order=it.optionIndexes||it.o.map((_,i)=>i);
  const notes=it.raw?(tkp?it.raw.score_rationales:it.raw.option_explanations):null;
+ const hasDetailedNotes=!!(notes&&Object.keys(notes).length);
  const scales={
   5:'Respons paling efektif: proaktif, menyelesaikan kebutuhan utama, dan tetap sesuai prinsip serta prosedur.',
   4:'Respons cukup kuat, tetapi belum selengkap atau seefektif pilihan dengan skor tertinggi.',
@@ -590,23 +591,22 @@ function practiceFeedback(it,sel){
   1:'Respons paling lemah karena tidak menyelesaikan masalah atau berisiko bertentangan dengan prinsip kerja.'
  };
  const main=it.p||'Perhatikan kembali inti pertanyaan dan alasan pemilihan jawaban.';
- const selectedNote=notes&&notes[L[order[sel]]]?notes[L[order[sel]]]:tkp?(scales[score]+' '+main):(sel===it.a?'Pilihan ini merupakan kunci jawaban. ':'Pilihan ini belum memenuhi inti pertanyaan. Kunci jawaban: '+String(it.o[it.a])+'. ')+main;
- const options=it.o.map((option,i)=>{
+ const selectedDetail=notes&&notes[L[order[sel]]];
+ const selectedNote=selectedDetail|| (tkp?scales[score]:(sel===it.a?'Pilihan ini merupakan kunci jawaban. ':'Pilihan ini belum tepat. Kunci jawaban: '+String(it.o[it.a])+'. ')+main);
+ const options=(hasDetailedNotes||tkp)?it.o.map((option,i)=>{
   const original=order[i],detail=notes&&notes[L[original]];
-  let why=detail||'';
-  if(!why&&tkp)why=scales[Number(it.w[i])]+' '+main;
-  if(!why&&!tkp)why=(i===it.a?'Kunci jawaban. ':'Belum tepat. Jawaban yang memenuhi inti pertanyaan adalah "'+String(it.o[it.a])+'". ')+main;
+  const why=detail||(tkp?scales[Number(it.w[i])]:'');
   const isBest=tkp?Number(it.w[i])===5:i===it.a;
   const value=String(option).startsWith('<svg')?String(option):esc(option);
   const scoreLabel=tkp?'Skor '+it.w[i]+'/5':(isBest?'Kunci jawaban':'Bukan kunci');
   return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+esc(why)+'</p></article>';
- }).join('');
+ }).join(''):'';
+ const optionPanel=hasDetailedNotes?'<details class="pf-options" open><summary>Analisis setiap pilihan</summary><div>'+options+'</div></details>':tkp?'<details class="pf-options" open><summary>Skor tiap pilihan</summary><div>'+options+'</div></details>':'';
  const answerText=tkp?'Pilihanmu memperoleh skor '+score+' dari 5.':(passed?'Jawabanmu tepat.':'Jawabanmu belum tepat. Kunci jawaban: '+String(it.o[it.a])+'.');
  return '<section class="practice-feedback"><div class="pf-result '+(tkp?'':(passed?'ok':'no'))+'">'+(tkp?'':(passed?ico('check'):ico('x')))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
   +'<p class="pf-answer">'+esc(answerText)+'</p>'
   +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+esc(selectedNote)+'</p></div>'
-  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'
-  +'<details class="pf-options" open><summary>Analisis setiap pilihan</summary><div>'+options+'</div></details></section>';
+  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'+optionPanel+'</section>';
 }
 
 /* ---------- statistik ---------- */
