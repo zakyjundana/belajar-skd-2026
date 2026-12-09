@@ -602,7 +602,7 @@ function practiceFeedback(it,sel){
   return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+esc(why)+'</p></article>';
  }).join('');
  const answerText=tkp?'Pilihanmu memperoleh skor '+score+' dari 5.':(passed?'Jawabanmu tepat.':'Jawabanmu belum tepat. Kunci jawaban: '+String(it.o[it.a])+'.');
- return '<section class="practice-feedback"><div class="pf-result '+(passed?'ok':'no')+'">'+(passed?ico('check'):ico('x'))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
+ return '<section class="practice-feedback"><div class="pf-result '+(tkp?'':(passed?'ok':'no'))+'">'+(tkp?'':(passed?ico('check'):ico('x')))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
   +'<p class="pf-answer">'+esc(answerText)+'</p>'
   +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+esc(selectedNote)+'</p></div>'
   +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'
