@@ -603,7 +603,7 @@ function generatedNumericRationale(it,value){
  m=q.match(/Pembagian setara: (\d+) : (\d+) = (\d+) : \.\.\./);
  if(m&&Number.isFinite(v)&&v!==0){
   const left=Number(m[1])/Number(m[2]),right=Number(m[3])/v;
-  return 'Jika '+candidate+' dipilih, ruas kanan menjadi '+m[3]+' : '+candidate+' = '+right.toFixed(4)+', sedangkan rasio ruas kiri adalah '+m[1]+' : '+m[2]+' = '+left+'. Kedua rasio tidak sama. Nilai yang memenuhi adalah '+correct+'.';
+  return 'Jika '+candidate+' dipilih, ruas kanan menjadi '+m[3]+' : '+candidate+' = '+right.toLocaleString('id-ID',{maximumFractionDigits:4})+', sedangkan rasio ruas kiri adalah '+m[1]+' : '+m[2]+' = '+left+'. Kedua rasio tidak sama. Nilai yang memenuhi adalah '+correct+'.';
  }
  if(q.startsWith('Bilangan berikutnya dari deret:')){
   return 'Pola yang dijelaskan pada soal adalah '+p+' Nilai '+candidate+' tidak cocok sebagai suku berikutnya; pola menghasilkan '+correct+'.';
