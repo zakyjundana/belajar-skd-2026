@@ -122,7 +122,8 @@
     const $ = (selector) => document.querySelector(selector);
     const forms = ["loginForm","registerForm","forgotForm","resetForm"];
     let resetToken = "";
-    let verifyToken = "";\n    const requestedNext = new URLSearchParams(location.search).get("next") || "";\n    const safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
+    let verifyToken = "";\n    const requestedNext = new URLSearchParams(location.search).get("next") || "";
+    const safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
 
     function setMessage(message, type) {
       const el = $("#message");
@@ -251,7 +252,8 @@
         $("#authForms").classList.add("hidden");
         $("#signedIn").classList.remove("hidden");
         $("#userEmail").textContent = result.user.email;
-        $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";\n        if (safeNext) location.replace(safeNext);
+        $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
+        if (safeNext) location.replace(safeNext);
       } catch {}
     }
 
