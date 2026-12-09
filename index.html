@@ -149,6 +149,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   </div>
  </div>
  <section class="sect"><div class="head"><div><h2>Progres latihan</h2><p class="sm mut" style="margin-top:4px">Akurasi per topik, tersimpan di browser ini</p></div></div><div class="plist" id="prog"></div></section>
+ <section class="sect"><div class="head"><div><h2>Riwayat latihan</h2><p class="sm mut" style="margin-top:4px">Sesi latihan tersimpan terpisah dari hasil tryout.</p></div></div><div id="practice-hist"></div></section>
  <section class="sect"><div class="head"><h2>Riwayat tryout</h2></div><div id="hist"></div></section>
 </section>
 
@@ -190,6 +191,11 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mx{display:grid;grid-template-columns:repeat(3,76px);gap:8px;margin:12px 0}
 .pemb{margin-top:20px;padding:16px;border-radius:12px;background:var(--raised);font-size:15px;max-width:70ch}.pemb b{display:block;font-weight:600;margin-bottom:4px}.option-review summary{cursor:pointer;font-weight:600}.option-review ol{padding-left:22px;margin:10px 0 0}.option-review li+li{margin-top:8px}
 .verdict{display:flex;align-items:center;gap:8px;font-weight:600;margin-top:20px}.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+.practice-feedback{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--raised)}
+.pf-result{display:flex;align-items:center;gap:9px;font-weight:600;font-size:16px}.pf-result.ok{color:var(--ok)}.pf-result.no{color:var(--bad)}.pf-result .ico{width:20px;height:20px}
+.pf-answer{margin-top:8px;color:var(--sec);font-size:14px}.pf-main,.pf-selected{margin-top:14px;padding:12px;border-radius:9px;background:var(--card);font-size:14px}.pf-main b,.pf-selected b{display:block;margin-bottom:5px;font-weight:600}.pf-main p,.pf-selected p{color:var(--sec)}
+.pf-options{margin-top:14px}.pf-options summary{cursor:pointer;font-weight:600;font-size:14px}.pf-option{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.pf-option:last-child{border-bottom:0;padding-bottom:0}.pf-option b{display:block;font-weight:600}.pf-option small{display:block;margin-top:3px;color:var(--mut)}.pf-option p{margin-top:6px;color:var(--sec)}
+.pf-tag{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:5px;background:var(--okbg);color:var(--ok);font-size:11px;font-weight:600;vertical-align:1px}
 .lgrid{display:grid;grid-template-columns:minmax(0,264px) minmax(0,1fr);gap:40px;align-items:start}
 @media(max-width:800px){.lgrid{grid-template-columns:minmax(0,1fr);gap:24px}}
 .tlist{display:grid;gap:2px}
@@ -571,9 +577,41 @@ function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg')
  const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
  return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
 
+
+function practiceFeedback(it,sel){
+ const tkp=!!it.tkp,score=tkp?Number(it.w[sel]):(sel===it.a?5:0),passed=tkp?score===5:sel===it.a;
+ const order=it.optionIndexes||it.o.map((_,i)=>i);
+ const notes=it.raw?(tkp?it.raw.score_rationales:it.raw.option_explanations):null;
+ const hasDetailedNotes=!!(notes&&Object.keys(notes).length);
+ const scales={
+  5:'Respons paling efektif: proaktif, menyelesaikan kebutuhan utama, dan tetap sesuai prinsip serta prosedur.',
+  4:'Respons cukup kuat, tetapi belum selengkap atau seefektif pilihan dengan skor tertinggi.',
+  3:'Respons menunjukkan upaya awal, tetapi masih menyisakan kekurangan pada solusi atau tindak lanjut.',
+  2:'Respons kurang efektif karena belum menangani kebutuhan utama atau mengabaikan aspek penting.',
+  1:'Respons paling lemah karena tidak menyelesaikan masalah atau berisiko bertentangan dengan prinsip kerja.'
+ };
+ const main=it.p||'Perhatikan kembali inti pertanyaan dan alasan pemilihan jawaban.';
+ const selectedDetail=notes&&notes[L[order[sel]]];
+ const selectedNote=selectedDetail|| (tkp?scales[score]:(sel===it.a?'Pilihan ini merupakan kunci jawaban. ':'Pilihan ini belum tepat. Kunci jawaban: '+String(it.o[it.a])+'. ')+main);
+ const options=(hasDetailedNotes||tkp)?it.o.map((option,i)=>{
+  const original=order[i],detail=notes&&notes[L[original]];
+  const why=detail||(tkp?scales[Number(it.w[i])]:'');
+  const isBest=tkp?Number(it.w[i])===5:i===it.a;
+  const value=String(option).startsWith('<svg')?String(option):esc(option);
+  const scoreLabel=tkp?'Skor '+it.w[i]+'/5':(isBest?'Kunci jawaban':'Bukan kunci');
+  return '<article class="pf-option"><b>'+L[i]+'. '+value+(isBest?'<span class="pf-tag">'+(tkp?'Skor tertinggi':'Kunci')+'</span>':'')+'</b><small>'+scoreLabel+'</small><p>'+esc(why)+'</p></article>';
+ }).join(''):'';
+ const optionPanel=hasDetailedNotes?'<details class="pf-options" open><summary>Analisis setiap pilihan</summary><div>'+options+'</div></details>':tkp?'<details class="pf-options" open><summary>Skor tiap pilihan</summary><div>'+options+'</div></details>':'';
+ const answerText=tkp?'Pilihanmu memperoleh skor '+score+' dari 5.':(passed?'Jawabanmu tepat.':'Jawabanmu belum tepat. Kunci jawaban: '+String(it.o[it.a])+'.');
+ return '<section class="practice-feedback"><div class="pf-result '+(tkp?'':(passed?'ok':'no'))+'">'+(tkp?'':(passed?ico('check'):ico('x')))+(tkp?'Skor '+score+' dari 5':(passed?'Benar':'Belum tepat'))+'</div>'
+  +'<p class="pf-answer">'+esc(answerText)+'</p>'
+  +'<div class="pf-selected"><b>Alasan untuk jawabanmu</b><p>'+esc(selectedNote)+'</p></div>'
+  +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'+optionPanel+'</section>';
+}
+
 /* ---------- statistik ---------- */
-let ST=LS.get('skd26.stats',{});
-const rec=(k,score,max)=>{const s=ST[k]||{n:0,c:0};s.n+=max;s.c+=score;ST[k]=s;LS.set('skd26.stats',ST)};
+let ST=LS.get('skd26.practiceStats',{});
+const rec=(k,score,max)=>{const s=ST[k]||{n:0,c:0};s.n+=max;s.c+=score;ST[k]=s;LS.set('skd26.practiceStats',ST)};
 
 /* ---------- beranda ---------- */
 const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
@@ -590,6 +628,8 @@ function home(){const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+0
  const rec=Object.values(T).map(t=>({t,a:acc(t.k)})).sort((x,y)=>(x.a??-1)-(y.a??-1)||(y.t.b||0)-(x.t.b||0)).slice(0,4);
  $('#reco').innerHTML=rec.map(({t,a})=>`<button class="rrow" data-go="${t.k}"><span class="t">${t.n} ${t.b?NEW:''}<small>${t.s}${t.g?' · '+t.g:''} · ${a==null?'belum dicoba':'akurasi '+Math.round(a*100)+'%'}</small></span>${ico('arrow')}</button>`).join('');
  $('#prog').innerHTML=Object.keys(TOP).map(s=>`<div><h3>${s}</h3>${TOP[s].map(t=>{const a=acc(t.k),pc=a==null?0:Math.round(a*100);return `<div class="prow"><span>${t.n} ${t.b?NEW:''}</span><div class="bar"><i style="width:${pc}%"></i></div><span class="pc">${a==null?'–':pc+'%'}</span></div>`}).join('')}</div>`).join('');
+ const practiceHist=LS.get('skd26.practiceHist',[]);
+ $('#practice-hist').innerHTML=practiceHist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th>Topik</th><th class="n">Hasil</th><th class="n">Capaian</th></tr>${practiceHist.slice(0,8).map(h=>`<tr><td>${esc(h.d)}</td><td>${esc(h.subtest+' · '+h.title)}</td><td class="n">${h.tkp?h.bestScores+' skor 5':h.correct+' benar / '+h.total}</td><td class="n">${h.pct}%</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada sesi latihan. Pilih topik dan mulai latihan untuk membangun progres di sini.</p>';
  $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Lolos ambang':'Belum lolos'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
 $('#reco').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset.go;LSess=null;location.hash='latihan'}};
 
@@ -604,18 +644,34 @@ $('#mbody').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset
 /* ---------- latihan ---------- */
 let lk='kon',LSess=null;
 function tlist(){let h='';for(const s in TOP){h+=`<h4>${s}</h4>`;for(const t of TOP[s]){const n=GEN[t.k]?'∞':pool(t.k).length;h+=`<button class="${t.k==lk?'on':''}" data-k="${t.k}" aria-current="${t.k==lk}"><span>${t.n}${t.b?' <span class="new" title="Materi baru 2026"></span>':''}</span><span class="c">${n}</span></button>`}}$('#tlist').innerHTML=h}
+
+function savePracticeSession(S,key){
+ if(S.saved)return;
+ const topic=T[key],isTkp=!!(S.items[0]&&S.items[0].tkp),now=new Date();
+ const history=LS.get('skd26.practiceHist',[]);
+ history.unshift({d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),k:key,subtest:topic.s,title:topic.n,total:S.items.length,score:S.score,max:S.max,pct:S.max?Math.round(S.score/S.max*100):0,correct:S.correct,incorrect:S.incorrect,bestScores:S.bestScores,tkp:isTkp});
+ LS.set('skd26.practiceHist',history.slice(0,30));S.saved=true;
+}
 function latihan(anim){tlist();const t=T[lk];
- if(!LSess){const n=GEN[lk]?10:Math.min(10,pool(lk).length);$('#lbody').innerHTML=`<div class="qcard intro enter"><div class="qhead"><span>${t.s}${t.g?' · '+t.g:''}</span>${t.b?NEW:''}</div><h2>${t.n}</h2><ul>${M[lk].r.slice(0,3).map(x=>'<li>'+x+'</li>').join('')}</ul><p class="tip">${M[lk].t}</p><div class="row"><button class="pri" id="lstart">Mulai ${n} soal</button><span class="sm mut">${GEN[lk]?'Soal dibuat otomatis, berbeda setiap sesi':'Urutan soal dan pilihan diacak'}</span></div></div>`;
-  $('#lstart').onclick=()=>{LSess={items:draw(lk,n),i:0,sel:null,score:0,max:0};latihan(1)};return}
- const S=LSess;if(S.i>=S.items.length){const pc=Math.round(S.score/S.max*100);$('#lbody').innerHTML=`<div class="qcard enter"><div class="qhead"><span>${t.n}</span><span>Selesai</span></div><div class="big">${pc}%</div><p class="sec" style="margin-top:8px">Skor ${S.score} dari ${S.max}. ${pc>=70?'Sudah kuat, coba topik lain atau tryout penuh.':'Baca ringkasan materinya, lalu ulangi sesi ini.'}</p><div class="row"><button class="pri" id="lagain">Latihan lagi</button><button id="lmat">Baca materi</button></div></div>`;$('#lagain').onclick=()=>{LSess=null;latihan(1)};$('#lmat').onclick=()=>{mSel=t.s;location.hash='materi'};return}
- const it=S.items[S.i],rv=S.sel!==null,right=rv&&(it.tkp?it.w[S.sel]==5:S.sel===it.a);
- $('#lbody').innerHTML=`<div class="qcard${anim?' enter':''}"><div class="qhead"><span>${t.s} · ${t.n}</span><span>${S.i+1} / ${S.items.length}</span></div>${qHTML(it,S.sel,rv)}${rv?`<div class="row"><button class="pri" id="lnext">${S.i+1<S.items.length?'Soal berikutnya':'Lihat hasil'}</button></div>`:''}</div>`;
- if(rv){const v=document.createElement('div');v.className='verdict '+(right?'ok':'no');v.innerHTML=it.tkp?`${ico(right?'check':'x')}Skor ${it.w[S.sel]} dari 5`:`${ico(right?'check':'x')}${right?'Benar':'Belum tepat'}`;$('#lbody .opts').after(v);$('#lnext').focus({preventScroll:true});
-  $('#lnext').onclick=()=>{S.i++;S.sel=null;latihan(1);$('#lbody').scrollIntoView({block:'nearest'})}}}
+ if(!LSess){const n=GEN[lk]?10:Math.min(10,pool(lk).length);$('#lbody').innerHTML='<div class="qcard intro enter"><div class="qhead"><span>'+t.s+(t.g?' · '+t.g:'')+'</span>'+(t.b?NEW:'')+'</div><h2>'+t.n+'</h2><ul>'+M[lk].r.slice(0,3).map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="tip">'+M[lk].t+'</p><p class="sm mut">Setelah menjawab, pembahasan langsung muncul. Progres sesi ini tersimpan terpisah dari tryout.</p><div class="row"><button class="pri" id="lstart">Mulai '+n+' soal</button><span class="sm mut">'+(GEN[lk]?'Soal dibuat otomatis, berbeda setiap sesi':'Urutan soal dan pilihan diacak')+'</span></div></div>';
+  $('#lstart').onclick=()=>{LSess={items:draw(lk,n),i:0,sel:null,score:0,max:0,correct:0,incorrect:0,bestScores:0,saved:false};latihan(1)};return}
+ const S=LSess;
+ if(S.i>=S.items.length){
+  savePracticeSession(S,lk);
+  const pc=Math.round(S.score/S.max*100),isTkp=!!(S.items[0]&&S.items[0].tkp);
+  const detail=isTkp?S.bestScores+' dari '+S.items.length+' pilihan mendapat skor 5':S.correct+' benar · '+S.incorrect+' belum tepat';
+  $('#lbody').innerHTML='<div class="qcard enter"><div class="qhead"><span>'+t.n+'</span><span>Selesai · tersimpan</span></div><div class="big">'+pc+'%</div><p class="sec" style="margin-top:8px">Skor '+S.score+' dari '+S.max+' poin. '+detail+'. '+(pc>=70?'Pertahankan hasilnya, lalu coba topik lain atau tryout penuh.':'Baca ringkasan materi dan ulangi topik ini untuk memperkuat pemahaman.')+'</p><div class="row"><button class="pri" id="lagain">Ulangi topik</button><button id="lmat">Baca materi</button></div></div>';
+  $('#lagain').onclick=()=>{LSess=null;latihan(1)};$('#lmat').onclick=()=>{mSel=t.s;location.hash='materi'};return
+ }
+ const it=S.items[S.i],rv=S.sel!==null;
+ $('#lbody').innerHTML='<div class="qcard'+(anim?' enter':'')+'"><div class="qhead"><span>'+t.s+' · '+t.n+'</span><span>'+(S.i+1)+' / '+S.items.length+'</span></div>'+qHTML(it,S.sel,false)+(rv?practiceFeedback(it,S.sel):'')+(rv?'<div class="row"><button class="pri" id="lnext">'+(S.i+1<S.items.length?'Soal berikutnya':'Lihat hasil')+'</button></div>':'')+'</div>';
+ if(rv){$('#lnext').focus({preventScroll:true});$('#lnext').onclick=()=>{S.i++;S.sel=null;latihan(1);$('#lbody').scrollIntoView({block:'nearest'})}}
+}
 $('#tlist').onclick=e=>{const b=e.target.closest('button');if(b){lk=b.dataset.k;LSess=null;latihan(1)}};
 $('#lbody').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
- const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;rec(it.k,sc,5);latihan()});
-
+ const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;
+ if(it.tkp){if(sc===5)S.bestScores++}else if(i===it.a)S.correct++;else S.incorrect++;
+ rec(it.k,sc,5);latihan()});
 /* ---------- tryout ---------- */
 const COMP={TIU:{sil:4,ana:6,ind:3,hit:5,der:5,kec:2,cer:3,fan:2,fse:2,fma:3}};
 let TO=null,tick=null;
@@ -642,7 +698,7 @@ function tryout(anim){const B=$('#tbody');
 function clock(){const el=$('#timer');if(!el||!TO)return;const ms=Math.max(0,TO.end-Date.now()),m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000);el.textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;el.classList.toggle('low',ms<5*60000);const c=$('#tcount');if(c)c.textContent=`${Object.keys(TO.ans).length} dari 110 terjawab`}
 function startTick(){clearInterval(tick);tick=setInterval(()=>{if(!TO||TO.done)return clearInterval(tick);if(Date.now()>=TO.end)return finish();clock()},1000)}
 function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const sc={TWK:0,TIU:0,TKP:0},r=[];
- TO.items.forEach((it,i)=>{const a=TO.ans[i];if(a==null){r.push('k');return}const v=it.tkp?it.w[a]:(a===it.a?5:0);sc[it.s]+=v;r.push(it.tkp?String(it.w[a]):v?'b':'s');if(it.k)rec(it.k,v,5)});
+ TO.items.forEach((it,i)=>{const a=TO.ans[i];if(a==null){r.push('k');return}const v=it.tkp?it.w[a]:(a===it.a?5:0);sc[it.s]+=v;r.push(it.tkp?String(it.w[a]):v?'b':'s')});
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
  const h=LS.get('skd26.hist',[]);h.unshift({d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
