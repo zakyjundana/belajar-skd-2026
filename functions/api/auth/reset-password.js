@@ -5,7 +5,7 @@ import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js"
 
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
-  if (!env.DB) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
+  if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
 
   const body = await readJson(request);
   const token = typeof body?.token === "string" ? body.token : "";
