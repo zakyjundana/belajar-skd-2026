@@ -1,0 +1,96 @@
+name: Publish scheduled SKD articles
+
+on:
+  schedule:
+    # 08:17 WIB (Asia/Jakarta); GitHub may delay scheduled runs under load.
+    - cron: '17 8 * * *'
+      timezone: Asia/Jakarta
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Preview only; do not commit or deploy.'
+        required: true
+        default: true
+        type: boolean
+      preview_date:
+        description: 'Optional YYYY-MM-DD date for a dry-run preview.'
+        required: false
+        type: string
+      force_deploy:
+        description: 'Request a Cloudflare rebuild even if no post is due.'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scheduled-skd-article-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+      FORCE_DEPLOY: ${{ github.event_name == 'workflow_dispatch' && inputs.force_deploy || false }}
+    steps:
+      - name: Check out production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate pages for posts due in Jakarta
+        run: node scripts/publish-scheduled.mjs
+        env:
+          PUBLISH_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.preview_date || '' }}
+          ALLOW_FUTURE: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          SITE_URL: https://belajar-skd-2026.pages.dev
+
+      - name: Detect generated changes
+        id: changes
+        shell: bash
+        run: |
+          if [[ -n "$(git status --porcelain -- blog sitemap.xml)" ]]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify Cloudflare deploy hook is configured
+        if: ${{ env.DRY_RUN != 'true' && (steps.changes.outputs.has_changes == 'true' || env.FORCE_DEPLOY == 'true') }}
+        env:
+          CLOUDFLARE_PAGES_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [[ -z "$CLOUDFLARE_PAGES_DEPLOY_HOOK" ]]; then
+            echo "::error::Missing secret CLOUDFLARE_PAGES_DEPLOY_HOOK. Follow docs/AUTO_PUBLISHING.md."
+            exit 1
+          fi
+
+      - name: Commit published pages
+        if: ${{ env.DRY_RUN != 'true' && steps.changes.outputs.has_changes == 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog sitemap.xml
+          git commit -m "Publish scheduled SKD articles"
+          git push origin HEAD:main
+
+      - name: Trigger Cloudflare Pages production deployment
+        if: ${{ env.DRY_RUN != 'true' && (steps.changes.outputs.has_changes == 'true' || env.FORCE_DEPLOY == 'true') }}
+        env:
+          CLOUDFLARE_PAGES_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_HOOK }}
+        run: |
+          curl --fail-with-body --silent --show-error --request POST "$CLOUDFLARE_PAGES_DEPLOY_HOOK"
+          echo "Cloudflare Pages production deployment requested."
+
+      - name: Print dry-run result
+        if: ${{ env.DRY_RUN == 'true' }}
+        run: echo "Dry run complete. No files were committed and no deployment was triggered."
