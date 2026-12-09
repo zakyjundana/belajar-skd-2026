@@ -6,30 +6,21 @@
 2. GitHub Actions berjalan setiap hari pukul **08.17 WIB (Asia/Jakarta)**.
 3. Hanya artikel dengan tanggal publikasi sama dengan atau lebih awal dari tanggal Jakarta saat workflow berjalan yang dibuat menjadi halaman publik.
 4. Workflow memperbarui `blog/index.html`, halaman artikel, `blog/feed.xml`, dan `sitemap.xml`.
-5. Jika ada perubahan, workflow commit hasil publikasi ke `main`, lalu memanggil Cloudflare Pages Deploy Hook untuk membangun versi Production.
+5. Jika ada halaman baru, workflow commit hasil publikasi ke branch `main`.
+6. Repository sudah terhubung ke Cloudflare Pages dengan automatic deployments pada push ke `main`; push dari GitHub Actions itu otomatis membangun Production. Tidak perlu Deploy Hook atau token Cloudflare tambahan.
 
 URL artikel: `/blog/<slug>/`. Halaman indeks: `/blog/`.
 
-## Setup sekali saja: Cloudflare Pages Deploy Hook
+## Tes manual sebelum jadwal aktif
 
-1. Buka Cloudflare Dashboard → **Workers & Pages** → project **belajar-skd-2026**.
-2. Buka **Settings → Build → Deploy Hooks** (tergantung tampilan bisa berada di Settings → Builds).
-3. Buat hook bernama `scheduled-blog-publishing`, pilih branch **main**.
-4. Salin URL Deploy Hook. Jangan masukkan URL itu ke file repository atau chat.
-5. Buka GitHub repository → **Settings → Secrets and variables → Actions → New repository secret**.
-6. Nama secret: `CLOUDFLARE_PAGES_DEPLOY_HOOK`. Value: URL Deploy Hook dari Cloudflare.
+1. Pastikan PR sudah di-merge ke `main`, karena GitHub hanya menjalankan jadwal dari default branch.
+2. Buka tab **Actions** di repository.
+3. Pilih workflow **Publish scheduled SKD articles**.
+4. Klik **Run workflow** dan biarkan `dry_run` tercentang.
+5. Untuk simulasi tanggal, isi `preview_date` dengan format `YYYY-MM-DD`. Tanggal masa depan hanya diizinkan saat dry-run.
+6. Periksa log untuk melihat jumlah artikel yang akan diterbitkan. Dry-run tidak commit dan tidak memicu deployment.
 
-Deploy Hook adalah URL rahasia. Simpan hanya sebagai GitHub Actions secret. Jika URL bocor, hapus hook lama dan buat yang baru.
-
-## Tes manual
-
-1. Buka tab **Actions** di repository.
-2. Pilih workflow **Publish scheduled SKD articles**.
-3. Klik **Run workflow** dan biarkan `dry_run` tercentang.
-4. Untuk simulasi tanggal, isi `preview_date` dengan format `YYYY-MM-DD`. Tanggal masa depan hanya diizinkan saat dry-run.
-5. Periksa log. Dry-run tidak commit dan tidak men-trigger deploy.
-
-Untuk publikasi manual sungguhan, matikan `dry_run` dan jangan isi `preview_date`. `force_deploy` hanya untuk meminta build ulang bila diperlukan.
+Untuk publikasi manual sungguhan, matikan `dry_run` dan kosongkan `preview_date`. Workflow akan membuat halaman yang tanggal tayangnya sudah tiba lalu melakukan push ke `main`.
 
 ## Pemeliharaan konten
 
@@ -39,8 +30,8 @@ Jangan mengubah tanggal artikel yang sudah terbit tanpa memeriksa efek URL dan s
 
 ## Catatan operasional
 
-- Workflow harus berada di default branch `main` sebelum jadwal pertama.
-- GitHub dapat menunda eksekusi saat beban tinggi; 08.17 WIB bukan jaminan tayang tepat detik.
-- Jika commit sukses tetapi Deploy Hook gagal, jalankan manual dengan `dry_run` dimatikan dan `force_deploy` diaktifkan.
+- Workflow harus berada di default branch `main` sebelum jadwal berjalan.
+- Jadwal 08.17 WIB menghindari menit tepat jam, tetapi GitHub dapat menunda eksekusi saat beban tinggi.
+- Jika workflow gagal, periksa log pada tab Actions. Menjalankan ulang dengan `dry_run` tercentang aman untuk diagnosis.
 - `SITE_URL` saat ini `https://belajar-skd-2026.pages.dev`. Perbarui di workflow bila domain Production berubah.
 - Belum ada CMS/editor admin. Artikel dikelola melalui Markdown di GitHub.
