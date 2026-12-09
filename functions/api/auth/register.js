@@ -22,8 +22,8 @@ export async function onRequestPost({ request, env }) {
   const displayName = typeof body?.display_name === "string" ? body.display_name.trim().slice(0, 120) : null;
 
   if (!validEmail(email)) return errorResponse("Format email belum benar.");
-  if (password.length < 12 || password.length > 128) {
-    return errorResponse("Password harus 12-128 karakter.");
+  if (password.length < 8 || password.length > 128) {
+    return errorResponse("Password harus 8-128 karakter.");
   }
   if (await isRateLimited(env, request, "register", email, 5, 3600)) {
     return errorResponse("Terlalu banyak percobaan. Coba lagi satu jam lagi.", 429);

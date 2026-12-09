@@ -11,7 +11,7 @@ export async function onRequestPost({ request, env }) {
   const token = typeof body?.token === "string" ? body.token : "";
   const password = typeof body?.password === "string" ? body.password : "";
   if (!/^[a-f0-9]{64}$/i.test(token)) return errorResponse("Link reset tidak valid atau sudah kedaluwarsa.", 400);
-  if (password.length < 12 || password.length > 128) return errorResponse("Password harus 12-128 karakter.");
+  if (password.length < 8 || password.length > 128) return errorResponse("Password harus 8-128 karakter.");
   if (await isRateLimited(env, request, "reset-password", "", 5, 3600)) {
     return errorResponse("Terlalu banyak percobaan. Coba lagi nanti.", 429);
   }

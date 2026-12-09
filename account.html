@@ -83,8 +83,8 @@
             <label for="registerEmail">Email</label>
             <input id="registerEmail" name="email" type="email" autocomplete="email" maxlength="254" placeholder="nama@email.com" required>
             <label for="registerPassword">Password</label>
-            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" placeholder="Minimal 12 karakter" required>
-            <div class="strength">Gunakan minimal 12 karakter. Jangan gunakan password yang sama dengan akun lain.</div>
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Minimal 8 karakter" required>
+            <div class="strength">Gunakan minimal 8 karakter. Sebaiknya gunakan password unik yang sulit ditebak dan jangan gunakan password yang sama dengan akun lain.</div>
             <button class="primary" type="submit">Buat akun</button>
             <div class="links"><span class="small">Setelah daftar, cek inbox untuk verifikasi email.</span></div>
           </form>
@@ -98,9 +98,9 @@
 
           <form id="resetForm" class="hidden">
             <label for="newPassword">Password baru</label>
-            <input id="newPassword" type="password" autocomplete="new-password" minlength="12" maxlength="128" placeholder="Minimal 12 karakter" required>
+            <input id="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Minimal 8 karakter" required>
             <label for="confirmPassword">Ulangi password baru</label>
-            <input id="confirmPassword" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+            <input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" required>
             <button class="primary" type="submit">Simpan password baru</button>
           </form>
         </div>
@@ -208,8 +208,8 @@
 
     $("#registerForm").addEventListener("submit", async (event) => {
       event.preventDefault();
-      if ($("#registerPassword").value.length < 12) {
-        return setMessage("Password minimal 12 karakter.", "error");
+      if ($("#registerPassword").value.length < 8) {
+        return setMessage("Password minimal 8 karakter.", "error");
       }
       const result = await submitForm(event.currentTarget, "/api/auth/register", {
         display_name: $("#registerName").value.trim(),
@@ -229,7 +229,7 @@
     $("#resetForm").addEventListener("submit", async (event) => {
       event.preventDefault();
       const password = $("#newPassword").value;
-      if (password.length < 12) return setMessage("Password minimal 12 karakter.", "error");
+      if (password.length < 8) return setMessage("Password minimal 8 karakter.", "error");
       if (password !== $("#confirmPassword").value) return setMessage("Konfirmasi password belum sama.", "error");
       const result = await submitForm(event.currentTarget, "/api/auth/reset-password", {
         token: resetToken,
