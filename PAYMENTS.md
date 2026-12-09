@@ -1,15 +1,47 @@
 # KlikQRIS In-House Payment Foundation
 
-This branch adds the first server-side payment foundation for Belajar SKD 2026.
+This branch adds a server-side payment foundation and email/password account foundation for Belajar SKD 2026.
 It does not enable production checkout. The migration seeds draft plans as inactive.
 
 ## Architecture
 
 - Cloudflare Pages Functions: API endpoints.
-- Cloudflare D1: users, plans, payments, subscriptions and webhook event history.
+- Cloudflare D1: users, plans, payments, subscriptions, auth tokens, auth rate limits and webhook event history.
 - KlikQRIS In-House: dynamic QRIS create + status verification.
-- Google Identity Services: sign-in using a verified Google ID token.
-- Session: signed, HttpOnly, Secure, SameSite=Lax cookie.
+- Email/password accounts: PBKDF2-HMAC-SHA-256 password hashes with per-user random salt; verification and password-reset links.
+- Resend: transactional email delivery for verification and password resets.
+- Session: signed, HttpOnly, Secure, SameSite=Lax cookie; password reset increments session version and invalidates previous sessions.
+
+## Account routes
+
+- POST /api/auth/register
+- POST /api/auth/login
+- POST /api/auth/verify-email
+- POST /api/auth/resend-verification
+- POST /api/auth/forgot-password
+- POST /api/auth/reset-password
+- GET /api/auth/me
+- POST /api/auth/logout
+
+The account UI lives at /account.html and is linked from the main navigation. Registration requires a 12-128 character password and an email verification link. Verification tokens expire after 24 hours; password-reset tokens expire after 30 minutes. Tokens are random, single-use, and only their SHA-256 hashes are stored in D1.
+
+The password hash uses PBKDF2-HMAC-SHA-256 with 600,000 iterations and a per-account 16-byte random salt. Login and recovery endpoints have D1-backed per-IP/per-email rate limits. Do not lower the iteration count without a deliberate security and performance review.
+
+## Transactional email
+
+The implementation sends email through the Resend HTTP API from the server only. It requires:
+- RESEND_API_KEY (Secret)
+- EMAIL_FROM (plain text, e.g. "Belajar SKD <akun@your-verified-domain.com>")
+- PUBLIC_APP_URL (plain text; optional, defaults to the current Pages origin)
+
+Before real users register:
+1. Create a Resend account and API key.
+2. Verify a domain you control in Resend and configure the DNS records Resend provides.
+3. Configure the sender address using that verified domain.
+4. Add the variables above under Cloudflare Pages > Settings > Variables and Secrets > Preview.
+5. Set PUBLIC_APP_URL to the stable Preview branch URL if you need email links to always point at that hostname.
+
+Do not place email API keys in browser code or GitHub. If these Preview variables are not set, registration, resend verification and password reset are deliberately unavailable.
 
 ## KlikQRIS endpoints
 
@@ -22,22 +54,11 @@ Sandbox base URL: https://klikqris.com/api/sandbox
 
 The backend stores the returned transaction signature and compares it with the callback signature. It also calls the KlikQRIS status endpoint and checks order ID, signature and total amount before creating a subscription. The displayed amount must come from the provider's total_amount because KlikQRIS may add a unique amount.
 
-## API routes
+## D1 migrations
 
-- GET /api/health
-- GET /api/plans
-- POST /api/auth/google
-- GET /api/auth/me
-- POST /api/auth/logout
-- POST /api/checkout/create
-- GET /api/payments/{order_id}
-- POST /api/webhooks/klikqris
-
-Checkout accepts a plan code only. The amount is always read from the D1 plans table, never trusted from the browser. Checkout requires a logged-in user and an Idempotency-Key header (12-80 URL-safe characters).
-
-## D1 migration
-
-Apply migrations/0001_payment_foundation.sql to the D1 database named belajar-skd-payments.
+Apply these migrations in order to the D1 database named belajar-skd-payments:
+1. migrations/0001_payment_foundation.sql
+2. migrations/0002_email_password_auth.sql
 
 Two draft package rows are seeded inactive:
 - premium_30d: Rp49,000 / 30 days
@@ -47,38 +68,35 @@ These are planning values, not approved sale prices. Keep is_active = 0 until pr
 
 ## Preview-only configuration
 
-The Cloudflare Pages preview environment is configured with:
+The Cloudflare Pages preview environment is expected to use:
 - D1 binding: DB
 - KLIKQRIS_MODE=sandbox
 - PAYMENTS_ENABLED=false
-
-Production remains unchanged and has no payment database binding.
-
-Add these under Cloudflare Pages > Settings > Variables and Secrets > Preview:
-- SESSION_SECRET (Secret; long random value)
-- GOOGLE_CLIENT_ID (plain text; OAuth web client ID)
-- KLIKQRIS_API_KEY (Secret; KlikQRIS Sandbox credentials)
+- SESSION_SECRET (Secret)
+- RESEND_API_KEY (Secret)
+- EMAIL_FROM (plain text)
+- PUBLIC_APP_URL (plain text; optional)
+- KLIKQRIS_API_KEY (Secret; sandbox credentials, only when ready)
 - KLIKQRIS_MERCHANT_ID (plain text; sandbox merchant ID)
 
-Do not put API credentials in GitHub. Do not add production credentials to Preview.
+Production remains unchanged and has no payment database binding or auth secrets.
 
-After Google OAuth client setup, add the preview hostname to Authorized JavaScript origins. Use the preview branch hostname shown in Cloudflare Pages Deployments.
+## Before enabling sandbox payments
 
-## Before enabling sandbox
+1. Apply both D1 migrations to the Preview D1 database.
+2. Configure Resend sender domain and Preview email secrets.
+3. Ensure KlikQRIS sandbox credentials are enabled for this merchant account.
+4. Configure the KlikQRIS global webhook URL or use the per-invoice callback URL generated by checkout.
+5. Test create, pending, paid, expired, duplicate callback and amount/signature mismatch.
+6. Confirm a successful callback creates exactly one subscription.
 
-1. Add the Preview variables/secrets above.
-2. Ensure KlikQRIS sandbox credentials are enabled for this merchant account.
-3. Configure the KlikQRIS global webhook URL or use the per-invoice callback URL generated by checkout.
-4. Test create, pending, paid, expired, duplicate callback and amount/signature mismatch.
-5. Confirm a successful callback creates exactly one subscription.
-
-Only then set PAYMENTS_ENABLED=true in Preview.
+Keep PAYMENTS_ENABLED=false until those tests pass.
 
 ## Production gate
 
 Do not enable live mode until:
-- Google sign-in works on the production domain.
-- Production D1 binding is configured and migrated.
+- A production D1 binding is configured and both migrations are applied.
+- A verified production email sender and Resend API key are configured in Production secrets.
 - Live KlikQRIS API key and merchant ID are stored as Cloudflare secrets.
 - Pricing and Premium access rules are finalized.
 - A complete real-money smoke test and refund/support procedure are agreed.
@@ -87,4 +105,4 @@ Set KLIKQRIS_MODE=live only in the Production environment. Keep Preview in sandb
 
 ## Remaining product work
 
-The current static HTML application still stores learning progress in localStorage and has no account UI or Premium access checks. This branch lays the payment API foundation; it does not yet display Google sign-in, checkout UI, nor enforce Premium restrictions in the browser. A later frontend change must call these APIs and guard Premium features server-side.
+The learning application still stores learning progress in localStorage and has no server-side Premium feature enforcement. The account screen is now available, but Premium checkout UI and access enforcement in the learning interface are separate follow-up work.
