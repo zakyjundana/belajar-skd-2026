@@ -34,7 +34,7 @@ The backend sends email through the Resend HTTP API. Account registration, resen
 
 - `RESEND_API_KEY` — Secret; use a Resend key with Sending Access scoped to the verified sending domain.
 - `EMAIL_FROM` — plain text; recommended sender: `Belajar SKD 2026 <akun@mail.vibeshotstud.xyz>`.
-- `EMAIL_REPLY_TO` — optional plain-text email address for replies. Set this to the owner's existing primary inbox (for example, a personal Gmail). Replies then go to that inbox; the sender subdomain itself does not need a mailbox.
+- `EMAIL_REPLY_TO` — optional plain-text email address for replies. This is already configured in both Preview and Production to the owner's primary inbox. The code reads this variable; do not hardcode the mailbox address.
 - `PUBLIC_APP_URL` — already configured separately for Preview and Production.
 
 ### Domain and DNS setup
@@ -46,7 +46,7 @@ Use `mail.vibeshotstud.xyz` as the dedicated sending subdomain in Resend. The Cl
 3. Add only those generated records in Cloudflare DNS. Do not replace the existing apex MX or SPF records. If Resend reports a record-name conflict, stop and inspect it before changing anything.
 4. Verify the subdomain in Resend and confirm its sending status is ready.
 5. Create a restricted Sending Access API key for that verified domain.
-6. Add `RESEND_API_KEY`, `EMAIL_FROM`, and `EMAIL_REPLY_TO` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first.
+6. Add `RESEND_API_KEY` and `EMAIL_FROM` under Cloudflare Pages > Settings > Variables and Secrets for **Preview** first. `EMAIL_REPLY_TO` is already configured.
 7. Test registration, email verification, login, forgot password and reset password with a real inbox.
 8. Only after Preview passes, add the production Resend key and sender under **Production**.
 
@@ -66,7 +66,7 @@ The migrations below have already been applied to both databases:
 | Preview | `belajar-skd-payments` | `DB` | Migrated; separate from Production |
 | Production | `belajar-skd-production` | `DB` | Migrated; separate from Preview |
 
-Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend key or sender has been configured yet, so email delivery is not live.
+Both environments now have a `SESSION_SECRET`, a `PUBLIC_APP_URL`, an `EMAIL_REPLY_TO`, and `PAYMENTS_ENABLED=false`. The account API health check has been verified against Production and returns `database: true`. No Resend API key or sender has been configured yet, so email delivery is not live.
 
 Two draft package rows are seeded inactive:
 - `premium_30d`: Rp49,000 / 30 days
