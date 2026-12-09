@@ -67,10 +67,17 @@ export async function onRequestPost({ request, env }) {
       keterangan: "Donasi sukarela Belajar SKD 2026",
       callback_url: new URL("/api/webhooks/klikqris", new URL(request.url).origin).toString()
     });
-  } catch {
+  } catch (error) {
+    const diagnostic = error && error.diagnostic
+      ? error.diagnostic
+      : {
+          kind: error && error.name === "TimeoutError" ? "TIMEOUT" : "NETWORK_OR_PROVIDER_ERROR",
+          errorName: error && typeof error.name === "string" ? error.name.slice(0, 60) : "Error"
+        };
     await env.DB.prepare(
-      "UPDATE payments SET status = 'FAILED', updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ? AND status = 'PENDING'"
-    ).bind(paymentId).run();
+      "UPDATE payments SET status = 'FAILED', provider_create_json = ?, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now') WHERE id = ? AND status = 'PENDING'"
+    ).bind(JSON.stringify(diagnostic), paymentId).run();
+    console.error("KlikQRIS invoice creation failed", JSON.stringify({ orderId, ...diagnostic }));
     return errorResponse("Tidak dapat membuat invoice QRIS. Silakan coba lagi.", 502);
   }
 
