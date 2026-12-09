@@ -20,4 +20,3 @@ ON CONFLICT(code) DO UPDATE SET
   is_active = 1,
   updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now');
 
-ALTER TABLE payments ADD COLUMN qris_image TEXT;
