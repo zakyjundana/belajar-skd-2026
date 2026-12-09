@@ -188,7 +188,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .figrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 .figrow svg,.mx svg{width:76px;height:76px;border:1px solid var(--line2);border-radius:8px;background:var(--card)}
 .mx{display:grid;grid-template-columns:repeat(3,76px);gap:8px;margin:12px 0}
-.pemb{margin-top:20px;padding:16px;border-radius:12px;background:var(--raised);font-size:15px;max-width:70ch}.pemb b{display:block;font-weight:600;margin-bottom:4px}
+.pemb{margin-top:20px;padding:16px;border-radius:12px;background:var(--raised);font-size:15px;max-width:70ch}.pemb b{display:block;font-weight:600;margin-bottom:4px}.option-review summary{cursor:pointer;font-weight:600}.option-review ol{padding-left:22px;margin:10px 0 0}.option-review li+li{margin-top:8px}
 .verdict{display:flex;align-items:center;gap:8px;font-weight:600;margin-top:20px}.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
 .lgrid{display:grid;grid-template-columns:minmax(0,264px) minmax(0,1fr);gap:40px;align-items:start}
 @media(max-width:800px){.lgrid{grid-template-columns:minmax(0,1fr);gap:24px}}
@@ -281,6 +281,7 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 
 </main>
 
+<script src="/question-bank/batch-01.js"></script>
 <script>
 {
 /* ---------- util ---------- */
@@ -508,21 +509,41 @@ function gMat(){const sh=shuf(SYM).slice(0,3),fc=shuf([0,1,R(0,1)]),rule=R(0,1),
   q:'Tentukan gambar yang tepat untuk kotak kosong pada matriks berikut.<div class="mx">'+cells.map((c,i)=>i==8?qm:tile(c)).join('')+'</div>',p:rule?'Setiap bentuk muncul sekali di tiap baris dan kolom (pola Latin), warna isi ditentukan oleh kolom, dan jumlah titik ditentukan oleh baris.':'Bentuk ditentukan baris, jumlah titik sama dengan nomor kolom, dan isi berselang-seling seperti papan catur.'}}
 const GEN={hit:gHit,der:gDer,fan:gAna,fse:gSer,fma:gMat};
 
+/* ---------- bank soal orisinal Batch 01 ---------- */
+if (Array.isArray(window.SKD_BATCH_01?.questions)) {
+ window.SKD_BATCH_01.questions.forEach(item=>Q.push({...item}));
+}
+
 const pool=k=>Q.filter(x=>x.k==k);
 function inst(raw){if(!raw)return null;
  if(raw.gen)return{...raw.gen(),k:raw.k,gen:1};
- const base={k:raw.k,q:raw.q,p:raw.p||'',raw};
- if(raw.tkp){const idx=shuf([0,1,2,3,4]);return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>5-i)}}
- if(raw.fixed)return{...base,o:raw.o.slice(),a:raw.a};
- const idx=shuf(raw.o.map((_,i)=>i));return{...base,o:idx.map(i=>raw.o[i]),a:idx.indexOf(raw.a)}}
-const draw=(k,n)=>GEN[k]?Array.from({length:n},()=>inst({gen:GEN[k],k})):shuf(pool(k)).slice(0,n).map(inst);
+ const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
+ if(raw.tkp){
+  const idx=shuf([0,1,2,3,4]);
+  return{...base,tkp:1,o:idx.map(i=>raw.o[i]),w:idx.map(i=>Array.isArray(raw.scores)?raw.scores[i]:5-i),optionIndexes:idx};
+ }
+ if(raw.fixed)return{...base,o:raw.o.slice(),a:raw.a,optionIndexes:raw.o.map((_,i)=>i)};
+ const idx=shuf(raw.o.map((_,i)=>i));
+ return{...base,o:idx.map(i=>raw.o[i]),a:idx.indexOf(raw.a),optionIndexes:idx};
+}
+const draw=(k,n)=>{
+ const fixed=shuf(pool(k));
+ if(!GEN[k])return fixed.slice(0,n).map(inst);
+ const fixedCount=Math.min(fixed.length,Math.ceil(n*0.2));
+ const out=fixed.slice(0,fixedCount).map(inst);
+ while(out.length<n)out.push(inst({gen:GEN[k],k}));
+ return shuf(out);
+};
 
 /* ---------- render soal ---------- */
 function qHTML(it,sel,reveal){const isFig=String(it.o[0]||'').startsWith('<svg');
- const ops=it.o.map((o,i)=>{let c='opt',mark='';if(sel===i)c+=' sel';
+ const ops=it.o.map((o,i)=>{const optionContent=isFig?o:esc(o);let c='opt',mark='';if(sel===i)c+=' sel';
   if(reveal){if(it.tkp){if(it.w[i]==5)c+=' ok'}else if(i===it.a){c+=' ok';mark='<svg class="ico" aria-label="Jawaban benar"><use href="#i-check"/></svg>'}else if(sel===i){c+=' no';mark='<svg class="ico" aria-label="Jawabanmu"><use href="#i-x"/></svg>'}}
-  return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${o}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
- return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${it.p}</div>`:'')}
+  return `<button class="${c}" data-i="${i}" ${reveal?'tabindex="-1"':''}><span class="l">${L[i]}</span><span class="x">${optionContent}</span>${mark}${reveal&&it.tkp?`<span class="w">${it.w[i]}</span>`:''}</button>`}).join('');
+ const sourceNotes=reveal&&it.raw?(it.tkp?it.raw.score_rationales:it.raw.option_explanations):null;
+ const optionNotes=sourceNotes&&it.optionIndexes?it.optionIndexes.map((original,display)=>({letter:L[display],text:sourceNotes[L[original]]})).filter(x=>x.text):[];
+ const notesHtml=optionNotes.length?`<details class="pemb option-review"><summary>Analisis setiap pilihan</summary><ol>${optionNotes.map(x=>`<li><b>${x.letter}.</b> ${esc(x.text)}</li>`).join('')}</ol></details>`:'';
+ return `<div class="qtext">${it.q}</div><div class="opts${isFig?' fig':''}">${ops}</div>`+(reveal&&it.p?`<div class="pemb"><b>Pembahasan</b>${esc(it.p)}</div>`:'')+notesHtml}
 
 /* ---------- statistik ---------- */
 let ST=LS.get('skd26.stats',{});
@@ -570,7 +591,7 @@ $('#lbody').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b|
  const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;rec(it.k,sc,5);latihan()});
 
 /* ---------- tryout ---------- */
-const COMP={TIU:{sil:4,ana:6,ind:3,hit:4,der:5,kec:3,cer:3,fan:2,fse:2,fma:3}};
+const COMP={TIU:{sil:4,ana:6,ind:3,hit:5,der:5,kec:2,cer:3,fan:2,fse:2,fma:3}};
 let TO=null,tick=null;
 function build(){const tw=shuf(TOP.TWK.flatMap(t=>pool(t.k))).slice(0,30).map(inst);
  const ti=[];for(const [k,n] of Object.entries(COMP.TIU))ti.push(...draw(k,n));
