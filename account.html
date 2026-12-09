@@ -110,7 +110,7 @@
           <p class="sub">Kamu sudah login ke Belajar SKD 2026.</p>
           <div id="userEmail" style="font-weight:700;overflow-wrap:anywhere"></div>
           <div id="userName" class="small"></div>
-          <div class="account-actions"><a class="primary" href="/" style="width:auto;text-decoration:none;padding:11px 16px;height:auto;margin:0">Lanjut belajar</a><button id="logoutButton" class="secondary" type="button">Keluar</button></div>
+          <div class="account-actions"><a class="primary" href="/" style="width:auto;text-decoration:none;padding:11px 16px;height:auto;margin:0">Lanjut belajar</a><a class="secondary" href="/donate.html">Donasi & akses penuh</a><button id="logoutButton" class="secondary" type="button">Keluar</button></div>
         </div>
 
         <p class="small">Dengan membuat akun, kamu menyetujui penggunaan email untuk keamanan akun dan pemberitahuan penting terkait layanan.</p>
@@ -122,7 +122,7 @@
     const $ = (selector) => document.querySelector(selector);
     const forms = ["loginForm","registerForm","forgotForm","resetForm"];
     let resetToken = "";
-    let verifyToken = "";
+    let verifyToken = "";\n    const requestedNext = new URLSearchParams(location.search).get("next") || "";\n    const safeNext = requestedNext.startsWith("/") && !requestedNext.startsWith("//") ? requestedNext : "";
 
     function setMessage(message, type) {
       const el = $("#message");
@@ -251,7 +251,7 @@
         $("#authForms").classList.add("hidden");
         $("#signedIn").classList.remove("hidden");
         $("#userEmail").textContent = result.user.email;
-        $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";
+        $("#userName").textContent = result.user.displayName || "Akun Belajar SKD 2026";\n        if (safeNext) location.replace(safeNext);
       } catch {}
     }
 
