@@ -10,6 +10,7 @@ export async function isRateLimited(env, request, scope, identity, maximum, wind
   const key = await digestHex(material);
   const now = Math.floor(Date.now() / (windowSeconds * 1000)) * windowSeconds;
   const expiresAt = now + windowSeconds * 2;
+  await env.DB.prepare("DELETE FROM auth_rate_limits WHERE expires_at < ?").bind(now).run();
 
   const result = await env.DB.prepare(
     "INSERT INTO auth_rate_limits (rate_key, window_started, attempts, expires_at) VALUES (?, ?, 1, ?) " +
