@@ -207,9 +207,9 @@
       history.replaceState({}, "", "/donate.html?order=" + encodeURIComponent(activeOrder));
       showInvoice(data);
       message("Invoice siap. Selesaikan pembayaran dan halaman ini akan memeriksa statusnya otomatis.", "success");
-      await paymentStatus(activeOrder);
+      const checked = await paymentStatus(activeOrder);
       stopPolling();
-      if (data.status === "PENDING") pollTimer = setInterval(() => paymentStatus(activeOrder), 5000);
+      if (checked?.status === "PENDING") pollTimer = setInterval(() => paymentStatus(activeOrder), 5000);
     } catch (error) {
       message(error.message, "error");
     } finally {
