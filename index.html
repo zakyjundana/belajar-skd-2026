@@ -314,6 +314,8 @@ pre{background:var(--raised);padding:16px;border-radius:12px;font-size:13px;over
 </main>
 
 <script src="/question-bank/batch-01.js"></script>
+<script src="/question-bank/legacy-tiu-rationales.js"></script>
+<script src="/question-bank/legacy-tkp-rationales.js"></script>
 <script>
 {
 /* ---------- util ---------- */
@@ -545,6 +547,15 @@ const GEN={hit:gHit,der:gDer,fan:gAna,fse:gSer,fma:gMat};
 if (Array.isArray(window.SKD_BATCH_01?.questions)) {
  window.SKD_BATCH_01.questions.forEach(item=>Q.push({...item}));
 }
+const rationaleApplied=[],rationaleUnmatched=[];
+for(const spec of (window.SKD_LEGACY_RATIONALES||[])){
+ const item=Q.find(x=>x.k===spec.k&&x.q.includes(spec.needle)&&!x[spec.field]);
+ if(!item){rationaleUnmatched.push(spec.needle);continue}
+ item[spec.field]=Object.fromEntries(spec.why.map((why,i)=>[L[i],why]));
+ rationaleApplied.push(spec.k+":"+spec.needle);
+}
+window.SKD_LEGACY_RATIONALES_APPLIED=rationaleApplied.length;
+window.SKD_LEGACY_RATIONALES_UNMATCHED=rationaleUnmatched;
 
 const pool=k=>Q.filter(x=>x.k==k);
 function inst(raw){if(!raw)return null;
