@@ -11,6 +11,18 @@ This document describes the account and donation payment foundation. The product
 - KlikQRIS In-House: dynamic QRIS invoice creation and provider status verification.
 - Sessions: signed, HttpOnly, Secure, SameSite=Lax cookies.
 
+## Mandatory visitor registration
+
+- Every public site page, article, learning page, and static content asset requires a verified account session.
+- Visitors without a valid, email-verified session are redirected to `/account.html` with their requested path saved as `next`.
+- The account page remains public so visitors can register, verify their email, log in, recover their password, and log out.
+- All `/api/auth/*` routes remain reachable without a session for the registration and account lifecycle.
+- `/api/health` remains public for service monitoring.
+- `/api/webhooks/klikqris` remains public because KlikQRIS must be able to send payment notifications; its handler validates the provider signature and verifies status server-side.
+- All other API endpoints return a JSON `401 AUTH_REQUIRED` response unless the request has a valid session. The middleware uses the existing signed HttpOnly session cookie and verifies the session against D1, including email verification and session version.
+- A requested destination is kept briefly in browser local storage so it can survive the email-verification link opening in the same browser. It is cleared after a successful return redirect or after two hours.
+- This is an account-access gate, not a donation gate. Donation/payment switches remain independent and Production payments stay disabled.
+
 ## Donation product
 
 - Route: `/donate.html`.
