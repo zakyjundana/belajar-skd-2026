@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="refresh" content="0;url=https://belajarskd.pages.dev">
+  <title>Mengalihkan ke Belajar SKD</title>
+</head>
+<body>
+  <p>Alamat Belajar SKD sudah diperbarui. Mengalihkan ke
+    <a id="target" href="https://belajarskd.pages.dev">belajarskd.pages.dev</a>.
+  </p>
+  <script>
+    const destination = new URL(location.pathname + location.search + location.hash, "https://belajarskd.pages.dev");
+    document.getElementById("target").href = destination.href;
+    location.replace(destination.href);
+  </script>
+</body>
+</html>
