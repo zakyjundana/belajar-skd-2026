@@ -1,6 +1,6 @@
 import { emailDeliveryConfigured, sendVerificationEmail } from "../../_lib/email.js";
 import { createAuthToken } from "../../_lib/auth-tokens.js";
-import { hashPassword } from "../../_lib/password.js";
+import { hashPassword, isValidNewPassword } from "../../_lib/password.js";
 import { isRateLimited } from "../../_lib/rate-limit.js";
 import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js";
 
@@ -14,6 +14,7 @@ function validEmail(value) {
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
   if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
+  if (!env.PASSWORD_PEPPER) return errorResponse("Layanan keamanan password belum dikonfigurasi.", 503);
   if (!emailDeliveryConfigured(env)) return errorResponse("Email verifikasi belum dikonfigurasi oleh admin.", 503);
 
   const body = await readJson(request);
@@ -22,8 +23,8 @@ export async function onRequestPost({ request, env }) {
   const displayName = typeof body?.display_name === "string" ? body.display_name.trim().slice(0, 120) : null;
 
   if (!validEmail(email)) return errorResponse("Format email belum benar.");
-  if (password.length < 8 || password.length > 128) {
-    return errorResponse("Password harus 8-128 karakter.");
+  if (!isValidNewPassword(password)) {
+    return errorResponse("Password harus minimal 15 dan maksimal 128 karakter.");
   }
   if (await isRateLimited(env, request, "register", email, 5, 3600)) {
     return errorResponse("Terlalu banyak percobaan. Coba lagi satu jam lagi.", 429);
@@ -38,13 +39,13 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (!user) {
-    const passwordData = await hashPassword(password);
+    const passwordData = await hashPassword(password, env.PASSWORD_PEPPER);
     user = { id: crypto.randomUUID(), display_name: displayName };
     try {
       await env.DB.prepare(
-        "INSERT INTO users (id, email, display_name, password_hash, password_salt, password_iterations) VALUES (?, ?, ?, ?, ?, ?)"
+        "INSERT INTO users (id, email, display_name, password_hash, password_salt, password_iterations, password_version) VALUES (?, ?, ?, ?, ?, ?, ?)"
       ).bind(
-        user.id, email, displayName, passwordData.hash, passwordData.salt, passwordData.iterations
+        user.id, email, displayName, passwordData.hash, passwordData.salt, passwordData.iterations, passwordData.version
       ).run();
     } catch {
       return json({ ok: true, message: genericMessage }, 202);

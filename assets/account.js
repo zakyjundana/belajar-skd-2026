@@ -132,8 +132,8 @@
 
     $("#registerForm").addEventListener("submit", async (event) => {
       event.preventDefault();
-      if ($("#registerPassword").value.length < 8) {
-        return setMessage("Password minimal 8 karakter.", "error");
+      if (Array.from($("#registerPassword").value.normalize("NFKC")).length < 15) {
+        return setMessage("Password minimal 15 karakter. Kamu bisa memakai frasa sandi yang mudah diingat.", "error");
       }
       const result = await submitForm(event.currentTarget, "/api/auth/register", {
         display_name: $("#registerName").value.trim(),
@@ -153,7 +153,7 @@
     $("#resetForm").addEventListener("submit", async (event) => {
       event.preventDefault();
       const password = $("#newPassword").value;
-      if (password.length < 8) return setMessage("Password minimal 8 karakter.", "error");
+      if (Array.from(password.normalize("NFKC")).length < 15) return setMessage("Password minimal 15 karakter.", "error");
       if (password !== $("#confirmPassword").value) return setMessage("Konfirmasi password belum sama.", "error");
       const result = await submitForm(event.currentTarget, "/api/auth/reset-password", {
         token: resetToken,
