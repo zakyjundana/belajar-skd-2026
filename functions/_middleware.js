@@ -1,6 +1,6 @@
 import { getCurrentUser } from "./_lib/auth.js";
 
-const PUBLIC_PAGE_PATHS = new Set(["/account.html"]);
+const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris"
@@ -30,13 +30,6 @@ function unauthorizedApiResponse() {
 export async function onRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
-
-  // Keep the short account alias out of the protected-page redirect flow.
-  // The account form is served from /account.html.
-  if ((url.pathname === "/account" || url.pathname === "/account/") &&
-      (request.method === "GET" || request.method === "HEAD")) {
-    return Response.redirect(new URL("/account.html", url.origin).toString(), 308);
-  }
 
   // Registration, verification, login, password recovery, logout,
   // health checks, and the payment-provider webhook must remain reachable
