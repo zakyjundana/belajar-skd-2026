@@ -29,3 +29,8 @@ Inline CSS remains permitted for compatibility with the current UI. A future CSP
 ## Verification
 
 Check both static HTML and Pages Function responses on a Cloudflare Pages preview deployment. Verify the main page, account page, donation page, blog article, `/api/health`, and an unauthenticated protected route. Confirm the CSP does not block Google Fonts, Cloudflare Web Analytics RUM, the KlikQRIS QR image, or the app's same-origin scripts. The shared `/favicon.svg` is explicitly public so anonymous visitors do not receive an authentication redirect when the browser requests a favicon.
+
+
+## Referrer policy
+
+The account and donation pages use `strict-origin-when-cross-origin`, aligned with the global HTTP header. Cross-origin requests receive only the site origin, not the path or query string (which can contain email verification/reset tokens or a donation order ID). This also allows the Cloudflare Web Analytics beacon to send a Referer header, which Cloudflare currently documents as required for some Web Analytics ingestion paths. Do not replace this with `no-referrer` without also excluding these pages from Web Analytics.
