@@ -84,8 +84,8 @@
             <label for="registerEmail">Email</label>
             <input id="registerEmail" name="email" type="email" autocomplete="email" maxlength="254" placeholder="nama@email.com" required>
             <label for="registerPassword">Password</label>
-            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Minimal 8 karakter" required>
-            <div class="strength">Gunakan minimal 8 karakter. Sebaiknya gunakan password unik yang sulit ditebak dan jangan gunakan password yang sama dengan akun lain.</div>
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="15" maxlength="128" placeholder="Minimal 15 karakter" required>
+            <div class="strength">Gunakan minimal 15 karakter. Frasa sandi yang unik dan mudah diingat boleh menggunakan spasi; tidak perlu kombinasi huruf, angka, dan simbol tertentu.</div>
             <button class="primary" type="submit">Buat akun</button>
             <div class="links"><span class="small">Setelah daftar, cek inbox untuk verifikasi email.</span></div>
           </form>
@@ -99,9 +99,9 @@
 
           <form id="resetForm" class="hidden">
             <label for="newPassword">Password baru</label>
-            <input id="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Minimal 8 karakter" required>
+            <input id="newPassword" type="password" autocomplete="new-password" minlength="15" maxlength="128" placeholder="Minimal 15 karakter" required>
             <label for="confirmPassword">Ulangi password baru</label>
-            <input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" required>
+            <input id="confirmPassword" type="password" autocomplete="new-password" minlength="15" maxlength="128" required>
             <button class="primary" type="submit">Simpan password baru</button>
           </form>
         </div>
