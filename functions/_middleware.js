@@ -1,6 +1,30 @@
 import { getCurrentUser } from "./_lib/auth.js";
 
+const SECURITY_HEADERS = {
+  "Content-Security-Policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://klikqris.com https://*.klikqris.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cloudflareinsights.com; frame-src 'none'; upgrade-insecure-requests",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+  "X-Permitted-Cross-Domain-Policies": "none"
+};
+
+function withSecurityHeaders(response) {
+  const headers = new Headers(response.headers);
+  for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
+    headers.set(name, value);
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers
+  });
+}
+
 const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
+// The public account page needs this one same-origin bootstrap script before login.
+const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris"
@@ -8,6 +32,7 @@ const PUBLIC_API_PATHS = new Set([
 
 function isPublicRequest(pathname) {
   return PUBLIC_PAGE_PATHS.has(pathname) ||
+    PUBLIC_ASSET_PATHS.has(pathname) ||
     PUBLIC_API_PATHS.has(pathname) ||
     pathname.startsWith("/api/auth/");
 }
@@ -27,7 +52,7 @@ function unauthorizedApiResponse() {
   });
 }
 
-export async function onRequest(context) {
+async function handleRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
 
@@ -64,4 +89,10 @@ export async function onRequest(context) {
       "referrer-policy": "no-referrer"
     }
   });
+}
+
+
+export async function onRequest(context) {
+  const response = await handleRequest(context);
+  return withSecurityHeaders(response);
 }
