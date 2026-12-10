@@ -13,8 +13,8 @@ The previous Pages hostname is a redirect-only project. Its root is `legacy-redi
 - `script-src 'self' https://static.cloudflareinsights.com`: executable app scripts must be same-origin; Cloudflare Web Analytics' beacon host is explicitly allowed. Inline JavaScript was moved into local files and inline click handlers were replaced with event listeners.
 - `style-src 'self' 'unsafe-inline' https://fonts.googleapis.com`: inline style blocks/attributes are still used by the current UI; Google Fonts stylesheet is allowed.
 - `font-src`: same-origin, Google Fonts, and data URLs.
-- `img-src`: same-origin, data, blob URLs, and the KlikQRIS host for QR images.
-- `connect-src`: same-origin APIs (including the automatically injected Web Analytics beacon endpoint) and Google Fonts preconnect.
+- `img-src`: same-origin, data, blob URLs, and the KlikQRIS root/subdomains for QR images.
+- `connect-src`: same-origin APIs, Cloudflare Web Analytics RUM at `cloudflareinsights.com`, and Google Fonts preconnect.
 - `object-src 'none'`, `frame-src 'none'`, `frame-ancestors 'none'`, `base-uri 'self'`, and `form-action 'self'`.
 - HSTS is set to one year with subdomains. No preload directive is included.
 - `X-Frame-Options: DENY` provides legacy framing protection.
@@ -28,4 +28,4 @@ Inline CSS remains permitted for compatibility with the current UI. A future CSP
 
 ## Verification
 
-Check both static HTML and Pages Function responses on a Cloudflare Pages preview deployment. Verify the main page, account page, donation page, blog article, `/api/health`, and an unauthenticated protected route. Confirm the CSP does not block Google Fonts or the app's same-origin scripts.
+Check both static HTML and Pages Function responses on a Cloudflare Pages preview deployment. Verify the main page, account page, donation page, blog article, `/api/health`, and an unauthenticated protected route. Confirm the CSP does not block Google Fonts, Cloudflare Web Analytics RUM, the KlikQRIS QR image, or the app's same-origin scripts. The shared `/favicon.svg` is explicitly public so anonymous visitors do not receive an authentication redirect when the browser requests a favicon.
