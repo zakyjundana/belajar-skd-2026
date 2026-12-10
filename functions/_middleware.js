@@ -1,7 +1,7 @@
 import { getCurrentUser } from "./_lib/auth.js";
 
 const SECURITY_HEADERS = {
-  "Content-Security-Policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://klikqris.com https://*.klikqris.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cloudflareinsights.com; frame-src 'none'; upgrade-insecure-requests",
+  "Content-Security-Policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://klikqris.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; frame-src 'none'; upgrade-insecure-requests",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
   "X-Content-Type-Options": "nosniff",
   "X-Frame-Options": "DENY",
@@ -24,7 +24,7 @@ function withSecurityHeaders(response) {
 
 const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
 // The public account page needs this one same-origin bootstrap script before login.
-const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js"]);
+const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris"
