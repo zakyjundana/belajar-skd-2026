@@ -23,6 +23,8 @@ function withSecurityHeaders(response) {
 }
 
 const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
+// The public account page needs this one same-origin bootstrap script before login.
+const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris"
@@ -30,6 +32,7 @@ const PUBLIC_API_PATHS = new Set([
 
 function isPublicRequest(pathname) {
   return PUBLIC_PAGE_PATHS.has(pathname) ||
+    PUBLIC_ASSET_PATHS.has(pathname) ||
     PUBLIC_API_PATHS.has(pathname) ||
     pathname.startsWith("/api/auth/");
 }
