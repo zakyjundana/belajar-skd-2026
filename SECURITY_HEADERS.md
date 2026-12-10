@@ -10,11 +10,11 @@ The previous Pages hostname is a redirect-only project. Its root is `legacy-redi
 ## Policy
 
 - `default-src 'self'`: same-origin by default.
-- `script-src 'self'`: executable scripts must be same-origin. Inline JavaScript was moved into local files and inline click handlers were replaced with event listeners.
+- `script-src 'self' https://static.cloudflareinsights.com`: executable app scripts must be same-origin; Cloudflare Web Analytics' beacon host is explicitly allowed. Inline JavaScript was moved into local files and inline click handlers were replaced with event listeners.
 - `style-src 'self' 'unsafe-inline' https://fonts.googleapis.com`: inline style blocks/attributes are still used by the current UI; Google Fonts stylesheet is allowed.
 - `font-src`: same-origin, Google Fonts, and data URLs.
-- `img-src`: same-origin, data, and blob URLs.
-- `connect-src`: same-origin APIs and Google Fonts preconnect.
+- `img-src`: same-origin, data, blob URLs, and the KlikQRIS host for QR images.
+- `connect-src`: same-origin APIs (including the automatically injected Web Analytics beacon endpoint) and Google Fonts preconnect.
 - `object-src 'none'`, `frame-src 'none'`, `frame-ancestors 'none'`, `base-uri 'self'`, and `form-action 'self'`.
 - HSTS is set to one year with subdomains. No preload directive is included.
 - `X-Frame-Options: DENY` provides legacy framing protection.
