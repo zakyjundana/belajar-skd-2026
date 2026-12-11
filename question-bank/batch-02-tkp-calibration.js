@@ -1,7 +1,7 @@
-/* Editorial TKP calibration for 19 high-priority archetypes.
+/* Editorial TKP calibration for 27 flagged archetypes (19 high-priority and 8 medium-priority).
    Loads after the Batch 02 editorial sidecar and before assets/app.js.
    This is an internal learning rubric, not an official BKN answer key. */
-(function applyTkpScoreCalibration19() {
+(function applyTkpScoreCalibration27() {
   const definitions = {
   "TKP-003": {
     "topic": "Kerja sama",
@@ -591,7 +591,255 @@
         "explanation": "Menjelaskan standar dan tahap layanan, memeriksa opsi prioritas yang sah, serta memberi pembaruan status mengelola harapan secara jujur."
       }
     }
-  }
+  },
+    "TKP-006": {
+      "topic": "Komunikasi",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Menyalahkan petugas lain yang menyampaikan informasi sebelumnya.",
+          "score": 2,
+          "explanation": "Menyalahkan petugas lain tanpa memeriksa informasi yang keliru mengalihkan tanggung jawab dan tidak membantu warga memahami persyaratan yang berlaku."
+        },
+        "2": {
+          "expected": "Mengakhiri percakapan dan meminta warga membaca pengumuman sendiri.",
+          "score": 1,
+          "explanation": "Mengakhiri percakapan tanpa membantu klarifikasi meninggalkan kebutuhan warga, memperbesar ketegangan, dan membuat informasi resmi tidak benar-benar dapat diakses."
+        },
+        "3": {
+          "expected": "Mengulang istilah teknis dari aturan tanpa memeriksa pemahaman warga.",
+          "score": 3,
+          "explanation": "Mengacu pada aturan menjaga ketepatan informasi, tetapi mengulang istilah teknis tanpa menyesuaikan bahasa dan memeriksa pemahaman belum menyelesaikan kesalahpahaman."
+        },
+        "4": {
+          "expected": "Membalas dengan nada sama agar warga memahami batas kesopanan.",
+          "score": 4,
+          "explanation": "Menjaga nada tetap tenang dan menyampaikan inti perubahan sesuai aturan merupakan langkah yang lebih konstruktif, tetapi belum memeriksa pemahaman warga atau menunjukkan kanal klarifikasi.",
+          "replacement": "Menjaga nada tetap tenang dan menyampaikan inti perubahan sesuai aturan, tetapi belum memeriksa pemahaman warga atau menunjukkan kanal klarifikasi."
+        },
+        "5": {
+          "expected": "Mendengarkan tanpa menyela, menjelaskan perubahan dengan bahasa sederhana dan bukti resmi, lalu menunjukkan kanal klarifikasi.",
+          "score": 5,
+          "explanation": "Mendengar tanpa menyela, menjelaskan dengan bahasa yang mudah dipahami dan bukti resmi, lalu memberi kanal klarifikasi menangani emosi sekaligus kebutuhan informasi warga."
+        }
+      }
+    },
+    "TKP-010": {
+      "topic": "Keamanan informasi",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Menolak membantu sama sekali meski ada prosedur pemulihan.",
+          "score": 3,
+          "explanation": "Tidak membagikan kredensial menjaga kontrol akses, tetapi menolak membantu melalui prosedur pemulihan yang tersedia membuat rekan tetap terhambat dan mengabaikan kolaborasi."
+        },
+        "2": {
+          "expected": "Memakai satu akun bersama agar pekerjaan cepat selesai.",
+          "score": 1,
+          "explanation": "Menggunakan akun bersama menghilangkan akuntabilitas pemilik tindakan, melemahkan kontrol akses, dan menyulitkan penelusuran aktivitas ketika terjadi insiden."
+        },
+        "3": {
+          "expected": "Mengirim kata sandi melalui pesan pribadi yang dianggap aman.",
+          "score": 2,
+          "explanation": "Mengirim kata sandi melalui pesan pribadi tetap membuka kredensial kepada kanal yang tidak dirancang untuk pemulihan akun dan tidak menghilangkan risiko penyalahgunaan."
+        },
+        "4": {
+          "expected": "Memberikan kata sandi sementara lalu menggantinya nanti.",
+          "score": 4,
+          "explanation": "Tidak membagikan kata sandi dan mengarahkan rekan ke pemulihan resmi menjaga batas akses, tetapi belum membantu menghubungi dukungan TI atau memastikan akses pulih.",
+          "replacement": "Tidak membagikan kata sandi dan mengarahkan rekan ke prosedur pemulihan akun resmi, tetapi belum membantu menghubungi dukungan TI atau memastikan akses kembali pulih."
+        },
+        "5": {
+          "expected": "Tidak membagikan kata sandi, membantu rekan memakai prosedur pemulihan akun resmi, dan menghubungi dukungan TI bila perlu.",
+          "score": 5,
+          "explanation": "Menjaga kerahasiaan kredensial sambil membantu pemulihan lewat prosedur resmi dan dukungan TI menyelesaikan kebutuhan kerja tanpa mengorbankan kontrol akses."
+        }
+      }
+    },
+    "TKP-013": {
+      "topic": "Empati",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Mengalihkan pemohon ke loket lain tanpa penjelasan.",
+          "score": 3,
+          "explanation": "Mengalihkan pemohon mungkin mengarahkannya ke layanan yang lebih sesuai, tetapi tanpa penjelasan tentang alasan, tujuan, atau langkah berikutnya pemohon tetap kebingungan."
+        },
+        "2": {
+          "expected": "Mempercepat percakapan agar antrean segera berkurang.",
+          "score": 1,
+          "explanation": "Memotong interaksi demi mengurangi antrean mengutamakan kecepatan petugas daripada kebutuhan pemohon dan berisiko menghasilkan layanan yang keliru."
+        },
+        "3": {
+          "expected": "Meminta pemohon datang kembali dengan pendamping tanpa menilai kebutuhan.",
+          "score": 2,
+          "explanation": "Meminta pemohon membawa pendamping tanpa menilai kebutuhannya memindahkan beban komunikasi kepada pemohon dan dapat mengurangi kemandirian serta martabatnya."
+        },
+        "4": {
+          "expected": "Menyelesaikan kalimat pemohon dan langsung mengambil kesimpulan.",
+          "score": 4,
+          "explanation": "Memberi waktu dan mendengarkan pemohon menunjukkan perhatian, tetapi belum mengajukan pertanyaan klarifikasi untuk memastikan kebutuhan yang sebenarnya sebelum menyimpulkan.",
+          "replacement": "Memberi waktu kepada pemohon untuk menyampaikan masalahnya dan mendengarkan, tetapi belum mengajukan pertanyaan klarifikasi untuk memastikan kebutuhan yang sebenarnya."
+        },
+        "5": {
+          "expected": "Memberi waktu, mengajukan pertanyaan klarifikasi yang sopan, memastikan kebutuhan dipahami, dan menjelaskan pilihan bantuan.",
+          "score": 5,
+          "explanation": "Memberi ruang bicara, mengklarifikasi dengan sopan, memastikan pemahaman, dan menjelaskan pilihan bantuan menunjukkan empati yang menghormati pemohon sekaligus menghasilkan tindak lanjut tepat."
+        }
+      }
+    },
+    "TKP-024": {
+      "topic": "Pelayanan inklusif",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Menyarankan pengguna memakai layanan lain yang tidak setara.",
+          "score": 1,
+          "explanation": "Mengarahkan pengguna ke layanan yang tidak setara mengurangi hak aksesnya dan menjadikan disabilitas sebagai alasan untuk menerima mutu layanan yang lebih rendah."
+        },
+        "2": {
+          "expected": "Meminta pengguna menunggu sampai sistem diperbarui tanpa alternatif.",
+          "score": 3,
+          "explanation": "Menunggu perbaikan sistem mengakui adanya hambatan akses dan menghindari jalan pintas yang tidak aman, tetapi tanpa bantuan sementara kebutuhan pengguna tetap tidak terpenuhi."
+        },
+        "3": {
+          "expected": "Menggunakan perangkat milik pribadi tanpa izin dan prosedur.",
+          "score": 2,
+          "explanation": "Memakai perangkat pribadi tanpa izin atau prosedur dapat mengekspos data dan melewati kontrol instansi, meskipun maksudnya membantu pengguna."
+        },
+        "4": {
+          "expected": "Meminta pengguna membawa pendamping setiap kali datang.",
+          "score": 4,
+          "explanation": "Memberikan bantuan langsung untuk menyelesaikan kebutuhan saat ini merupakan langkah awal, tetapi belum menyediakan alternatif akses yang setara atau mengusulkan perbaikan sistem.",
+          "replacement": "Menawarkan bantuan langsung untuk menyelesaikan kebutuhan pengguna saat ini, tetapi belum memastikan alternatif akses yang setara atau melaporkan kebutuhan perbaikan sistem."
+        },
+        "5": {
+          "expected": "Menyediakan bantuan dan alternatif akses yang setara, lalu melaporkan kebutuhan aksesibilitas untuk perbaikan sistem.",
+          "score": 5,
+          "explanation": "Menyediakan dukungan dan alternatif yang setara sekarang, lalu melaporkan hambatan untuk perbaikan sistem, menjaga akses langsung sekaligus mendorong layanan yang inklusif."
+        }
+      }
+    },
+    "TKP-032": {
+      "topic": "Penyelesaian masalah",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Menerapkan solusi sementara tanpa mencatat dampaknya.",
+          "score": 3,
+          "explanation": "Solusi sementara dapat menjaga layanan tetap berjalan, tetapi tanpa catatan dampak petugas kehilangan bukti untuk menilai efektivitas dan mencegah gangguan berulang."
+        },
+        "2": {
+          "expected": "Mengabaikan gangguan selama layanan masih bisa berjalan.",
+          "score": 2,
+          "explanation": "Membiarkan gangguan karena layanan belum berhenti total mengabaikan dampak kumulatif dan risiko memburuk, sehingga penyebabnya tetap tidak ditangani."
+        },
+        "3": {
+          "expected": "Menyalahkan operator yang terakhir bertugas.",
+          "score": 1,
+          "explanation": "Menyalahkan operator tanpa bukti mengalihkan perhatian dari penyebab masalah, berisiko menciptakan tuduhan tidak adil, dan tidak memulihkan mutu layanan."
+        },
+        "4": {
+          "expected": "Mengganti seluruh perangkat tanpa diagnosis.",
+          "score": 4,
+          "explanation": "Mencatat gangguan dan meminta pemeriksaan teknis merupakan langkah awal yang terarah, tetapi belum mengumpulkan kronologi penyebab atau memantau efektivitas perbaikan.",
+          "replacement": "Mencatat waktu gangguan dan meminta petugas teknis memeriksa perangkat, tetapi belum mengumpulkan kronologi penyebab atau memantau efektivitas perbaikan."
+        },
+        "5": {
+          "expected": "Mengumpulkan kronologi dan data, menguji kemungkinan penyebab, melibatkan pihak teknis, dan memantau hasil perbaikan.",
+          "score": 5,
+          "explanation": "Mengumpulkan kronologi, menguji dugaan dengan data, melibatkan tenaga teknis, dan memantau hasil menyelesaikan akar masalah serta mencegah gangguan berulang."
+        }
+      }
+    },
+    "TKP-035": {
+      "topic": "Kreativitas kerja",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Menerapkan seluruh ide sekaligus tanpa uji.",
+          "score": 1,
+          "explanation": "Menerapkan semua perubahan sekaligus tanpa pengujian dapat mengganggu proses layanan, membuat sumber kesalahan sulit diketahui, dan mengabaikan kontrol perubahan."
+        },
+        "2": {
+          "expected": "Memilih ide paling menarik tanpa mengukur manfaat.",
+          "score": 3,
+          "explanation": "Memilih ide yang tampak menarik menunjukkan inisiatif, tetapi tanpa ukuran manfaat dan dampak keputusan bertumpu pada kesan, bukan bukti."
+        },
+        "3": {
+          "expected": "Menolak ide karena belum pernah dilakukan sebelumnya.",
+          "score": 2,
+          "explanation": "Menolak usulan hanya karena belum pernah dicoba menutup ruang inovasi dan tidak menilai apakah perubahan dapat diuji secara aman."
+        },
+        "4": {
+          "expected": "Mengubah proses langsung tanpa persetujuan pemilik proses.",
+          "score": 4,
+          "explanation": "Membahas usulan dengan pemilik proses dan meminta persetujuan awal menghormati tata kelola, tetapi belum menyiapkan uji terbatas atau ukuran keberhasilan.",
+          "replacement": "Membahas usulan dengan pemilik proses dan meminta persetujuan awal, tetapi belum menyiapkan uji terbatas atau ukuran keberhasilan."
+        },
+        "5": {
+          "expected": "Mengajak tim memetakan proses, memilih perubahan yang aman, menguji hasil, dan mendokumentasikan standar baru.",
+          "score": 5,
+          "explanation": "Memetakan proses bersama tim, memilih perubahan aman, menguji manfaat, dan mendokumentasikan standar membuat inovasi terukur serta dapat dipertanggungjawabkan."
+        }
+      }
+    },
+    "TKP-038": {
+      "topic": "Pengambilan perspektif",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Hanya meminta masukan dari pengguna yang paling aktif.",
+          "score": 3,
+          "explanation": "Meminta masukan pengguna aktif membuka ruang partisipasi, tetapi sampelnya bias dan dapat melewatkan hambatan kelompok yang kurang terdengar."
+        },
+        "2": {
+          "expected": "Menghapus kebijakan tanpa mengukur dampaknya.",
+          "score": 1,
+          "explanation": "Menghapus kebijakan tanpa menilai dampak dan konsekuensi dapat menciptakan masalah baru serta menghilangkan dasar keputusan yang dapat dipertanggungjawabkan."
+        },
+        "3": {
+          "expected": "Mempertahankan aturan sama persis meski menciptakan hambatan yang tidak perlu.",
+          "score": 2,
+          "explanation": "Mempertahankan aturan tanpa mempertimbangkan hambatan yang dapat dihindari mengabaikan kebutuhan berbeda dan membuat akses tidak setara."
+        },
+        "4": {
+          "expected": "Menganggap satu pengalaman pengguna mewakili semua kelompok.",
+          "score": 4,
+          "explanation": "Mencatat pengalaman satu pengguna sebagai sinyal awal dan mempertimbangkan penyesuaian menunjukkan keterbukaan, tetapi belum membandingkannya dengan pengalaman kelompok terdampak lain.",
+          "replacement": "Mencatat pengalaman satu pengguna sebagai sinyal awal dan mempertimbangkan penyesuaian, tetapi belum membandingkannya dengan pengalaman kelompok terdampak lain."
+        },
+        "5": {
+          "expected": "Mengumpulkan masukan terpilah dari kelompok terdampak dan menilai penyesuaian yang adil tanpa mengubah tujuan layanan.",
+          "score": 5,
+          "explanation": "Mengumpulkan masukan terpilah dan menilai penyesuaian berdasarkan dampak menjaga tujuan layanan sekaligus memastikan keputusan mempertimbangkan kelompok yang berbeda."
+        }
+      }
+    },
+    "TKP-042": {
+      "topic": "Pengelolaan sumber daya",
+      "optionsByOldScore": {
+        "1": {
+          "expected": "Membeli alat baru tanpa mengecek pemanfaatan yang ada.",
+          "score": 3,
+          "explanation": "Pengadaan tambahan dapat membantu kapasitas, tetapi tanpa memeriksa inventaris dan tingkat pemakaian, pembelian berisiko boros dan tidak menyelesaikan distribusi."
+        },
+        "2": {
+          "expected": "Membiarkan unit berebut alat saat dibutuhkan.",
+          "score": 2,
+          "explanation": "Membiarkan unit berebut peralatan tanpa pengaturan membuat layanan tidak pasti, menghambat kerja sama, dan membuka peluang konflik antarunit."
+        },
+        "3": {
+          "expected": "Memberikan alat kepada unit yang paling dekat dengan pimpinan.",
+          "score": 1,
+          "explanation": "Mengalokasikan alat berdasarkan kedekatan dengan pimpinan merupakan favoritisme yang mengabaikan urgensi, dampak layanan, dan kebutuhan unit lain."
+        },
+        "4": {
+          "expected": "Menyimpan alat di unit sendiri agar selalu tersedia.",
+          "score": 4,
+          "explanation": "Mendata kebutuhan dan ketersediaan peralatan unit sendiri membantu perencanaan, tetapi belum mengoordinasikan peminjaman atau pemakaian bersama lintas unit.",
+          "replacement": "Mendata kebutuhan dan ketersediaan peralatan di unit sendiri, tetapi belum mengatur peminjaman bersama atau berkoordinasi dengan unit lain."
+        },
+        "5": {
+          "expected": "Membuat inventaris kebutuhan, menetapkan prioritas berdasarkan urgensi dan dampak, serta mengatur pemakaian bersama.",
+          "score": 5,
+          "explanation": "Mencatat kebutuhan, memprioritaskan berdasarkan urgensi dan dampak layanan, lalu mengatur pemakaian bersama mengoptimalkan aset secara transparan dan adil."
+        }
+      }
+    }
 };
   const questions = window.SKD_BATCH_02?.questions;
   if (!Array.isArray(questions)) throw new Error("Batch 02 must load before TKP calibration.");
