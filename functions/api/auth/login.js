@@ -80,7 +80,7 @@ export async function onRequestPost(context) {
     context.waitUntil(upgradeLegacyPassword(env, user, password));
   }
 
-  const cookie = await createSessionCookie(user.id, env.SESSION_SECRET, Number(user.session_version || 0));
+  const cookie = await createSessionCookie(user.id, env, Number(user.session_version || 0));
   return json({
     ok: true,
     user: { id: user.id, email: user.email, displayName: user.display_name }
