@@ -487,7 +487,7 @@ async function syncProgressNow(){
    const server=remote.progress||{version:1,stats:{},practiceHistory:[],tryoutHistory:[]};
    const merged=mergeProgress(server,local);
    applyProgressSnapshot(merged);
-   const requestBody=buildProgressRequestBody(remote.revision,merged);
+   const requestBody=buildProgressRequestBody(remote.userId,remote.revision,merged);
    const requestProgress=JSON.parse(requestBody).progress;
    if(JSON.stringify(requestProgress)!==JSON.stringify(server)){
     const putResponse=await fetch('/api/progress',{
@@ -516,14 +516,14 @@ async function syncProgressNow(){
  }
 }
 const MAX_PROGRESS_REQUEST_BYTES=15*1024;
-function buildProgressRequestBody(expectedRevision,progress){
+function buildProgressRequestBody(expectedUserId,expectedRevision,progress){
  const candidate={
   version:1,
   stats:cleanDeviceStats(progress.stats||{}),
   practiceHistory:Array.isArray(progress.practiceHistory)?progress.practiceHistory.slice():[],
   tryoutHistory:Array.isArray(progress.tryoutHistory)?progress.tryoutHistory.slice():[]
  };
- const makeBody=()=>JSON.stringify({expectedRevision,progress:candidate});
+ const makeBody=()=>JSON.stringify({expectedUserId,expectedRevision,progress:candidate});
  let body=makeBody();
  while(new TextEncoder().encode(body).byteLength>MAX_PROGRESS_REQUEST_BYTES){
   const oldestPractice=candidate.practiceHistory[candidate.practiceHistory.length-1];
