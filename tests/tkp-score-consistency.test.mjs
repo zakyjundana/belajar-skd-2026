@@ -36,7 +36,8 @@ test("legacy TKP rationales remain aligned to the documented 5-to-1 option order
 
 test("unresolved editorial candidates remain flagged rather than silently re-scored", () => {
   assert.equal(report.reviewFlagCount, 27);
-  assert.equal(report.highPriorityReviewFlags, 20);
-  assert.equal(report.mediumPriorityReviewFlags, 7);
+  assert.equal(report.highPriorityReviewFlags, 19);
+  assert.equal(report.mediumPriorityReviewFlags, 8);
+  assert.equal(report.averageScorePerAnsweredItem, 3);
   assert.equal(reviewManifest.status, "review_required");
 });
