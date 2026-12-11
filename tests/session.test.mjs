@@ -157,3 +157,31 @@ test("pre-Step-04 signed sessions remain valid until their existing expiry", asy
   assert.equal((await getCurrentUser(request, env)).id, USER.id);
   assert.equal(await revokeCurrentSession(request, env), false);
 });
+
+
+test("changing the account session version invalidates every registered session", async () => {
+  const DB = new MockDB();
+  const env = { DB, SESSION_SECRET: SECRET };
+  const first = await createSessionCookie(USER.id, env, USER.session_version);
+  const second = await createSessionCookie(USER.id, env, USER.session_version);
+
+  assert.ok(await getCurrentUser(requestWithCookie(first), env));
+  assert.ok(await getCurrentUser(requestWithCookie(second), env));
+
+  DB.user.session_version += 1;
+
+  assert.equal(await getCurrentUser(requestWithCookie(first), env), null);
+  assert.equal(await getCurrentUser(requestWithCookie(second), env), null);
+});
+
+test("revoking one device session does not revoke another device session", async () => {
+  const DB = new MockDB();
+  const env = { DB, SESSION_SECRET: SECRET };
+  const first = await createSessionCookie(USER.id, env, USER.session_version);
+  const second = await createSessionCookie(USER.id, env, USER.session_version);
+
+  await revokeCurrentSession(requestWithCookie(first), env);
+
+  assert.equal(await getCurrentUser(requestWithCookie(first), env), null);
+  assert.ok(await getCurrentUser(requestWithCookie(second), env));
+});
