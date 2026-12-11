@@ -54,8 +54,11 @@ export function auditBank(bank, sourceName = bank.batch_id || bank.title || "unk
   const answerPositions = { A: 0, B: 0, C: 0, D: 0, E: 0 };
   const tkpPositionScores = Array.from({ length: 5 }, () => ({ 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 }));
   let optionExplanationCount = 0;
+  let implicitTkpScoringCount = 0;
   let missingTopicCount = 0;
   let missingDifficultyCount = 0;
+  const supportsImplicitTkpScoring = Array.isArray(bank.integration_notes) &&
+    bank.integration_notes.some(note => /TKP.*skor 5 ke skor 1/i.test(note));
 
   if (Number(bank.question_count) !== questions.length) {
     errors.push(`declared count ${bank.question_count} does not match ${questions.length} records`);
@@ -99,18 +102,23 @@ export function auditBank(bank, sourceName = bank.batch_id || bank.title || "unk
     const isTkp = Boolean(question.tkp);
     if (isTkp) {
       const scores = question.scores;
-      const normalizedScores = Array.isArray(scores)
-        ? scores.slice().sort((a, b) => Number(a) - Number(b))
-        : [];
-      if (
-        normalizedScores.length !== 5 ||
-        normalizedScores.some((score, index) => score !== index + 1)
-      ) {
-        errors.push(`${id} must score the five TKP options exactly 1–5`);
+      if (Array.isArray(scores)) {
+        const normalizedScores = scores.slice().sort((a, b) => Number(a) - Number(b));
+        if (
+          normalizedScores.length !== 5 ||
+          normalizedScores.some((score, index) => score !== index + 1)
+        ) {
+          errors.push(`${id} must score the five TKP options exactly 1–5`);
+        } else {
+          scores.forEach((score, index) => {
+            tkpPositionScores[index][score] += 1;
+          });
+        }
+      } else if (supportsImplicitTkpScoring && Array.isArray(question.o) && question.o.length === 5) {
+        // Batch 01 stores TKP options in descending score order (5, 4, 3, 2, 1).
+        implicitTkpScoringCount += 1;
       } else {
-        scores.forEach((score, index) => {
-          tkpPositionScores[index][score] += 1;
-        });
+        errors.push(`${id} has no explicit TKP scores or documented 5-to-1 option ordering`);
       }
     } else if (
       !Number.isInteger(question.a) ||
@@ -147,6 +155,11 @@ export function auditBank(bank, sourceName = bank.batch_id || bank.title || "unk
   const repeatedRationaleGroups = [...rationales.values()].filter(count => count > 1);
   const repeatedRationaleRecords = repeatedRationaleGroups.reduce((sum, count) => sum + count, 0);
 
+  if (implicitTkpScoringCount) {
+    warnings.push(
+      `${implicitTkpScoringCount} TKP questions use the documented legacy 5-to-1 option order instead of an explicit scores array`
+    );
+  }
   if (optionExplanationCount < questions.length) {
     warnings.push(
       `${questions.length - optionExplanationCount}/${questions.length} questions do not yet have five item-specific option explanations`
@@ -169,6 +182,7 @@ export function auditBank(bank, sourceName = bank.batch_id || bank.title || "unk
     optionExplanationCoveragePercent: questions.length
       ? Math.round(optionExplanationCount / questions.length * 100)
       : 0,
+    implicitTkpScoringCount,
     uniquePromptCount: prompts.size,
     uniqueRationaleCount: rationales.size,
     repeatedRationaleGroups: repeatedRationaleGroups.length,
@@ -202,6 +216,7 @@ function printAudit(reports) {
     console.log(
       `  Option-by-option explanations: ${report.optionExplanationCount}/${report.questionCount} (${report.optionExplanationCoveragePercent}%)`
     );
+    console.log(`  Legacy implicit TKP scoring: ${report.implicitTkpScoringCount}`);
     console.log(
       `  Reused rationale groups: ${report.repeatedRationaleGroups} (${report.repeatedRationaleRecords} records)`
     );
