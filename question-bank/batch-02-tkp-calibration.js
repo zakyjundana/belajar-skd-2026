@@ -596,7 +596,7 @@
   const questions = window.SKD_BATCH_02?.questions;
   if (!Array.isArray(questions)) throw new Error("Batch 02 must load before TKP calibration.");
 
-  const normalize = (value) => String(value ?? "").trim().replace(/\\s+/g, " ").toLocaleLowerCase("id-ID");
+  const normalize = (value) => String(value ?? "").trim().replace(/\s+/g, " ").toLocaleLowerCase("id-ID");
   let appliedQuestions = 0;
 
   for (const [archetype, definition] of Object.entries(definitions)) {
