@@ -639,6 +639,8 @@
 
   window.SKD_BATCH_02_TKP_CALIBRATION = {
     patternCount: Object.keys(definitions).length,
-    questionCount: appliedQuestions
+    questionCount: appliedQuestions,
+    revisedOptionCount: Object.values(definitions).reduce((count, definition) =>
+      count + Object.values(definition.optionsByOldScore).filter((rule) => Boolean(rule.replacement)).length, 0)
   };
 })();
