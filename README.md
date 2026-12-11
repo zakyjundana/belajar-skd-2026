@@ -1,27 +1,59 @@
-# Belajar SKD CPNS 2026
+# Belajar SKD
 
-Website statis (satu file `index.html`) untuk belajar SKD CPNS 2026 sesuai kisi-kisi KepmenPANRB 674/2026:
-materi TWK/TIU/TKP, latihan per topik, dan tryout 110 soal 100 menit.
+Website belajar mandiri untuk persiapan Seleksi Kompetensi Dasar (SKD) CPNS. Materi, latihan, tryout, dan riwayat progres dikelola dalam satu aplikasi yang berjalan di Cloudflare Pages.
+
+## Fitur
+
+- Materi dan latihan per topik TWK, TIU, dan TKP.
+- Tryout 110 soal dengan durasi simulasi 100 menit.
+- Bank soal modular: batch editorial 01 dan batch editorial 02.
+- Akun pengguna dengan verifikasi email dan pemulihan kata sandi.
+- Progres latihan dan riwayat tryout tersimpan lokal, lalu disinkronkan ke akun untuk pemulihan lintas perangkat saat pengguna masuk.
+- Artikel panduan di `/blog/` dengan publikasi terjadwal.
+
+## Arsitektur
+
+- **Frontend:** `index.html`, `assets/`, dan file JavaScript di `question-bank/`.
+- **Backend:** Cloudflare Pages Functions di `functions/`.
+- **Database:** Cloudflare D1 untuk akun, sesi, event operasional, dan progres belajar.
+- **Migrations:** SQL forward-only bernomor di `migrations/`.
+- **Tests:** Node.js built-in test runner di `tests/`.
+- **Publishing:** GitHub Actions untuk audit/test dan publikasi artikel terjadwal.
 
 ## Cloudflare Pages
 
-Project: `belajar-skd-2026`
-
-- Framework preset: **None**
+- Project: `belajarskd`
 - Production branch: `main`
 - Root directory: `/`
-- Build command: *(kosong; no build step required)*
+- Build command: kosong (static assets dan Pages Functions)
 - Build output directory: `/`
-- Production deployments: enabled
-- Preview deployments: enabled for all other branches
+- Preview deployments: aktif untuk branch non-production
 
-Setiap push ke `main` akan memicu production deployment. Push ke branch lain membuat preview deployment.
+Push ke `main` memicu Production deployment. Push ke branch lain membuat Preview deployment.
 
+Website Production: https://belajarskd.pages.dev
 
-## Scheduled article publishing
+## Menjalankan pemeriksaan lokal
 
-- Article source files: `content/articles/*.md`
-- Publishing workflow: `.github/workflows/publish-scheduled-articles.yml`
-- Publishing runs daily at 08:17 WIB (Asia/Jakarta) after the workflow is merged into `main`.
-- Cloudflare Pages automatically deploys when the workflow commits generated pages to `main`; no Deploy Hook secret is required.
-- The workflow generates public pages under `/blog/` only when each article's scheduled date is due.
+Gunakan Node.js 22 atau lebih baru. Repository tidak membutuhkan paket npm tambahan untuk test runner bawaan.
+
+```bash
+npm test
+npm run audit:questions
+```
+
+`npm test` menjalankan regresi aplikasi, API, otorisasi, dan bank soal. `npm run audit:questions` membuat ringkasan struktur bank, distribusi TWK/TIU/TKP, keunikan prompt, pemerataan posisi kunci, cakupan penjelasan per opsi, serta pengulangan rationale.
+
+Audit membedakan **kesalahan struktural** (menggagalkan command) dari **catatan editorial** (ditampilkan untuk ditinjau, tidak otomatis mengubah kunci jawaban).
+
+## Publikasi artikel terjadwal
+
+- Sumber artikel: `content/articles/*.md`
+- Workflow: `.github/workflows/publish-scheduled-articles.yml`
+- Workflow berjalan setiap hari pukul 08:17 WIB (Asia/Jakarta).
+- Halaman di `/blog/` dibuat ketika tanggal publikasi artikel sudah tiba.
+- Cloudflare Pages otomatis deploy saat workflow mengirim commit hasil publikasi ke `main`.
+
+## Pembayaran
+
+Integrasi donasi/pembayaran disimpan dalam codebase untuk kemungkinan penggunaan di masa depan, tetapi **transaksi saat ini dinonaktifkan**. Konfigurasi Production dan Preview menggunakan `PAYMENTS_ENABLED=false` dan `KLIKQRIS_MODE=sandbox`. Jangan mengaktifkan pembayaran live tanpa keputusan platform dan verifikasi konfigurasi baru.
