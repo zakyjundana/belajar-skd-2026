@@ -361,7 +361,7 @@ function normalizeHistory(items,type,limit){
 function cleanDeviceStats(value){
  if(!isPlainObject(value))return {};
  const out={};
- for(const [device,topics] of Object.entries(value).slice(-16)){
+ for(const [device,topics] of Object.entries(value).slice(-8)){
   if(!/^[A-Za-z0-9_-]{8,64}$/.test(device)||!isPlainObject(topics))continue;
   const clean={};
   for(const [key,counter] of Object.entries(topics)){
