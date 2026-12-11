@@ -196,9 +196,12 @@
     });
 
     async function start() {
-      const params = new URLSearchParams(location.search);
-      verifyToken = params.get("verify") || "";
-      resetToken = params.get("reset") || "";
+      const queryParams = new URLSearchParams(location.search);
+      const hashParams = new URLSearchParams(location.hash.startsWith("#") ? location.hash.slice(1) : "");
+      // New links use fragments so tokens are not sent in HTTP requests or referrers.
+      // Query parsing remains for email links sent before this rollout.
+      verifyToken = hashParams.get("verify") || queryParams.get("verify") || "";
+      resetToken = hashParams.get("reset") || queryParams.get("reset") || "";
       if (verifyToken) {
         history.replaceState({}, "", "/account.html");
         showMode("loginForm");
