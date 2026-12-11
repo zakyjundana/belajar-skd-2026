@@ -11,6 +11,17 @@ function loadBank(path, globalName) {
   if (!bank || !Array.isArray(bank.questions)) {
     throw new Error(`Invalid question bank: ${path}`);
   }
+  if (path.endsWith("batch-02.js")) {
+    for (const editorialPath of [
+      "question-bank/batch-02-editorial-explanations.js",
+      "question-bank/batch-02-tkp-calibration.js"
+    ]) {
+      vm.runInNewContext(readFileSync(new URL("../" + editorialPath, import.meta.url), "utf8"), context, {
+        filename: editorialPath
+      });
+    }
+  }
+
   return bank;
 }
 
@@ -115,6 +126,32 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
   }
   errors.push(...legacyScoreRationaleErrors);
 
+  const calibratedItems = reviewManifest.items.filter((item) =>
+    item.severity === "high" && item.review_status === "calibrated"
+  );
+  const pendingMediumItems = reviewManifest.items.filter((item) =>
+    item.severity === "medium" && item.review_status === "pending"
+  );
+  const calibratedPatterns = new Set(calibratedItems.map((item) => item.question_id.slice(-7)));
+  const calibratedQuestionCount = tkp02.filter((question) =>
+    calibratedPatterns.has(question.id.slice(-7))
+  ).length;
+  let calibrationRationaleErrors = 0;
+  for (const question of tkp02.filter((item) => calibratedPatterns.has(item.id.slice(-7)))) {
+    const notes = question.score_rationales;
+    if (!notes || ["A","B","C","D","E"].some((label) => !String(notes[label] || "").trim())) {
+      errors.push(`${question.id}: calibrated item is missing A–E score rationales`);
+      calibrationRationaleErrors += 1;
+      continue;
+    }
+    ["A","B","C","D","E"].forEach((label, index) => {
+      if (!String(notes[label]).startsWith(`Skor ${question.scores[index]} —`)) {
+        errors.push(`${question.id}: option ${label} rationale does not match its calibrated score`);
+        calibrationRationaleErrors += 1;
+      }
+    });
+  }
+
   const flaggedIds = new Set(reviewManifest.items.map((item) => item.question_id));
   const missingFlags = [...flaggedIds].filter(
     (id) => !tkp02.some((question) => question.id === id)
@@ -140,6 +177,10 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
     highPriorityReviewFlags: highPriorityFlags,
     mediumPriorityReviewFlags: mediumPriorityFlags,
     reviewFlagCount: reviewManifest.items.length,
+    calibratedHighPriorityPatterns: calibratedItems.length,
+    pendingMediumPriorityPatterns: pendingMediumItems.length,
+    calibratedQuestionCount,
+    calibrationRationaleErrors,
     topicReports,
     errors,
     warnings
@@ -150,8 +191,20 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
   if (Object.values(scoreDistribution).some((count) => count !== 450)) {
     errors.push("Expected exactly 450 occurrences of each score 1–5 across Batch 02 TKP options");
   }
-  if (reviewManifest.status !== "review_required") {
-    errors.push("Review manifest must remain review_required until candidate weights are resolved");
+  if (reviewManifest.status !== "high_priority_calibrated_medium_pending") {
+    errors.push("Review manifest must report calibrated high-priority and pending medium-priority status");
+  }
+  if (calibratedItems.length !== 19 || calibratedPatterns.size !== 19) {
+    errors.push(`Expected 19 calibrated high-priority archetypes, found ${calibratedItems.length}`);
+  }
+  if (pendingMediumItems.length !== 8) {
+    errors.push(`Expected 8 medium-priority archetypes to remain pending, found ${pendingMediumItems.length}`);
+  }
+  if (calibratedQuestionCount !== 190) {
+    errors.push(`Expected 190 calibrated contextual items, found ${calibratedQuestionCount}`);
+  }
+  if (calibrationRationaleErrors !== 0) {
+    errors.push(`Expected all A–E calibrated rationales to align; found ${calibrationRationaleErrors} errors`);
   }
 
   return { ...report, errors };
@@ -175,6 +228,8 @@ console.log(`Average score per answered item: ${report.averageScorePerAnsweredIt
 console.log(`Repeated option texts with conflicting scores: ${report.conflictingRepeatedOptionTexts}`);
 console.log(`Unique prompts: ${report.uniquePromptCount}`);
 console.log(`Editorial flags: ${report.reviewFlagCount} (${report.highPriorityReviewFlags} high · ${report.mediumPriorityReviewFlags} medium)`);
+console.log(`Calibrated high-priority patterns/questions: ${report.calibratedHighPriorityPatterns}/${report.calibratedQuestionCount}`);
+console.log(`Medium-priority patterns still pending: ${report.pendingMediumPriorityPatterns}`);
 for (const error of report.errors) console.error(`ERROR: ${error}`);
-console.log("Scores are not modified by this audit. Editorial flags require review before any calibration.");
+console.log("Calibration is applied by the editorial sidecar; this audit verifies its score and rationale alignment. Medium-priority flags remain pending.");
 if (report.errors.length) process.exitCode = 1;

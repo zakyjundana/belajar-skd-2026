@@ -24,15 +24,15 @@ The balanced score distribution is structurally valid, but does not prove that e
 
 The attached `tkp-score-review.json` records 27 candidate archetypes for a second editorial pass: 19 high-priority and 8 medium-priority. Each flagged archetype is repeated across 10 contextual variants, so 270 records are in scope for review.
 
-The flags focus on cases where an option with score 4 appears to normalize or reward conduct that may conflict with the intended competency: favoritism, unsupported exceptions, mishandling personal data, undocumented corrections, ignoring risk controls, coercive decisions, unsafe workarounds, deliberate data selection, or overpromising.
+The original flags identified cases where an option with score 4 appeared to normalize or reward conduct that may conflict with the intended competency. favoritism, unsupported exceptions, mishandling personal data, undocumented corrections, ignoring risk controls, coercive decisions, unsafe workarounds, deliberate data selection, or overpromising.
 
-These are review candidates, not confirmed errors. The review must compare all five options in context, preserve one distinct score from 1 to 5, and explain why each neighboring score is better or worse. Do not reduce a flagged score in isolation without re-ranking the complete option set.
+The 19 high-priority patterns have since been recalibrated across all 10 contextual variants each. Scores and A–E explanations are now aligned as a complete five-option ladder. Eight medium-priority patterns remain pending. The revised weights are internal editorial judgements, not official BKN per-option keys.
 
 ## Decision and safeguards
 
 - No TKP score, answer option, prompt, or answer key has been modified by this audit.
 - No question is marked as expert-validated or final.
-- The new CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, the legacy rationale ordering, and the manual review manifest.
+- The CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, legacy rationale ordering, all 190 calibrated items, and the pending medium-priority review manifest.
 - Score changes, once approved as an editorial decision, must update the explanation text and be recorded separately from prompt edits.
 
 ## Recommended next pass
