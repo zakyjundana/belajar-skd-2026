@@ -57,7 +57,7 @@ test("outbound progress payload is trimmed below the API parser limit without ch
   }));
   const progress = { version: 1, stats, practiceHistory, tryoutHistory };
 
-  const body = sandbox.buildProgressRequestBody(1, progress);
+  const body = sandbox.buildProgressRequestBody("progress-user-a", 1, progress);
   const outbound = JSON.parse(body);
 
   assert.ok(Buffer.byteLength(body, "utf8") <= 15 * 1024);
