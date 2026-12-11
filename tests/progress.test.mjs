@@ -164,7 +164,7 @@ test("an authenticated account starts with an empty revision-zero snapshot", asy
 
 test("an authenticated user can save and retrieve a validated progress snapshot", async () => {
   const { DB, env, cookie } = await contextFor();
-  const body = { expectedRevision: 0, progress: validProgress(), userId: "someone-else" };
+  const body = { expectedUserId: USER.id, expectedRevision: 0, progress: validProgress(), userId: "someone-else" };
   const saveResponse = await onRequestPut({
     request: request("PUT", cookie, body),
     env
@@ -185,7 +185,7 @@ test("an authenticated user can save and retrieve a validated progress snapshot"
 test("optimistic revision checks prevent one device from overwriting a newer snapshot", async () => {
   const { DB, env, cookie } = await contextFor();
   const first = await onRequestPut({
-    request: request("PUT", cookie, { expectedRevision: 0, progress: validProgress() }),
+    request: request("PUT", cookie, { expectedUserId: USER.id, expectedRevision: 0, progress: validProgress() }),
     env
   });
   assert.equal(first.status, 200);
@@ -193,7 +193,7 @@ test("optimistic revision checks prevent one device from overwriting a newer sna
   const changed = validProgress();
   changed.stats.device_123456.nas.c = 10;
   const stale = await onRequestPut({
-    request: request("PUT", cookie, { expectedRevision: 0, progress: changed }),
+    request: request("PUT", cookie, { expectedUserId: USER.id, expectedRevision: 0, progress: changed }),
     env
   });
 
@@ -208,7 +208,7 @@ test("invalid topic counters and malformed question history are rejected", async
   invalidTopic.stats.device_123456.unknown = { n: 5, c: 5 };
 
   const response = await onRequestPut({
-    request: request("PUT", cookie, { expectedRevision: 0, progress: invalidTopic }),
+    request: request("PUT", cookie, { expectedUserId: USER.id, expectedRevision: 0, progress: invalidTopic }),
     env
   });
   assert.equal(response.status, 400);
@@ -217,7 +217,7 @@ test("invalid topic counters and malformed question history are rejected", async
   const invalidHistory = validProgress();
   invalidHistory.tryoutHistory[0].r = "not-a-question-result";
   const second = await onRequestPut({
-    request: request("PUT", cookie, { expectedRevision: 0, progress: invalidHistory }),
+    request: request("PUT", cookie, { expectedUserId: USER.id, expectedRevision: 0, progress: invalidHistory }),
     env
   });
   assert.equal(second.status, 400);
@@ -258,10 +258,27 @@ test("a different signed-in account cannot read the first account's progress sna
   assert.equal(first.DB.row.user_id, USER.id);
 });
 
+test("a progress write is rejected if the signed-in account changed after the sync read", async () => {
+  const { DB, env, cookie } = await contextFor(USER);
+  const response = await onRequestPut({
+    request: request("PUT", cookie, {
+      expectedUserId: "progress-user-b",
+      expectedRevision: 0,
+      progress: validProgress()
+    }),
+    env
+  });
+  const body = await response.json();
+
+  assert.equal(response.status, 409);
+  assert.equal(body.accountChanged, true);
+  assert.equal(DB.row, null);
+});
+
 test("cross-origin writes are rejected before progress data is stored", async () => {
   const { DB, env, cookie } = await contextFor();
   const response = await onRequestPut({
-    request: request("PUT", cookie, { expectedRevision: 0, progress: validProgress() }, "https://attacker.example"),
+    request: request("PUT", cookie, { expectedUserId: USER.id, expectedRevision: 0, progress: validProgress() }, "https://attacker.example"),
     env
   });
 
