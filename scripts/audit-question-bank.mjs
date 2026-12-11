@@ -27,6 +27,16 @@ function loadBank(path) {
     throw new Error(`Question bank did not expose a valid payload: ${path}`);
   }
 
+  if (path.endsWith("batch-02.js")) {
+    const editorialSource = readFileSync(
+      new URL("../question-bank/batch-02-editorial-explanations.js", import.meta.url),
+      "utf8"
+    );
+    vm.runInNewContext(editorialSource, context, {
+      filename: "question-bank/batch-02-editorial-explanations.js"
+    });
+  }
+
   return bank;
 }
 
@@ -130,7 +140,7 @@ export function auditBank(bank, sourceName = bank.batch_id || bank.title || "unk
       answerPositions[REQUIRED_OPTIONS[question.a]] += 1;
     }
 
-    const notes = question.option_explanations;
+    const notes = isTkp ? question.score_rationales : question.option_explanations;
     if (notes !== undefined && notes !== null) {
       const keys = Object.keys(notes).sort();
       if (keys.join("") !== "ABCDE" || REQUIRED_OPTIONS.some(key => !normalizeText(notes[key]))) {
