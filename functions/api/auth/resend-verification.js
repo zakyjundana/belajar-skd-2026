@@ -5,6 +5,13 @@ import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js"
 
 const genericMessage = "Kalau akun belum terverifikasi, link baru akan dikirim ke inbox.";
 
+function logDispatchFailure(error) {
+  console.warn(
+    "Verification resend dispatch failed",
+    error instanceof Error ? error.name : "unknown"
+  );
+}
+
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
   if (!env.DB || !env.SESSION_SECRET || !emailDeliveryConfigured(env)) return errorResponse("Layanan email belum dikonfigurasi.", 503);
@@ -24,11 +31,11 @@ export async function onRequestPost({ request, env }) {
   ).bind(email).first();
 
   if (user && !user.email_verified_at) {
-    const token = await createAuthToken(env, user.id, "email_verification", 24 * 60 * 60);
     try {
+      const token = await createAuthToken(env, user.id, "email_verification", 24 * 60 * 60);
       await sendVerificationEmail(env, request, user.email, user.display_name, token);
-    } catch {
-      return errorResponse("Email verifikasi belum berhasil dikirim. Coba lagi nanti.", 502);
+    } catch (error) {
+      logDispatchFailure(error);
     }
   }
 
