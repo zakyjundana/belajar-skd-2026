@@ -1,4 +1,5 @@
 import { getCurrentUser } from "./_lib/auth.js";
+import { internalErrorResponse, observeRequest, withRequestId } from "./_lib/observability.js";
 
 const SECURITY_HEADERS = {
   "Content-Security-Policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://klikqris.com https://*.klikqris.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cloudflareinsights.com; frame-src 'none'; upgrade-insecure-requests",
@@ -104,8 +105,24 @@ async function handleRequest(context) {
   });
 }
 
-
 export async function onRequest(context) {
-  const response = await handleRequest(context);
-  return withSecurityHeaders(response, new URL(context.request.url).pathname);
+  // Do not trust a client-supplied request ID: generate one at the edge and
+  // return it for support/debugging without logging the request URL or query.
+  const requestId = crypto.randomUUID();
+  const startedAt = Date.now();
+  const pathname = new URL(context.request.url).pathname;
+  const isApiRequest = pathname.startsWith("/api/");
+  let response;
+  let thrownError = null;
+
+  try {
+    response = await handleRequest(context);
+  } catch (error) {
+    thrownError = error;
+    response = internalErrorResponse(requestId, isApiRequest);
+  }
+
+  response = withRequestId(response, requestId);
+  response = withSecurityHeaders(response, pathname);
+  return observeRequest(context, response, requestId, startedAt, thrownError);
 }
