@@ -31,3 +31,6 @@ jobs:
 
       - name: Audit question banks
         run: npm run audit:questions
+
+      - name: Audit TKP score consistency
+        run: npm run audit:tkp-scores
