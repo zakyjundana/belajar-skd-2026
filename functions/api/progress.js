@@ -54,7 +54,7 @@ function validatePracticeHistory(history) {
   const ids = new Set();
 
   for (const item of history) {
-    if (!isObject(item) || !RECORD_ID_PATTERN.test(item.id || "") ||
+    if (!isObject(item) || !validText(item.id, 96) || !RECORD_ID_PATTERN.test(item.id) ||
         ids.has(item.id) || !validText(item.d, 64) ||
         !validTimestamp(item.createdAt) || !TOPIC_KEYS.has(item.k) ||
         !SUBTESTS.has(item.subtest) || !validText(item.title, 100) ||
@@ -78,7 +78,7 @@ function validateTryoutHistory(history) {
   const ids = new Set();
 
   for (const item of history) {
-    if (!isObject(item) || !RECORD_ID_PATTERN.test(item.id || "") ||
+    if (!isObject(item) || !validText(item.id, 96) || !RECORD_ID_PATTERN.test(item.id) ||
         ids.has(item.id) || !validText(item.d, 64) ||
         !validTimestamp(item.createdAt) ||
         !safeInteger(item.TWK, 0, 150) || item.TWK % 5 !== 0 ||
