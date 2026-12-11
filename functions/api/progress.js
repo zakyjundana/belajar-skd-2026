@@ -154,6 +154,12 @@ export async function onRequestPut({ request, env }) {
     return errorResponse("Format progres belajar tidak valid.");
   }
 
+  // expectedUserId is an assertion from the preceding GET, never a row selector.
+  // Reject a session/account switch between GET and PUT before reading or writing data.
+  if (!validText(body.expectedUserId, 128) || body.expectedUserId !== user.id) {
+    return json({ ok: false, conflict: true, accountChanged: true }, 409);
+  }
+
   const progressJson = JSON.stringify(body.progress);
   const updatedAt = new Date().toISOString();
 
