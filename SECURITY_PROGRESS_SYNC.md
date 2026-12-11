@@ -33,16 +33,20 @@ It does not store question text, selected answers, passwords, session cookies, e
 
 ## Migration and deployment
 
-Migration `0006_user_learning_progress.sql` creates one D1 row per account. No existing user, session, question-bank, or payment rows are modified.
+Migration `0007_user_learning_progress.sql` creates one D1 row per account. It is additive: no existing user, session, question-bank, or payment rows are modified.
 
-1. Export a current Preview D1 backup.
-2. Apply `migrations/0006_user_learning_progress.sql` to the **Preview D1 database only**.
-3. Deploy this branch to Pages Preview and confirm that a signed-in learner can start with an empty account snapshot.
-4. Complete a practice session and a tryout, reload the page, and confirm the dashboard/history persist.
-5. Sign in to the same account in another browser/device and confirm the merged counters and histories load. Make a change on both devices and confirm revision conflicts are merged rather than lost.
-6. Back up Production D1 before applying the migration to Production. Only deploy to `main` after the Preview flow and migration have been verified.
+**Rollout record**
+- Applied to the Preview D1 database before the Step 08 Preview deployment.
+- Production D1 was exported before the migration was applied.
+- Applied to Production D1 on 11 December 2026 before the Step 08 merge deployment.
+- The table and index were verified in both environments. The table had zero rows at release time; users create their own rows when a successful sync first writes progress.
+- Cloudflare Pages Production deployment for the Step 08 merge completed successfully.
 
-The migration can be run from the Cloudflare dashboard's D1 Console by selecting the Preview database and executing the SQL file. Do not run it against Production until Preview verification is complete.
+**Remaining verification**
+- The authenticated flow and cross-device merge have passed automated API, ownership, validation, payload-size, and revision-conflict tests.
+- A real signed-in two-browser/device session was not exercised during rollout. Treat that as outstanding end-to-end verification, not as a completed test.
+
+For a future fresh environment, export a D1 backup first, then apply `migrations/0007_user_learning_progress.sql` to the intended D1 database. Do not re-run an already-applied migration unless the target database has been confirmed not to contain the table and index.
 
 ## Operational limits
 
