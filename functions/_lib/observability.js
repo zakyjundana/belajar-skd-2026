@@ -13,6 +13,11 @@ function errorClass(error) {
   return /^[A-Za-z][A-Za-z0-9_]{0,59}$/.test(name) ? name : "Error";
 }
 
+function methodLabel(request) {
+  const method = typeof request?.method === "string" ? request.method.toUpperCase() : "";
+  return /^[A-Z_-]{1,16}$/.test(method) ? method : "OTHER";
+}
+
 function coloLabel(request) {
   const colo = request?.cf?.colo;
   return typeof colo === "string" && /^[A-Z0-9]{3,4}$/.test(colo) ? colo : null;
@@ -111,7 +116,7 @@ export async function observeRequest(context, response, requestId, startedAt, er
     event: error ? "request.unhandled_exception" : isIncident ? "request.server_error" :
       status === 429 ? "request.rate_limited" : "request.denied",
     request_id: requestId,
-    method: request.method,
+    method: methodLabel(request),
     route: routeLabel(url.pathname),
     status,
     duration_ms: Math.max(0, Date.now() - startedAt),
@@ -125,7 +130,7 @@ export async function observeRequest(context, response, requestId, startedAt, er
     const storedEvent = {
       requestId,
       eventType: error ? "UNHANDLED_EXCEPTION" : "HTTP_5XX",
-      method: request.method,
+      method: methodLabel(request),
       route: routeLabel(url.pathname),
       status,
       durationMs: event.duration_ms,
