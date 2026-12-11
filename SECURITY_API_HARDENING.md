@@ -10,7 +10,7 @@ This step hardens checkout idempotency and whole-Rupiah validation without chang
 - Checkout now handles the case where another simultaneous request wins that unique-key insert. It re-reads the winning payment rather than returning an unhandled database error or creating another provider invoice.
 - When the winning request has inserted a pending payment but has not yet completed invoice creation, checkout returns HTTP 409 with `Retry-After: 2`. It does not expose an incomplete QRIS invoice as ready for payment.
 - A reused key with a different requested amount still returns HTTP 409. A completed invoice is returned as the existing transaction without calling the provider again.
-- `parseIdr` accepts only non-negative safe integers or digit-only strings. Fractional values, exponent-form strings, unsafe integers, and malformed amounts are rejected rather than rounded.
+- `parseIdr` accepts non-negative safe integer numbers and digit strings; provider strings with a zero-only decimal suffix such as `"1000.00"` are accepted to match KlikQRIS responses. Non-zero fractional values, exponent-form strings, unsafe integers, and malformed amounts are rejected rather than rounded.
 - Provider status totals are checked using the stricter parser. If a webhook includes `total_amount`, that amount is also checked strictly against the recorded invoice total.
 - Invoice creation checks the provider order ID, a bounded non-empty signature, a valid whole-Rupiah total within the configured ceiling, and the requested `amount` when the provider includes it.
 
