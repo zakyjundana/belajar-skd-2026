@@ -9,8 +9,7 @@ export async function onRequestPost({ request, env }) {
   } catch {
     return json(
       { ok: false, error: "Sesi belum berhasil dicabut di server. Coba lagi." },
-      503,
-      { "set-cookie": clearSessionCookie() }
+      503
     );
   }
 
