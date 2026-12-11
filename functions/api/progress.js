@@ -9,7 +9,7 @@ const TOPIC_KEYS = new Set([
 const DEVICE_ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 const RECORD_ID_PATTERN = /^[A-Za-z0-9._:-]{1,96}$/;
 const SUBTESTS = new Set(["TWK", "TIU", "TKP"]);
-const MAX_DEVICES = 8;
+const MAX_DEVICES = 16;
 const MAX_PRACTICE_HISTORY = 30;
 const MAX_TRYOUT_HISTORY = 10;
 
