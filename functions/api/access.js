@@ -33,6 +33,7 @@ export async function onRequestGet({ request, env }) {
   return json({
     ok: true,
     authenticated: true,
+    userId: user.id,
     requiresDonation,
     donated,
     legacyPremium,

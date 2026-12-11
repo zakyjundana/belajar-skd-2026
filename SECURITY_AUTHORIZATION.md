@@ -22,6 +22,7 @@ Unknown `/api/auth/*` paths are not public by default. Adding a new public endpo
 - `GET /api/payments/{order_id}`: both the initial payment lookup and the subsequent status/entitlement lookup require `order_id` **and** the authenticated `user.id`. A foreign order returns 404.
 - `POST /api/webhooks/klikqris`: intentionally has no end-user session because the payment provider must call it. It can only update an existing invoice after matching the signature stored for that invoice and confirming the order, signature, amount, and final status through the server-side provider API.
 - `GET /api/plans`: returns active plan catalogue data only; it does not read or mutate user-owned records.
+- `GET /api/progress` and `PUT /api/progress`: require a valid verified-account session. Both read/write only the `user_learning_progress` row selected by the authenticated `user.id`; PUT also enforces same-origin and optimistic revision checks.
 
 No route currently accepts a caller-provided user ID to choose which user's private payment or entitlement records should be read or written.
 

@@ -336,16 +336,246 @@ function practiceFeedback(it,sel){
   +'<div class="pf-main"><b>Pembahasan konsep</b><p>'+esc(main)+'</p></div>'+optionPanel+'</section>';
 }
 
-/* ---------- statistik ---------- */
+/* ---------- statistik dan sinkronisasi progres akun ---------- */
+const DEVICE_KEY='skd26.deviceId';
+function createDeviceId(){
+ let id=LS.get(DEVICE_KEY,'');
+ if(typeof id==='string'&&/^[A-Za-z0-9_-]{8,64}$/.test(id))return id;
+ id='d-'+(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12));
+ LS.set(DEVICE_KEY,id);return id;
+}
+const DEVICE_ID=createDeviceId();
+function createTabDeviceId(){
+ const key='skd26.tabDeviceId';
+ try{
+  const existing=sessionStorage.getItem(key);
+  if(typeof existing==='string'&&/^[A-Za-z0-9_-]{8,64}$/.test(existing))return existing;
+ }catch(e){}
+ const id='tab-'+(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12));
+ try{sessionStorage.setItem(key,id)}catch(e){}
+ return id;
+}
+const TAB_DEVICE_ID=createTabDeviceId();
+const HAS_WEB_LOCKS=typeof navigator!=='undefined'&&navigator.locks&&typeof navigator.locks.request==='function';
+function isPlainObject(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
+function stableProgressHash(value){
+ let hash=2166136261;
+ for(let i=0;i<value.length;i++){hash^=value.charCodeAt(i);hash=Math.imul(hash,16777619)}
+ return (hash>>>0).toString(36);
+}
+function progressId(prefix){return prefix+'-'+(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12))}
+function normalizeHistory(items,type,limit){
+ if(!Array.isArray(items))return [];
+ return items.filter(isPlainObject).slice(0,limit).map((item,index)=>{
+  const createdAt=typeof item.createdAt==='string'&&Number.isFinite(Date.parse(item.createdAt))
+   ?item.createdAt:new Date(Date.now()-index*1000).toISOString();
+  const validId=typeof item.id==='string'&&/^[A-Za-z0-9._:-]{1,96}$/.test(item.id);
+  const id=validId?item.id:DEVICE_ID+'-legacy-'+type+'-'+stableProgressHash(JSON.stringify(item)+'|'+index);
+  return {...item,id,createdAt};
+ });
+}
+function cleanDeviceStats(value){
+ if(!isPlainObject(value))return {};
+ const out={};
+ for(const [device,topics] of Object.entries(value).slice(-16)){
+  if(!/^[A-Za-z0-9_-]{8,64}$/.test(device)||!isPlainObject(topics))continue;
+  const clean={};
+  for(const [key,counter] of Object.entries(topics)){
+   if(!T[key]||!isPlainObject(counter))continue;
+   if(!Number.isSafeInteger(counter.n)||counter.n<0||counter.n>100000000||counter.n%5!==0||
+      !Number.isSafeInteger(counter.c)||counter.c<0||counter.c>counter.n)continue;
+   clean[key]={n:counter.n,c:counter.c};
+  }
+  if(Object.keys(clean).length)out[device]=clean;
+ }
+ return out;
+}
+function aggregateDeviceStats(value){
+ const total={};
+ for(const topics of Object.values(value)){
+  for(const [key,counter] of Object.entries(topics)){
+   const current=total[key]||{n:0,c:0};
+   current.n+=counter.n;current.c+=counter.c;total[key]=current;
+  }
+ }
+ return total;
+}
 let ST=LS.get('skd26.practiceStats',{});
-const rec=(k,score,max)=>{const s=ST[k]||{n:0,c:0};s.n+=max;s.c+=score;ST[k]=s;LS.set('skd26.practiceStats',ST)};
+if(!isPlainObject(ST))ST={};
+let ST_BY_DEVICE=cleanDeviceStats(LS.get('skd26.practiceStatsByDevice',{}));
+if(!Object.keys(ST_BY_DEVICE).length&&Object.keys(ST).length){
+ const legacy={};
+ for(const [key,value] of Object.entries(ST)){
+  if(T[key]&&isPlainObject(value)&&Number.isSafeInteger(value.n)&&value.n>=0&&value.n%5===0&&
+     Number.isSafeInteger(value.c)&&value.c>=0&&value.c<=value.n)legacy[key]={n:value.n,c:value.c};
+ }
+ if(Object.keys(legacy).length)ST_BY_DEVICE[DEVICE_ID]=legacy;
+}
+ST=aggregateDeviceStats(ST_BY_DEVICE);
+LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
+LS.set('skd26.practiceStats',ST);
+function clearLocalLearningProgress(){
+ ST={};ST_BY_DEVICE={};
+ LS.set('skd26.practiceStats',{});
+ LS.set('skd26.practiceStatsByDevice',{});
+ LS.set('skd26.practiceHist',[]);
+ LS.set('skd26.hist',[]);
+}
+function setProgressSyncStatus(message,failed){
+ const el=$('#progress-sync-status');
+ if(el){el.textContent=message;el.classList.toggle('fail',!!failed)}
+}
+let progressSyncEnabled=false,progressSyncBusy=false,progressSyncAgain=false,progressSyncTimer=null;
+function normalizeLocalProgress(){
+ ST_BY_DEVICE=cleanDeviceStats(ST_BY_DEVICE);
+ const practiceHistory=normalizeHistory(LS.get('skd26.practiceHist',[]),'practice',30);
+ const tryoutHistory=normalizeHistory(LS.get('skd26.hist',[]),'tryout',10);
+ LS.set('skd26.practiceHist',practiceHistory);
+ LS.set('skd26.hist',tryoutHistory);
+ ST=aggregateDeviceStats(ST_BY_DEVICE);
+ LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
+ LS.set('skd26.practiceStats',ST);
+ return {version:1,stats:ST_BY_DEVICE,practiceHistory,tryoutHistory};
+}
+function mergeProgress(left,right){
+ const stats={};
+ for(const source of [left&&left.stats,right&&right.stats]){
+  for(const [device,topics] of Object.entries(cleanDeviceStats(source||{}))){
+   if(!stats[device])stats[device]={};
+   for(const [key,counter] of Object.entries(topics)){
+    const previous=stats[device][key]||{n:0,c:0};
+    stats[device][key]={n:Math.max(previous.n,counter.n),c:Math.max(previous.c,counter.c)};
+   }
+  }
+ }
+ const mergeHistory=(a,b,limit)=>{
+  const map=new Map();
+  for(const item of [...(Array.isArray(a)?a:[]),...(Array.isArray(b)?b:[])])if(item&&item.id)map.set(item.id,item);
+  return [...map.values()].sort((x,y)=>Date.parse(y.createdAt)-Date.parse(x.createdAt)).slice(0,limit);
+ };
+ return {
+  version:1,
+  stats:cleanDeviceStats(stats),
+  practiceHistory:mergeHistory(left&&left.practiceHistory,right&&right.practiceHistory,30),
+  tryoutHistory:mergeHistory(left&&left.tryoutHistory,right&&right.tryoutHistory,10)
+ };
+}
+function applyProgressSnapshot(progress){
+ const latestLocal=LS.get('skd26.practiceStatsByDevice',{});
+ ST_BY_DEVICE=mergeProgress({stats:latestLocal},progress).stats;
+ ST=aggregateDeviceStats(ST_BY_DEVICE);
+ LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
+ LS.set('skd26.practiceStats',ST);
+ LS.set('skd26.practiceHist',progress.practiceHistory||[]);
+ LS.set('skd26.hist',progress.tryoutHistory||[]);
+}
+async function syncProgressNow(){
+ if(!progressSyncEnabled)return;
+ if(progressSyncBusy){progressSyncAgain=true;return}
+ progressSyncBusy=true;
+ setProgressSyncStatus('Menyinkronkan progres dengan akun…',false);
+ try{
+  for(let attempt=0;attempt<3;attempt++){
+   const getResponse=await fetch('/api/progress',{credentials:'same-origin',cache:'no-store'});
+   const remote=await getResponse.json().catch(()=>({}));
+   if(getResponse.status===401){
+    progressSyncEnabled=false;
+    setProgressSyncStatus('Masuk kembali untuk menyinkronkan progres. Data lokal tetap aman.',true);
+    return;
+   }
+   if(!getResponse.ok||!remote.ok||typeof remote.userId!=='string')throw new Error('Progress read failed');
+   const owner=LS.get('skd26.progressOwnerId',null);
+   if(owner&&owner!==remote.userId)clearLocalLearningProgress();
+   LS.set('skd26.progressOwnerId',remote.userId);
+   const local=normalizeLocalProgress();
+   const server=remote.progress||{version:1,stats:{},practiceHistory:[],tryoutHistory:[]};
+   const merged=mergeProgress(server,local);
+   applyProgressSnapshot(merged);
+   const requestBody=buildProgressRequestBody(remote.userId,remote.revision,merged);
+   const requestProgress=JSON.parse(requestBody).progress;
+   if(JSON.stringify(requestProgress)!==JSON.stringify(server)){
+    const putResponse=await fetch('/api/progress',{
+     method:'PUT',credentials:'same-origin',
+     headers:{'Content-Type':'application/json'},
+     body:requestBody
+    });
+    const saved=await putResponse.json().catch(()=>({}));
+    if(putResponse.status===409)continue;
+    if(!putResponse.ok||!saved.ok)throw new Error('Progress save failed');
+    const when=saved.updatedAt?new Date(saved.updatedAt).toLocaleString('id-ID'):'baru saja';
+    setProgressSyncStatus('Tersinkron ke akun · '+when,false);
+   }else{
+    const when=remote.updatedAt?new Date(remote.updatedAt).toLocaleString('id-ID'):'belum ada perubahan';
+    setProgressSyncStatus('Progres akun sudah terbaru · '+when,false);
+   }
+   if(!location.hash||location.hash==='#beranda')home();
+   return;
+  }
+  throw new Error('Progress changed on another device');
+ }catch(error){
+  setProgressSyncStatus('Sinkronisasi belum berhasil. Progres lokal tetap tersimpan dan akan dicoba lagi saat online.',true);
+ }finally{
+  progressSyncBusy=false;
+  if(progressSyncAgain){progressSyncAgain=false;scheduleProgressSync(300)}
+ }
+}
+const MAX_PROGRESS_REQUEST_BYTES=15*1024;
+function buildProgressRequestBody(expectedUserId,expectedRevision,progress){
+ const candidate={
+  version:1,
+  stats:cleanDeviceStats(progress.stats||{}),
+  practiceHistory:Array.isArray(progress.practiceHistory)?progress.practiceHistory.slice():[],
+  tryoutHistory:Array.isArray(progress.tryoutHistory)?progress.tryoutHistory.slice():[]
+ };
+ const makeBody=()=>JSON.stringify({expectedUserId,expectedRevision,progress:candidate});
+ let body=makeBody();
+ while(new TextEncoder().encode(body).byteLength>MAX_PROGRESS_REQUEST_BYTES){
+  const oldestPractice=candidate.practiceHistory[candidate.practiceHistory.length-1];
+  const oldestTryout=candidate.tryoutHistory[candidate.tryoutHistory.length-1];
+  if(!oldestPractice&&!oldestTryout)break;
+  if(!oldestTryout||(oldestPractice&&Date.parse(oldestPractice.createdAt)<=Date.parse(oldestTryout.createdAt))){
+   candidate.practiceHistory.pop();
+  }else{
+   candidate.tryoutHistory.pop();
+  }
+  body=makeBody();
+ }
+ return body;
+}
+function scheduleProgressSync(delay){
+ if(!progressSyncEnabled)return;
+ clearTimeout(progressSyncTimer);
+ progressSyncTimer=setTimeout(()=>syncProgressNow(),Number.isFinite(delay)?delay:1200);
+}
+addEventListener('online',()=>scheduleProgressSync(300));
+async function rec(k,score,max){
+ const increment=deviceId=>{
+  ST_BY_DEVICE=cleanDeviceStats(LS.get('skd26.practiceStatsByDevice',{}));
+  const device=ST_BY_DEVICE[deviceId]||(ST_BY_DEVICE[deviceId]={});
+  const counter=device[k]||(device[k]={n:0,c:0});
+  counter.n+=max;counter.c+=score;
+  ST=aggregateDeviceStats(ST_BY_DEVICE);
+  LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
+  LS.set('skd26.practiceStats',ST);
+ };
+ if(HAS_WEB_LOCKS){
+  try{
+   await navigator.locks.request('skd26-progress-'+DEVICE_ID,()=>increment(DEVICE_ID));
+  }catch(error){
+   increment(TAB_DEVICE_ID);
+  }
+ }else{
+  increment(TAB_DEVICE_ID);
+ }
+ scheduleProgressSync();
+}
 
 /* ---------- beranda ---------- */
 const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
 const NEW='<span class="new">baru 2026</span>';
 const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
-function home(){const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
+function home(){if(accessState.checking||accessState.error){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#pgmeters').innerHTML=PG.map(([s,p,m])=>'<div class="pgrow"><div class="top"><span>'+s+' <span class="mut">· ambang '+p+'</span></span><span>maks '+m+'</span></div><div class="bar"><i style="width:0%"></i><s style="left:'+p/m*100+'%"></s></div></div>').join('');$('#board').innerHTML=Array.from({length:110},(_,i)=>'<span class="'+(i<30?'t':i<65?'i':'k')+'">'+(i+1)+'</span>').join('');$('#legend').innerHTML='<span><i style="background:light-dark(#f7dde1,#3d2226)"></i>TWK 1–30</span><span><i style="background:light-dark(#f6e7cc,#3a3020)"></i>TIU 31–65</span><span><i style="background:light-dark(#dfe5ec,#232a33)"></i>TKP 66–110</span>';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
@@ -376,8 +606,8 @@ function savePracticeSession(S,key){
  if(S.saved)return;
  const topic=T[key],isTkp=!!(S.items[0]&&S.items[0].tkp),now=new Date();
  const history=LS.get('skd26.practiceHist',[]);
- history.unshift({d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),k:key,subtest:topic.s,title:topic.n,total:S.items.length,score:S.score,max:S.max,pct:S.max?Math.round(S.score/S.max*100):0,correct:S.correct,incorrect:S.incorrect,bestScores:S.bestScores,tkp:isTkp});
- LS.set('skd26.practiceHist',history.slice(0,30));S.saved=true;
+ history.unshift({id:progressId('p'),createdAt:now.toISOString(),d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),k:key,subtest:topic.s,title:topic.n,total:S.items.length,score:S.score,max:S.max,pct:S.max?Math.round(S.score/S.max*100):0,correct:S.correct,incorrect:S.incorrect,bestScores:S.bestScores,tkp:isTkp});
+ LS.set('skd26.practiceHist',history.slice(0,30));S.saved=true;scheduleProgressSync();
 }
 function latihan(anim){tlist();const t=T[lk];
  if(!LSess){const n=GEN[lk]?10:Math.min(10,pool(lk).length);$('#lbody').innerHTML='<div class="qcard intro enter"><div class="qhead"><span>'+t.s+(t.g?' · '+t.g:'')+'</span>'+(t.b?NEW:'')+'</div><h2>'+t.n+'</h2><ul>'+M[lk].r.slice(0,3).map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="tip">'+M[lk].t+'</p><p class="sm mut">Setelah menjawab, pembahasan langsung muncul. Progres sesi ini tersimpan terpisah dari tryout.</p><div class="row"><button class="pri" id="lstart">Mulai '+n+' soal</button><span class="sm mut">'+(GEN[lk]?'Soal dibuat otomatis, berbeda setiap sesi':'Urutan soal dan pilihan diacak')+'</span></div></div>';
@@ -395,10 +625,10 @@ function latihan(anim){tlist();const t=T[lk];
  if(rv){$('#lnext').focus({preventScroll:true});$('#lnext').onclick=()=>{S.i++;S.sel=null;latihan(1);$('#lbody').scrollIntoView({block:'nearest'})}}
 }
 $('#tlist').onclick=e=>{const b=e.target.closest('button');if(b){lk=b.dataset.k;LSess=null;latihan(1)}};
-$('#lbody').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
+$('#lbody').addEventListener('click',async e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
  const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;
  if(it.tkp){if(sc===5)S.bestScores++}else if(i===it.a)S.correct++;else S.incorrect++;
- rec(it.k,sc,5);latihan()});
+ await rec(it.k,sc,5);latihan()});
 /* ---------- tryout ---------- */
 const COMP={TIU:{sil:4,ana:6,ind:3,hit:5,der:5,kec:2,cer:3,fan:2,fse:2,fma:3}};
 let TO=null,tick=null;
@@ -427,7 +657,7 @@ function startTick(){clearInterval(tick);tick=setInterval(()=>{if(!TO||TO.done)r
 function finish(){if(!TO||TO.done)return;TO.done=true;clearInterval(tick);const sc={TWK:0,TIU:0,TKP:0},r=[];
  TO.items.forEach((it,i)=>{const a=TO.ans[i];if(a==null){r.push('k');return}const v=it.tkp?it.w[a]:(a===it.a?5:0);sc[it.s]+=v;r.push(it.tkp?String(it.w[a]):v?'b':'s')});
  TO.sc=sc;const ok=sc.TWK>=65&&sc.TIU>=80&&sc.TKP>=166,now=new Date();
- const h=LS.get('skd26.hist',[]);h.unshift({d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));
+ const h=LS.get('skd26.hist',[]);h.unshift({id:progressId('t'),createdAt:now.toISOString(),d:now.toLocaleDateString('id-ID')+' '+now.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}),...sc,ok,r:r.join('')});LS.set('skd26.hist',h.slice(0,10));scheduleProgressSync();
  if(location.hash!='#tryout')location.hash='tryout';else tryout()}
 function evaluationDashboard(){
  const by={};
@@ -544,7 +774,7 @@ function initSkdCountdown(){
 /* ---------- router + permanent donation access ---------- */
 const V=['beranda','materi','latihan','tryout','sumber'];
 const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
-const accessState={checking:true,error:false,authenticated:false,requiresDonation:false,fullAccess:true};
+const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
  const login=$('#access-login');
@@ -576,10 +806,21 @@ async function refreshDonationAccess(){
   accessState.checking=false;
   accessState.error=!response.ok&&response.status!==401;
   accessState.authenticated=Boolean(data.authenticated);
+  accessState.userId=typeof data.userId==='string'?data.userId:null;
   accessState.requiresDonation=Boolean(data.requiresDonation);
   accessState.fullAccess=Boolean(data.fullAccess);
  }catch{
   accessState.checking=false;accessState.error=true;accessState.fullAccess=false;
+ }
+ if(accessState.authenticated){
+  const owner=LS.get('skd26.progressOwnerId',null);
+  if(owner&&accessState.userId&&owner!==accessState.userId)clearLocalLearningProgress();
+  progressSyncEnabled=true;
+  setProgressSyncStatus('Mengambil progres dari akun…',false);
+  syncProgressNow();
+ }else{
+  progressSyncEnabled=false;
+  setProgressSyncStatus('Masuk ke akun untuk menyinkronkan progres. Data lokal tetap tersimpan.',false);
  }
  route();
 }
