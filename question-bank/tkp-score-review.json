@@ -1,0 +1,196 @@
+{
+  "audit_date": "2026-12-11",
+  "status": "review_required",
+  "note": "These are editorial review candidates, not confirmed scoring errors. No score is changed by this manifest.",
+  "items": [
+    {
+      "question_id": "SKD26-SET01-TKP-003",
+      "topic": "Kerja sama",
+      "severity": "high",
+      "signal": "A public complaint about a colleague without offering help receives score 4.",
+      "review_focus": "Compare this response with taking over work without coordination and leaving a teammate's delay unresolved."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-006",
+      "topic": "Komunikasi",
+      "severity": "medium",
+      "signal": "Replying to an upset citizen in the same tone receives score 4.",
+      "review_focus": "Check whether mirroring an escalated tone should be near the top of the scale when de-escalation and clear boundaries are both possible."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-008",
+      "topic": "Pengambilan keputusan",
+      "severity": "high",
+      "signal": "Choosing the leader's preferred alternative without analysis receives score 4.",
+      "review_focus": "Compare authority-driven selection with evidence-based criteria, delaying indefinitely, and following a majority without agreed criteria."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-010",
+      "topic": "Keamanan informasi",
+      "severity": "medium",
+      "signal": "Sharing a temporary password and changing it later receives score 4.",
+      "review_focus": "Assess whether password sharing should be treated as a serious credential-control failure even when the sender intends to rotate it afterward."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-013",
+      "topic": "Empati",
+      "severity": "medium",
+      "signal": "Finishing a confused applicant's sentences and immediately drawing a conclusion receives score 4.",
+      "review_focus": "Compare assumed understanding with active listening and checking the applicant's actual need."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-014",
+      "topic": "Akuntabilitas",
+      "severity": "high",
+      "signal": "Silently changing a source file after a report was distributed receives score 4.",
+      "review_focus": "Check whether an undocumented correction that leaves recipients uninformed undermines auditability and decision accuracy more than the current weight suggests."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-015",
+      "topic": "Keadilan layanan",
+      "severity": "high",
+      "signal": "Prioritizing a known applicant because the relationship may help work receives score 4.",
+      "review_focus": "Compare explicit favoritism and queue manipulation with equal, transparent criteria."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-018",
+      "topic": "Ketelitian",
+      "severity": "high",
+      "signal": "Changing an identity digit based on a guess to avoid delay receives score 4.",
+      "review_focus": "Assess the data-integrity and downstream identity risks of guessing instead of verifying the source document and obtaining clarification."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-020",
+      "topic": "Kepatuhan prosedur",
+      "severity": "high",
+      "signal": "Approving a required-document exception because the applicant is in a hurry receives score 4.",
+      "review_focus": "Compare an unsupported exception with a refusal that gives no explanation and with checking whether a lawful exception mechanism exists."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-022",
+      "topic": "Kerahasiaan",
+      "severity": "high",
+      "signal": "Sending an entire personal-data file to a large group because all recipients are employees receives score 4.",
+      "review_focus": "Review least-privilege access and data minimization against public storage, personal accounts, and blanket refusal to coordinate with authorized recipients."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-024",
+      "topic": "Pelayanan inklusif",
+      "severity": "medium",
+      "signal": "Requiring a blind applicant to bring a companion every time receives score 4.",
+      "review_focus": "Check whether this shifts the accessibility burden to the applicant and undermines independent, equivalent access."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-025",
+      "topic": "Pengelolaan risiko",
+      "severity": "high",
+      "signal": "Implementing a change fully because its speed benefit is visible, despite a known data-error risk, receives score 4.",
+      "review_focus": "Compare uncontrolled rollout with staged testing, controls, recovery planning, and decentralized handling of risk."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-028",
+      "topic": "Orientasi masyarakat",
+      "severity": "high",
+      "signal": "Forcing a program to proceed because leadership has approved it receives score 4.",
+      "review_focus": "Compare authority-driven implementation with listening to affected groups, evidence-based adjustment, and stopping without understanding the objection."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-030",
+      "topic": "Etika profesional",
+      "severity": "high",
+      "signal": "Covering up a close colleague's mistake to protect the friendship receives score 4.",
+      "review_focus": "Assess concealment of a user-impacting error against professional correction, gossip without action, and public exposure."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-031",
+      "topic": "Pengelolaan antrean",
+      "severity": "high",
+      "signal": "Prioritizing whoever complains the loudest receives score 4.",
+      "review_focus": "Compare pressure-based queue priority with published vulnerability criteria, transparent order, and arbitrary personal selection."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-032",
+      "topic": "Penyelesaian masalah",
+      "severity": "medium",
+      "signal": "Replacing all devices without diagnosing the cause of a recurring service problem receives score 4.",
+      "review_focus": "Review whether an expensive, unverified intervention should score near the top compared with root-cause analysis and monitoring."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-033",
+      "topic": "Negosiasi",
+      "severity": "high",
+      "signal": "Forcing one's own unit's resource needs because its target is higher receives score 4.",
+      "review_focus": "Compare unilateral allocation with objective impact criteria, an equal split that ignores needs, and deference to seniority."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-035",
+      "topic": "Kreativitas kerja",
+      "severity": "medium",
+      "signal": "Changing a process immediately without the process owner's approval receives score 4.",
+      "review_focus": "Check whether unauthorized process change is weighted consistently against testing, measurement, and rejecting an idea solely because it is new."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-036",
+      "topic": "Keselamatan kerja",
+      "severity": "high",
+      "signal": "Covering an exposed electrical cable with paper and continuing activity receives score 4.",
+      "review_focus": "Review the immediate physical-safety risk against isolating the area, qualified repair, and other unsafe interventions."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-038",
+      "topic": "Pengambilan perspektif",
+      "severity": "medium",
+      "signal": "Treating one user's experience as representative of all affected groups receives score 4.",
+      "review_focus": "Compare a single anecdote with segmented consultation, maintaining an inaccessible rule, and changing policy without impact evidence."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-039",
+      "topic": "Pengendalian mutu data",
+      "severity": "high",
+      "signal": "Selecting the largest of conflicting figures to make program coverage appear broader receives score 4.",
+      "review_focus": "Assess intentional selection bias against reconciliation, use of the latest unverified value, and deleting data without an audit trail."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-040",
+      "topic": "Etika penggunaan AI",
+      "severity": "high",
+      "signal": "Using raw applicant personal data in a public AI service because the result may be more accurate receives score 4.",
+      "review_focus": "Review disclosure, lawful processing, institutional approval, data minimization, and whether accuracy can justify sending personal data to an unapproved service."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-041",
+      "topic": "Penanganan pengaduan",
+      "severity": "high",
+      "signal": "Treating an unverified allegation as proven and immediately punishing the employee receives score 4.",
+      "review_focus": "Compare confidentiality, evidence preservation, impartial investigation, and official escalation with premature punishment and ignoring a complaint."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-042",
+      "topic": "Pengelolaan sumber daya",
+      "severity": "medium",
+      "signal": "Keeping shared equipment within one's own unit so it is always available receives score 4.",
+      "review_focus": "Check whether withholding shared resources is weighted consistently against needs-based prioritization, favoritism, and purchasing before checking existing capacity."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-043",
+      "topic": "Orientasi keberlanjutan",
+      "severity": "high",
+      "signal": "Spending the current year's budget to expand a program without a continuation plan receives score 4.",
+      "review_focus": "Compare short-term expansion with sustainable funding, capacity, and outcome indicators."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-044",
+      "topic": "Etika penggunaan fasilitas",
+      "severity": "high",
+      "signal": "Allowing a government vehicle to be used privately because it is only for a short time receives score 4.",
+      "review_focus": "Compare tolerating, approving, and participating in non-duty asset use with taking proportionate action through the proper channel."
+    },
+    {
+      "question_id": "SKD26-SET01-TKP-045",
+      "topic": "Pengelolaan ekspektasi pengguna",
+      "severity": "high",
+      "signal": "Promising an earlier completion date even though it cannot be assured receives score 4.",
+      "review_focus": "Review truthful expectation-setting against overpromising, vague refusal, and directing applicants toward unofficial shortcuts."
+    }
+  ]
+}
