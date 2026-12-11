@@ -11,6 +11,14 @@ function validEmail(value) {
     /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
 
+function logDispatchFailure(error) {
+  // Never log email addresses, tokens, provider response bodies, or secrets.
+  console.warn(
+    "Registration verification dispatch failed",
+    error instanceof Error ? error.name : "unknown"
+  );
+}
+
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
   if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
@@ -42,24 +50,25 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (!user) {
-    const passwordData = await hashPassword(password, env.PASSWORD_PEPPER);
-    user = { id: crypto.randomUUID(), display_name: displayName };
     try {
+      const passwordData = await hashPassword(password, env.PASSWORD_PEPPER);
+      user = { id: crypto.randomUUID(), display_name: displayName };
       await env.DB.prepare(
         "INSERT INTO users (id, email, display_name, password_hash, password_salt, password_iterations, password_version) VALUES (?, ?, ?, ?, ?, ?, ?)"
       ).bind(
         user.id, email, displayName, passwordData.hash, passwordData.salt, passwordData.iterations, passwordData.version
       ).run();
-    } catch {
+    } catch (error) {
+      logDispatchFailure(error);
       return json({ ok: true, message: genericMessage }, 202);
     }
   }
 
-  const token = await createAuthToken(env, user.id, "email_verification", 24 * 60 * 60);
   try {
+    const token = await createAuthToken(env, user.id, "email_verification", 24 * 60 * 60);
     await sendVerificationEmail(env, request, email, displayName || user.display_name, token);
-  } catch {
-    return errorResponse("Akun tersimpan, tetapi email verifikasi belum berhasil dikirim. Coba kirim ulang setelah konfigurasi email diperiksa.", 502);
+  } catch (error) {
+    logDispatchFailure(error);
   }
 
   return json({ ok: true, message: genericMessage }, 202);
