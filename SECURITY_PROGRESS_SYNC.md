@@ -46,7 +46,7 @@ The migration can be run from the Cloudflare dashboard's D1 Console by selecting
 
 ## Operational limits
 
-- Up to 16 registered device counters are retained in a snapshot.
+- Up to 16 counter identities are retained in a snapshot (one shared device ID where Web Locks are available, or one session-scoped tab ID otherwise).
 - A maximum of 30 practice summaries and 10 tryout summaries are retained; cumulative topic counters remain available beyond those history limits.
 - Outbound sync JSON is kept at or below 15 KiB, below the shared 16 KiB request parser limit. If necessary, only the oldest history summaries are omitted from the cloud snapshot; local browser history and cumulative counters remain intact.
 - Offline activity remains in localStorage and is uploaded when the browser is online and the account session is valid.
