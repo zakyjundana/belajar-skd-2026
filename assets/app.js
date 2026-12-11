@@ -489,7 +489,7 @@ async function syncProgressNow(){
     const when=remote.updatedAt?new Date(remote.updatedAt).toLocaleString('id-ID'):'belum ada perubahan';
     setProgressSyncStatus('Progres akun sudah terbaru · '+when,false);
    }
-   route();
+   if(!location.hash||location.hash==='#beranda')home();
    return;
   }
   throw new Error('Progress changed on another device');
@@ -521,7 +521,7 @@ const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
 const NEW='<span class="new">baru 2026</span>';
 const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const acc=k=>{const s=ST[k];return s&&s.n?s.c/s.n:null};
-function home(){const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
+function home(){if(accessState.checking){setProgressSyncStatus('Memeriksa akun…',false);$('#reco').innerHTML='';$('#prog').innerHTML='<p class="sec">Memeriksa progres akun…</p>';$('#practice-hist').innerHTML='<p class="sec">Memeriksa riwayat latihan…</p>';$('#hist').innerHTML='<p class="sec">Memeriksa riwayat tryout…</p>';return}const days=Math.max(0,Math.ceil((new Date('2027-02-02T00:00:00+07:00')-new Date())/864e5));$('#cd').textContent=days;
  const hist=LS.get('skd26.hist',[]),last=hist[0];
  $('#pgmeters').innerHTML=PG.map(([s,p,m])=>{const v=last?last[s]:0;return `<div class="pgrow"><div class="top"><span>${s} <span class="mut">· ambang ${p}</span></span><span>${last?v+' / '+m:'maks '+m}</span></div><div class="bar"><i style="width:${v/m*100}%"></i><s style="left:${p/m*100}%"></s></div></div>`}).join('');
  const r=last&&last.r;
