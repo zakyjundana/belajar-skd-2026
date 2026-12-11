@@ -113,10 +113,10 @@ test("unknown path segments are normalized before being written to live logs", a
   };
 
   const { value: response, records } = await withCapturedLogs(() => middleware(context));
-  const serialized = records.join("\\n");
+  const serialized = records.join("\n");
 
   assert.equal(response.status, 401);
-  assert.match(serialized, /\\/api\\/:unknown/);
+  assert.equal(serialized.includes("/api/:unknown"), true);
   assert.equal(serialized.includes("sensitive-email@example.com"), false);
   assert.equal(serialized.includes("token-value"), false);
 });
