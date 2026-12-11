@@ -720,7 +720,7 @@ function initSkdCountdown(){
 /* ---------- router + permanent donation access ---------- */
 const V=['beranda','materi','latihan','tryout','sumber'];
 const ACCESS_PROTECTED=new Set(['materi','latihan','tryout','sumber']);
-const accessState={checking:true,error:false,authenticated:false,requiresDonation:false,fullAccess:true};
+const accessState={checking:true,error:false,authenticated:false,userId:null,requiresDonation:false,fullAccess:true};
 function renderAccessGate(){
  const title=$('#access-title'),copy=$('#access-copy');
  const login=$('#access-login');
@@ -752,6 +752,7 @@ async function refreshDonationAccess(){
   accessState.checking=false;
   accessState.error=!response.ok&&response.status!==401;
   accessState.authenticated=Boolean(data.authenticated);
+  accessState.userId=typeof data.userId==='string'?data.userId:null;
   accessState.requiresDonation=Boolean(data.requiresDonation);
   accessState.fullAccess=Boolean(data.fullAccess);
  }catch{
