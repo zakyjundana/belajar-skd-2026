@@ -244,7 +244,60 @@ for(const spec of (window.SKD_LEGACY_RATIONALES||[])){
 window.SKD_LEGACY_RATIONALES_APPLIED=rationaleApplied.length;
 window.SKD_LEGACY_RATIONALES_UNMATCHED=rationaleUnmatched;
 
-const pool=k=>Q.filter(x=>x.k==k);
+/* Bank v3 import: matching IDs replace Batch 02 items; source remains draft pending SME review. */
+const BANK=[];
+const pool=k=>Q.concat(BANK).filter(x=>x.k==k);
+window.SKD_BANK_V3_STATUS={loaded:false,status:'loading',count:0,replaced:0};
+function transferBankNotes(oldItem,newItem,field){
+ const notes=oldItem&&oldItem[field];
+ if(!notes||oldItem.q!==newItem.q||!Array.isArray(oldItem.o)||!Array.isArray(newItem.o))return;
+ const used=new Set(),mapped={};
+ for(let i=0;i<newItem.o.length;i++){
+  const j=oldItem.o.findIndex((option,n)=>!used.has(n)&&option===newItem.o[i]);
+  if(j<0)return;
+  used.add(j);
+  const note=notes[L[j]];
+  if(typeof note==='string')mapped[L[i]]=note;
+ }
+ if(Object.keys(mapped).length===5)newItem[field]=mapped;
+}
+fetch('/data/bank.json',{cache:'no-cache'})
+ .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+ .then(d=>{
+  if(!d||!Array.isArray(d.items))throw new Error('Format bank soal tidak valid');
+  const ids=new Set(),items=[];
+  for(const x of d.items){
+   if(!x||!T[x.k]||GEN[x.k]||!Array.isArray(x.o)||x.o.length!==5||typeof x.id!=='string'||ids.has(x.id))continue;
+   if(x.tkp!==1&&(!Number.isInteger(x.a)||x.a<0||x.a>4))continue;
+   ids.add(x.id);items.push(x);
+  }
+  if(items.length!==d.items.length)throw new Error('Sebagian item bank tidak lolos validasi');
+  const incoming=new Map(items.map(x=>[x.id,x]));
+  const existingIds=new Set(Q.map(x=>x.id).filter(Boolean));
+  const missing=items.filter(x=>!existingIds.has(x.id));
+  if(missing.length)throw new Error('ID bank tidak cocok dengan Batch 02: '+missing.length+' item tidak ditemukan');
+  const removed=new Set();
+  for(let i=Q.length-1;i>=0;i--){
+   const old=Q[i],fresh=old.id?incoming.get(old.id):null;
+   if(!fresh)continue;
+   if(!removed.has(old.id)){
+    transferBankNotes(old,fresh,'option_explanations');
+    transferBankNotes(old,fresh,'score_rationales');
+    if(old.topic&&!fresh.topic)fresh.topic=old.topic;
+    if(old.difficulty&&!fresh.difficulty)fresh.difficulty=old.difficulty;
+    removed.add(old.id);
+   }
+   Q.splice(i,1);
+  }
+  if(removed.size!==items.length)throw new Error('Jumlah ID pengganti tidak sesuai; membatalkan import');
+  BANK.push(...items);
+  window.SKD_BANK_V3_STATUS={loaded:true,status:d.status||'unknown',version:d.version||null,count:BANK.length,replaced:removed.size};
+  if(location.hash==='#latihan'&&$('#v-latihan')?.classList.contains('on')){tlist();if(!LSess)latihan(1);}
+ })
+ .catch(error=>{
+  window.SKD_BANK_V3_STATUS={loaded:false,status:'unavailable',count:0};
+  console.warn('Bank v3 tidak dimuat; bank bawaan tetap digunakan.',error);
+ });
 function inst(raw){if(!raw)return null;
  if(raw.gen){const item={...raw.gen(),k:raw.k,gen:1};if(!item.option_explanations&&!item.tkp&&!String(item.o?.[0]||'').startsWith('<svg'))item.option_explanations=Object.fromEntries(item.o.map((v,i)=>[L[i],i===item.a?'Benar. Opsi ini sesuai dengan hasil perhitungan atau pola yang dijelaskan: '+(item.p||''):generatedNumericRationale(item,v)]));return item}
  const base={k:raw.k,q:raw.q,p:raw.p||'',raw,id:raw.id||null,difficulty:raw.difficulty||null,topic:raw.topic||null};
