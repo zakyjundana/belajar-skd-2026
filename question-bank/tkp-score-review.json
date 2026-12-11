@@ -1,7 +1,7 @@
 {
   "audit_date": "2026-12-11",
-  "status": "high_priority_calibrated_medium_pending",
-  "note": "All 19 high-priority archetypes are calibrated across 10 context variants each, with five updated A–E score explanations. Eight medium-priority archetypes remain pending. This is an internal editorial rubric, not an official BKN per-option key; no score is labelled official.",
+  "status": "all_flagged_archetypes_calibrated",
+  "note": "All 27 flagged archetypes (19 high-priority and 8 medium-priority) are calibrated across 10 contextual variants each, with five updated A–E score explanations per question. This is an internal editorial rubric, not an official BKN per-option key; no score is labelled official.",
   "items": [
     {
       "question_id": "SKD26-SET01-TKP-003",
@@ -19,7 +19,9 @@
       "severity": "medium",
       "signal": "Replying to an upset citizen in the same tone receives score 4.",
       "review_focus": "Check whether mirroring an escalated tone should be near the top of the scale when de-escalation and clear boundaries are both possible.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-008",
@@ -37,7 +39,9 @@
       "severity": "medium",
       "signal": "Sharing a temporary password and changing it later receives score 4.",
       "review_focus": "Assess whether password sharing should be treated as a serious credential-control failure even when the sender intends to rotate it afterward.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-013",
@@ -45,7 +49,9 @@
       "severity": "medium",
       "signal": "Finishing a confused applicant's sentences and immediately drawing a conclusion receives score 4.",
       "review_focus": "Compare assumed understanding with active listening and checking the applicant's actual need.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-014",
@@ -103,7 +109,9 @@
       "severity": "medium",
       "signal": "Requiring a blind applicant to bring a companion every time receives score 4.",
       "review_focus": "Check whether this shifts the accessibility burden to the applicant and undermines independent, equivalent access.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-025",
@@ -151,7 +159,9 @@
       "severity": "medium",
       "signal": "Replacing all devices without diagnosing the cause of a recurring service problem receives score 4.",
       "review_focus": "Review whether an expensive, unverified intervention should score near the top compared with root-cause analysis and monitoring.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-033",
@@ -169,7 +179,9 @@
       "severity": "medium",
       "signal": "Changing a process immediately without the process owner's approval receives score 4.",
       "review_focus": "Check whether unauthorized process change is weighted consistently against testing, measurement, and rejecting an idea solely because it is new.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-036",
@@ -187,7 +199,9 @@
       "severity": "medium",
       "signal": "Treating one user's experience as representative of all affected groups receives score 4.",
       "review_focus": "Compare a single anecdote with segmented consultation, maintaining an inaccessible rule, and changing policy without impact evidence.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-039",
@@ -225,7 +239,9 @@
       "severity": "medium",
       "signal": "Keeping shared equipment within one's own unit so it is always available receives score 4.",
       "review_focus": "Check whether withholding shared resources is weighted consistently against needs-based prioritization, favoritism, and purchasing before checking existing capacity.",
-      "review_status": "pending"
+      "review_status": "calibrated",
+      "calibrated_question_count": 10,
+      "calibration_ref": "question-bank/TKP_SCORE_CALIBRATION_MEDIUM_8.md"
     },
     {
       "question_id": "SKD26-SET01-TKP-043",
