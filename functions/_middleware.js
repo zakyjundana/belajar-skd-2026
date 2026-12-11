@@ -10,10 +10,15 @@ const SECURITY_HEADERS = {
   "X-Permitted-Cross-Domain-Policies": "none"
 };
 
-function withSecurityHeaders(response) {
+function withSecurityHeaders(response, pathname = "") {
   const headers = new Headers(response.headers);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
+  }
+  if (pathname === "/account" || pathname === "/account/" || pathname === "/account.html") {
+    // Account URLs may receive legacy one-time tokens in the query string.
+    headers.set("Referrer-Policy", "no-referrer");
+    headers.set("Cache-Control", "no-store");
   }
   return new Response(response.body, {
     status: response.status,
@@ -94,5 +99,5 @@ async function handleRequest(context) {
 
 export async function onRequest(context) {
   const response = await handleRequest(context);
-  return withSecurityHeaders(response);
+  return withSecurityHeaders(response, new URL(context.request.url).pathname);
 }
