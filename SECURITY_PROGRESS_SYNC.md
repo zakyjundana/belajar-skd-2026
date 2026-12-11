@@ -46,7 +46,7 @@ The migration can be run from the Cloudflare dashboard's D1 Console by selecting
 
 ## Operational limits
 
-- Up to 8 registered device counters are retained in a snapshot.
+- Up to 16 registered device counters are retained in a snapshot.
 - A maximum of 30 practice summaries and 10 tryout summaries are retained; cumulative topic counters remain available beyond those history limits.
 - Offline activity remains in localStorage and is uploaded when the browser is online and the account session is valid.
 - If the database table is unavailable, the app shows a sync warning but keeps the local progress intact.
