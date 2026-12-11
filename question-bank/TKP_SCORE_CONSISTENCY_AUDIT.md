@@ -26,15 +26,15 @@ The attached `tkp-score-review.json` records 27 candidate archetypes for a secon
 
 The original flags identified cases where an option with score 4 appeared to normalize or reward conduct that may conflict with the intended competency. favoritism, unsupported exceptions, mishandling personal data, undocumented corrections, ignoring risk controls, coercive decisions, unsafe workarounds, deliberate data selection, or overpromising.
 
-The 19 high-priority patterns have since been recalibrated across all 10 contextual variants each. Scores and A–E explanations are now aligned as a complete five-option ladder. Eight medium-priority patterns remain pending. The revised weights are internal editorial judgements, not official BKN per-option keys.
+All 27 flagged patterns (19 high-priority and 8 medium-priority) have now been recalibrated across all 10 contextual variants each. Scores and A–E explanations are aligned as a complete five-option ladder for 270 questions. The revised weights are internal editorial judgments, not official BKN per-option keys.
 
 ## Decision and safeguards
 
 - No TKP score, answer option, prompt, or answer key has been modified by this audit.
 - No question is marked as expert-validated or final.
-- The CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, legacy rationale ordering, all 190 calibrated items, and the pending medium-priority review manifest.
-- Score changes, once approved as an editorial decision, must update the explanation text and be recorded separately from prompt edits.
+- The CI audit checks score permutations, topic variant consistency, duplicate-option score consistency, legacy rationale ordering, all 270 calibrated items, and the review manifest showing no flagged archetypes pending.
+- Score changes are applied through an editorial sidecar that verifies original option text; each score change must update the explanation text and be recorded separately from prompt edits.
 
 ## Recommended next pass
 
-Re-rank the 20 high-priority candidates first. For each one, write a brief score ladder (5 to 1) tied to observable behavior, then test the changed scores against all 10 context variants. Review the 7 medium-priority items afterward. Keep any genuinely ambiguous options out of the “final” bank until the wording or scoring rationale is clarified.
+Run a risk-based editorial pass over the 18 unflagged TKP archetypes to identify any additional score/wording inconsistencies. The 27 flagged patterns are internally calibrated, but ambiguous items should remain open for review and the bank should not be described as expert-validated or final until subject-matter review is completed.
