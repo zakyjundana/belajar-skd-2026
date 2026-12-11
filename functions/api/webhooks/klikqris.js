@@ -1,6 +1,6 @@
 import { applyVerifiedPayment, verifyPaymentWithProvider, normalizeProviderStatus } from "../../_lib/payment.js";
 import { errorResponse, json, readJson } from "../../_lib/http.js";
-import { safeEqual } from "../../_lib/klikqris.js";
+import { parseIdr, safeEqual } from "../../_lib/klikqris.js";
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB || !env.KLIKQRIS_API_KEY || !env.KLIKQRIS_MERCHANT_ID) {
@@ -13,7 +13,9 @@ export async function onRequestPost({ request, env }) {
   const orderId = typeof payload.order_id === "string" ? payload.order_id : "";
   const signature = typeof payload.signature === "string" ? payload.signature : "";
   const callbackStatus = normalizeProviderStatus(payload.status);
-  if (!orderId || !signature) return errorResponse("Order ID atau signature tidak ada.");
+  if (!orderId || orderId.length > 128 || !signature || signature.length > 1024) {
+    return errorResponse("Order ID atau signature tidak valid.");
+  }
 
   const payment = await env.DB.prepare(
     "SELECT order_id, user_id, plan_code, amount_requested, amount_due, status, provider_signature FROM payments WHERE order_id = ? LIMIT 1"
@@ -38,8 +40,8 @@ export async function onRequestPost({ request, env }) {
     }
 
     if (payload.total_amount !== undefined) {
-      const callbackAmount = Number(payload.total_amount);
-      if (!Number.isFinite(callbackAmount) || Math.round(callbackAmount) !== Number(payment.amount_due)) {
+      const callbackAmount = parseIdr(payload.total_amount);
+      if (callbackAmount === null || callbackAmount !== Number(payment.amount_due)) {
         return errorResponse("Nominal callback tidak cocok.", 409);
       }
     }
