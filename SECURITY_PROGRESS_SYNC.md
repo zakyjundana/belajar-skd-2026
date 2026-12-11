@@ -26,7 +26,7 @@ It does not store question text, selected answers, passwords, session cookies, e
 
 - `GET /api/progress`: returns only the snapshot belonging to the authenticated, email-verified user.
 - `PUT /api/progress`: requires the same-origin Origin header, a valid session, a revision number, and a strictly validated progress payload.
-- The server derives `user_id` from the verified session. Client-supplied account IDs are ignored.
+- The server derives `user_id` from the verified session. The client includes the account ID seen in GET only as an assertion; PUT returns 409 if that identity no longer matches the live session, preventing a tab/account switch from mixing snapshots. It is never used as a row selector.
 - Request bodies use the existing 16 KiB streaming JSON limit.
 - Unknown topic keys, invalid counters, duplicate/invalid record IDs, malformed history, and invalid tryout result boards are rejected.
 - The endpoint remains behind the default authenticated API middleware; no public-route exception is added.
