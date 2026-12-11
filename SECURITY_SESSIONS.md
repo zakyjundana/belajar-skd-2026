@@ -20,7 +20,8 @@
 
 - Email verification and password-reset tokens remain 256-bit random values. D1 stores only SHA-256 hashes, with purpose and expiry checks.
 - Issuing a replacement token removes the prior token rows for the same user and purpose, including consumed rows, preventing token-row accumulation.
-- Reset links are removed from the browser address bar as soon as the reset page loads; the token is retained in memory only for the single reset request.
+- New verification and reset links carry their one-time token in the URL fragment, which browsers do not send in HTTP requests or referrer headers. The page removes the fragment immediately and keeps the token in memory only for the verification/reset request.
+- Previously sent links that still use query parameters remain supported. The account page sets `Referrer-Policy: no-referrer` and `Cache-Control: no-store` to reduce exposure while those links are used.
 
 ## Migration and rollout
 
