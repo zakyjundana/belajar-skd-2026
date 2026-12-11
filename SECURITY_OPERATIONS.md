@@ -44,7 +44,7 @@ Cloudflare Pages Function logs are available from the Cloudflare Dashboard for e
 4. Select **View details → Functions** and start the log stream.
 5. Reproduce the issue or use the request ID and time from the user's report.
 
-Cloudflare documents that Pages Function logs are live streams and are not retained after the stream ends. The D1 incident table is therefore the durable 30-day record for HTTP 5xx/unhandled exceptions. It is not a full request archive or a replacement for a dedicated SIEM.
+Cloudflare documents that Pages Function logs are live streams and are not retained after the stream ends. Native platform invocation records are separate from the custom JSON events emitted by this application and may contain request metadata such as URL and headers. Restrict access to the Cloudflare deployment log view and treat those native logs as sensitive; do not copy raw URLs, headers, or legacy query-token links into tickets. The custom JSON events and D1 incident table omit those fields. The D1 incident table is the durable 30-day record for HTTP 5xx/unhandled exceptions. It is not a full request archive or a replacement for a dedicated SIEM.
 
 ## Useful D1 queries
 
@@ -54,6 +54,7 @@ Recent server incidents:
 SELECT occurred_at, request_id, event_type, route, method,
        status, duration_ms, error_name, colo
 FROM incident_events
+WHERE expires_at > strftime('%Y-%m-%dT%H:%M:%fZ', 'now')
 ORDER BY occurred_at DESC
 LIMIT 100;
 ```
