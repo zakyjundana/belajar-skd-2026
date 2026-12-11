@@ -224,6 +224,40 @@ test("invalid topic counters and malformed question history are rejected", async
   assert.equal(DB.row, null);
 });
 
+test("a different signed-in account cannot read the first account's progress snapshot", async () => {
+  const first = await contextFor(USER);
+  first.DB.row = {
+    user_id: USER.id,
+    revision: 1,
+    progress_json: JSON.stringify(validProgress()),
+    updated_at: "2026-12-11T04:10:00.000Z"
+  };
+
+  const secondUser = {
+    ...USER,
+    id: "progress-user-b",
+    email: "second@example.invalid"
+  };
+  const secondCookie = await createSessionCookie(
+    secondUser.id,
+    { DB: first.DB, SESSION_SECRET },
+    secondUser.session_version
+  );
+  first.DB.user = secondUser;
+
+  const response = await onRequestGet({
+    request: request("GET", secondCookie.split(";")[0]),
+    env: first.env
+  });
+  const body = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.equal(body.userId, secondUser.id);
+  assert.equal(body.revision, 0);
+  assert.equal(body.progress, null);
+  assert.equal(first.DB.row.user_id, USER.id);
+});
+
 test("cross-origin writes are rejected before progress data is stored", async () => {
   const { DB, env, cookie } = await contextFor();
   const response = await onRequestPut({
