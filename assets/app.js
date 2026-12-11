@@ -361,7 +361,7 @@ function normalizeHistory(items,type,limit){
 function cleanDeviceStats(value){
  if(!isPlainObject(value))return {};
  const out={};
- for(const [device,topics] of Object.entries(value).slice(-8)){
+ for(const [device,topics] of Object.entries(value).slice(-16)){
   if(!/^[A-Za-z0-9_-]{8,64}$/.test(device)||!isPlainObject(topics))continue;
   const clean={};
   for(const [key,counter] of Object.entries(topics)){
@@ -439,7 +439,7 @@ function mergeProgress(left,right){
  };
  return {
   version:1,
-  stats,
+  stats:cleanDeviceStats(stats),
   practiceHistory:mergeHistory(left&&left.practiceHistory,right&&right.practiceHistory,30),
   tryoutHistory:mergeHistory(left&&left.tryoutHistory,right&&right.tryoutHistory,10)
  };
