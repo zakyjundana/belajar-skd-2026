@@ -103,6 +103,24 @@ test("middleware attaches a server-generated request ID and preserves security h
   assert.equal(response.headers.get("x-frame-options"), "DENY");
 });
 
+test("unknown path segments are normalized before being written to live logs", async () => {
+  const secretPath = "/api/auth/reset/sensitive-email@example.com/token-value";
+  const request = new Request("https://belajarskd.pages.dev" + secretPath);
+  const context = {
+    request,
+    env: {},
+    next: async () => new Response("should not reach handler", { status: 200 })
+  };
+
+  const { value: response, records } = await withCapturedLogs(() => middleware(context));
+  const serialized = records.join("\\n");
+
+  assert.equal(response.status, 401);
+  assert.match(serialized, /\\/api\\/:unknown/);
+  assert.equal(serialized.includes("sensitive-email@example.com"), false);
+  assert.equal(serialized.includes("token-value"), false);
+});
+
 test("429 responses emit a sanitized live log but do not create persistent D1 writes", async () => {
   const { context, DB } = makeContext({
     url: "https://belajarskd.pages.dev/api/health?token=query-secret",
