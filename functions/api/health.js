@@ -11,11 +11,11 @@ export async function onRequestGet({ env }) {
     database = false;
   }
 
+  // Keep this public dependency check deliberately small. Operational
+  // switches and provider mode are not needed by anonymous health probes.
   return json({
     ok: database,
     service: "belajar-skd-api",
-    database,
-    paymentsEnabled: env.PAYMENTS_ENABLED === "true",
-    paymentMode: env.KLIKQRIS_MODE === "live" ? "live" : "sandbox"
+    database
   }, database ? 200 : 503);
 }
