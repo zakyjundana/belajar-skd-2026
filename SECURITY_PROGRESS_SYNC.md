@@ -17,7 +17,7 @@ It does not store question text, selected answers, passwords, session cookies, e
 
 ## Merge behavior
 
-- Each browser creates a random device ID. Practice counters are monotonic per-device counters; a merge takes the maximum counter for a given device and topic, then totals all devices. This prevents replaying the same snapshot from double-counting the same device's practice.
+- Practice counters are monotonic per-device counters. Where supported, the browser uses the Web Locks API to serialize counter updates across tabs sharing a device ID. Browsers without Web Locks use a session-scoped tab ID to prevent concurrent tabs from overwriting the same counter. A merge takes the maximum counter for a given device and topic, then totals all counter identities.
 - Practice and tryout summaries carry unique record IDs. A merge unions records by ID, sorts by creation time, and retains the most recent 30 practice sessions and 10 tryouts.
 - Writes use an account-scoped revision number. If two devices save concurrently, the older revision receives HTTP 409; the client fetches the latest snapshot, merges, and retries rather than blindly overwriting it.
 - When a different account signs in on the same browser, the previous account's cached progress is cleared before the new account's progress is loaded. Existing legacy local progress without an owner marker is imported to the first account that syncs on that browser.
@@ -48,6 +48,7 @@ The migration can be run from the Cloudflare dashboard's D1 Console by selecting
 
 - Up to 16 registered device counters are retained in a snapshot.
 - A maximum of 30 practice summaries and 10 tryout summaries are retained; cumulative topic counters remain available beyond those history limits.
+- Outbound sync JSON is kept at or below 15 KiB, below the shared 16 KiB request parser limit. If necessary, only the oldest history summaries are omitted from the cloud snapshot; local browser history and cumulative counters remain intact.
 - Offline activity remains in localStorage and is uploaded when the browser is online and the account session is valid.
 - If the database table is unavailable, the app shows a sync warning but keeps the local progress intact.
 
