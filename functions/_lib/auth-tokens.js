@@ -27,13 +27,14 @@ export async function createAuthToken(env, userId, purpose, expiresInSeconds) {
 
   // Only the newest outstanding token for a purpose is needed. Remove old
   // consumed and expired records too, so repeated requests do not accumulate.
-  await env.DB.prepare(
-    "DELETE FROM auth_tokens WHERE user_id = ? AND purpose = ?"
-  ).bind(userId, purpose).run();
-
-  await env.DB.prepare(
-    "INSERT INTO auth_tokens (id, user_id, purpose, token_hash, expires_at) VALUES (?, ?, ?, ?, ?)"
-  ).bind(crypto.randomUUID(), userId, purpose, tokenHash, expiresAt).run();
+  await env.DB.batch([
+    env.DB.prepare(
+      "DELETE FROM auth_tokens WHERE user_id = ? AND purpose = ?"
+    ).bind(userId, purpose),
+    env.DB.prepare(
+      "INSERT INTO auth_tokens (id, user_id, purpose, token_hash, expires_at) VALUES (?, ?, ?, ?, ?)"
+    ).bind(crypto.randomUUID(), userId, purpose, tokenHash, expiresAt)
+  ]);
 
   return token;
 }
