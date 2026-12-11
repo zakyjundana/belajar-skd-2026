@@ -45,7 +45,7 @@ async function sendEmail(env, to, subject, html, text) {
 }
 
 export async function sendVerificationEmail(env, request, email, displayName, token) {
-  const url = baseUrl(request, env) + "/account.html?verify=" + encodeURIComponent(token);
+  const url = baseUrl(request, env) + "/account.html#verify=" + encodeURIComponent(token);
   const name = escapeHtml(displayName || "teman");
   const html = "<div style=\"font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#17212b\">" +
     "<h2>Verifikasi email Belajar SKD 2026</h2><p>Halo " + name + ",</p>" +
@@ -57,7 +57,7 @@ export async function sendVerificationEmail(env, request, email, displayName, to
 }
 
 export async function sendPasswordResetEmail(env, request, email, displayName, token) {
-  const url = baseUrl(request, env) + "/account.html?reset=" + encodeURIComponent(token);
+  const url = baseUrl(request, env) + "/account.html#reset=" + encodeURIComponent(token);
   const name = escapeHtml(displayName || "teman");
   const html = "<div style=\"font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#17212b\">" +
     "<h2>Reset password Belajar SKD 2026</h2><p>Halo " + name + ",</p>" +
