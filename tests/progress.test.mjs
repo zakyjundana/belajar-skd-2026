@@ -43,9 +43,9 @@ class ProgressD1 {
           return { meta: { changes: 1 } };
         }
         if (sql.includes("INSERT INTO user_learning_progress")) {
-          const [userId, revision, progressJson, updatedAt] = params;
+          const [userId, progressJson, updatedAt] = params;
           if (db.row) throw new Error("UNIQUE constraint failed");
-          db.row = { user_id: userId, revision, progress_json: progressJson, updated_at: updatedAt };
+          db.row = { user_id: userId, revision: 1, progress_json: progressJson, updated_at: updatedAt };
           return { meta: { changes: 1 } };
         }
         if (sql.includes("UPDATE user_learning_progress")) {
