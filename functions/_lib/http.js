@@ -1,3 +1,5 @@
+const MAX_JSON_BODY_BYTES = 16 * 1024;
+
 export function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
     status,
@@ -11,10 +13,46 @@ export function json(data, status = 200, extraHeaders = {}) {
 }
 
 export async function readJson(request) {
+  const body = request?.body;
+  if (!body) return null;
+
+  const contentLength = request.headers.get("Content-Length");
+  if (contentLength !== null) {
+    const normalizedLength = contentLength.trim();
+    if (!/^\d+$/.test(normalizedLength) || Number(normalizedLength) > MAX_JSON_BODY_BYTES) {
+      return null;
+    }
+  }
+
+  const reader = body.getReader();
+  const chunks = [];
+  let totalBytes = 0;
+
   try {
-    return await request.json();
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+
+      totalBytes += value.byteLength;
+      if (totalBytes > MAX_JSON_BODY_BYTES) {
+        await reader.cancel().catch(() => {});
+        return null;
+      }
+      chunks.push(value);
+    }
+
+    const bytes = new Uint8Array(totalBytes);
+    let offset = 0;
+    for (const chunk of chunks) {
+      bytes.set(chunk, offset);
+      offset += chunk.byteLength;
+    }
+
+    return JSON.parse(new TextDecoder().decode(bytes));
   } catch {
     return null;
+  } finally {
+    reader.releaseLock();
   }
 }
 

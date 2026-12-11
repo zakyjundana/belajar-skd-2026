@@ -26,7 +26,10 @@ export async function onRequestPost({ request, env }) {
   if (!isValidNewPassword(password)) {
     return errorResponse("Password harus minimal 15 dan maksimal 128 karakter.");
   }
-  if (await isRateLimited(env, request, "register", email, 5, 3600)) {
+  if (await isRateLimited(env, request, "register", email, 5, 3600, {
+    identityMaximum: 5,
+    ipMaximum: 30
+  })) {
     return errorResponse("Terlalu banyak percobaan. Coba lagi satu jam lagi.", 429);
   }
 
