@@ -341,6 +341,18 @@ function createDeviceId(){
  LS.set(DEVICE_KEY,id);return id;
 }
 const DEVICE_ID=createDeviceId();
+function createTabDeviceId(){
+ const key='skd26.tabDeviceId';
+ try{
+  const existing=sessionStorage.getItem(key);
+  if(typeof existing==='string'&&/^[A-Za-z0-9_-]{8,64}$/.test(existing))return existing;
+ }catch(e){}
+ const id='tab-'+(globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12));
+ try{sessionStorage.setItem(key,id)}catch(e){}
+ return id;
+}
+const TAB_DEVICE_ID=createTabDeviceId();
+const HAS_WEB_LOCKS=typeof navigator!=='undefined'&&navigator.locks&&typeof navigator.locks.request==='function';
 function isPlainObject(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
 function stableProgressHash(value){
  let hash=2166136261;
@@ -445,7 +457,8 @@ function mergeProgress(left,right){
  };
 }
 function applyProgressSnapshot(progress){
- ST_BY_DEVICE=cleanDeviceStats(progress.stats||{});
+ const latestLocal=LS.get('skd26.practiceStatsByDevice',{});
+ ST_BY_DEVICE=mergeProgress({stats:latestLocal},progress).stats;
  ST=aggregateDeviceStats(ST_BY_DEVICE);
  LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
  LS.set('skd26.practiceStats',ST);
@@ -474,11 +487,13 @@ async function syncProgressNow(){
    const server=remote.progress||{version:1,stats:{},practiceHistory:[],tryoutHistory:[]};
    const merged=mergeProgress(server,local);
    applyProgressSnapshot(merged);
-   if(JSON.stringify(merged)!==JSON.stringify(server)){
+   const requestBody=buildProgressRequestBody(remote.revision,merged);
+   const requestProgress=JSON.parse(requestBody).progress;
+   if(JSON.stringify(requestProgress)!==JSON.stringify(server)){
     const putResponse=await fetch('/api/progress',{
      method:'PUT',credentials:'same-origin',
      headers:{'Content-Type':'application/json'},
-     body:JSON.stringify({expectedRevision:remote.revision,progress:merged})
+     body:requestBody
     });
     const saved=await putResponse.json().catch(()=>({}));
     if(putResponse.status===409)continue;
@@ -500,21 +515,56 @@ async function syncProgressNow(){
   if(progressSyncAgain){progressSyncAgain=false;scheduleProgressSync(300)}
  }
 }
+const MAX_PROGRESS_REQUEST_BYTES=15*1024;
+function buildProgressRequestBody(expectedRevision,progress){
+ const candidate={
+  version:1,
+  stats:cleanDeviceStats(progress.stats||{}),
+  practiceHistory:Array.isArray(progress.practiceHistory)?progress.practiceHistory.slice():[],
+  tryoutHistory:Array.isArray(progress.tryoutHistory)?progress.tryoutHistory.slice():[]
+ };
+ const makeBody=()=>JSON.stringify({expectedRevision,progress:candidate});
+ let body=makeBody();
+ while(new TextEncoder().encode(body).byteLength>MAX_PROGRESS_REQUEST_BYTES){
+  const oldestPractice=candidate.practiceHistory[candidate.practiceHistory.length-1];
+  const oldestTryout=candidate.tryoutHistory[candidate.tryoutHistory.length-1];
+  if(!oldestPractice&&!oldestTryout)break;
+  if(!oldestTryout||(oldestPractice&&Date.parse(oldestPractice.createdAt)<=Date.parse(oldestTryout.createdAt))){
+   candidate.practiceHistory.pop();
+  }else{
+   candidate.tryoutHistory.pop();
+  }
+  body=makeBody();
+ }
+ return body;
+}
 function scheduleProgressSync(delay){
  if(!progressSyncEnabled)return;
  clearTimeout(progressSyncTimer);
  progressSyncTimer=setTimeout(()=>syncProgressNow(),Number.isFinite(delay)?delay:1200);
 }
 addEventListener('online',()=>scheduleProgressSync(300));
-const rec=(k,score,max)=>{
- const device=ST_BY_DEVICE[DEVICE_ID]||(ST_BY_DEVICE[DEVICE_ID]={});
- const counter=device[k]||(device[k]={n:0,c:0});
- counter.n+=max;counter.c+=score;
- ST=aggregateDeviceStats(ST_BY_DEVICE);
- LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
- LS.set('skd26.practiceStats',ST);
+async function rec(k,score,max){
+ const increment=deviceId=>{
+  ST_BY_DEVICE=cleanDeviceStats(LS.get('skd26.practiceStatsByDevice',{}));
+  const device=ST_BY_DEVICE[deviceId]||(ST_BY_DEVICE[deviceId]={});
+  const counter=device[k]||(device[k]={n:0,c:0});
+  counter.n+=max;counter.c+=score;
+  ST=aggregateDeviceStats(ST_BY_DEVICE);
+  LS.set('skd26.practiceStatsByDevice',ST_BY_DEVICE);
+  LS.set('skd26.practiceStats',ST);
+ };
+ if(HAS_WEB_LOCKS){
+  try{
+   await navigator.locks.request('skd26-progress-'+DEVICE_ID,()=>increment(DEVICE_ID));
+  }catch(error){
+   increment(TAB_DEVICE_ID);
+  }
+ }else{
+  increment(TAB_DEVICE_ID);
+ }
  scheduleProgressSync();
-};
+}
 
 /* ---------- beranda ---------- */
 const PG=[['TWK',65,150],['TIU',80,175],['TKP',166,225]];
@@ -571,10 +621,10 @@ function latihan(anim){tlist();const t=T[lk];
  if(rv){$('#lnext').focus({preventScroll:true});$('#lnext').onclick=()=>{S.i++;S.sel=null;latihan(1);$('#lbody').scrollIntoView({block:'nearest'})}}
 }
 $('#tlist').onclick=e=>{const b=e.target.closest('button');if(b){lk=b.dataset.k;LSess=null;latihan(1)}};
-$('#lbody').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
+$('#lbody').addEventListener('click',async e=>{const b=e.target.closest('.opt');if(!b||!LSess||LSess.sel!==null)return;const S=LSess,it=S.items[S.i],i=+b.dataset.i;S.sel=i;
  const sc=it.tkp?it.w[i]:(i===it.a?5:0);S.score+=sc;S.max+=5;
  if(it.tkp){if(sc===5)S.bestScores++}else if(i===it.a)S.correct++;else S.incorrect++;
- rec(it.k,sc,5);latihan()});
+ await rec(it.k,sc,5);latihan()});
 /* ---------- tryout ---------- */
 const COMP={TIU:{sil:4,ana:6,ind:3,hit:5,der:5,kec:2,cer:3,fan:2,fse:2,fma:3}};
 let TO=null,tick=null;
