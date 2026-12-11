@@ -36,11 +36,10 @@ export function verifyPaymentData(payment, providerData, { allowSignatureRecover
   }
 
   const requestedAmount = parseIdr(payment.amount_requested);
-  const providerAmount = providerData.amount === undefined
-    ? null
-    : parseIdr(providerData.amount);
+  const hasProviderAmount = providerData.amount !== undefined;
+  const providerAmount = hasProviderAmount ? parseIdr(providerData.amount) : null;
   if (requestedAmount === null ||
-      (providerAmount !== null && providerAmount !== requestedAmount) ||
+      (hasProviderAmount && (providerAmount === null || providerAmount !== requestedAmount)) ||
       (!payment.provider_signature && providerAmount !== requestedAmount)) {
     throw new Error("KlikQRIS requested amount verification failed");
   }
