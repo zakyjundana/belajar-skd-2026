@@ -102,7 +102,7 @@ test("the two clarified partial-response options are applied to all ten variants
 
 test("calibrated rationales remain attached after the application shuffles answer options", () => {
   const permutation = [4, 1, 3, 0, 2];
-  for (const question of calibrated.filter((item) => item.id.endsWith("-SET01"))) {
+  for (const question of calibrated.filter((item) => item.id.startsWith("SKD26-SET01-"))) {
     const displayed = permutation.map((originalIndex, displayIndex) => ({
       visibleLetter: "ABCDE"[displayIndex],
       originalLetter: "ABCDE"[originalIndex],
