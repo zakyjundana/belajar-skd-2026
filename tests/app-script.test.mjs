@@ -9,15 +9,13 @@ test("the browser application bundle parses as a classic script", async () => {
   assert.doesNotThrow(() => new Script(source, { filename: "assets/app.js" }));
 });
 
-
 test("outbound progress payload is trimmed below the API parser limit without changing local history", async () => {
   const source = await readFile(new URL("../assets/app.js", import.meta.url), "utf8");
   const start = source.indexOf("const MAX_PROGRESS_REQUEST_BYTES=15*1024;");
   const end = source.indexOf("function scheduleProgressSync(delay){", start);
   assert.ok(start >= 0 && end > start, "progress request size helper should exist");
 
-  const helperSource = source.slice(start, end) +
-    "\\nglobalThis.buildProgressRequestBody = buildProgressRequestBody;";
+  const helperSource = source.slice(start, end) + "\\nglobalThis.buildProgressRequestBody = buildProgressRequestBody;";
   const sandbox = { TextEncoder, cleanDeviceStats: (value) => value };
   runInNewContext(helperSource, sandbox);
 
