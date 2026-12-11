@@ -16,7 +16,6 @@ function withSecurityHeaders(response, pathname = "") {
     headers.set(name, value);
   }
   if (pathname === "/account" || pathname === "/account/" || pathname === "/account.html") {
-    // Account URLs may receive legacy one-time tokens in the query string.
     headers.set("Referrer-Policy", "no-referrer");
     headers.set("Cache-Control", "no-store");
   }
@@ -28,11 +27,13 @@ function withSecurityHeaders(response, pathname = "") {
 }
 
 const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
-// The public account page needs this one same-origin bootstrap script before login.
 const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
   "/api/webhooks/klikqris",
+  // This endpoint bypasses the visitor session gate only because its handler
+  // requires a separate high-entropy bearer secret before touching payment data.
+  "/api/internal/payments/reconcile",
   // Exact allowlist: do not make future /api/auth/* routes public by default.
   "/api/auth/login",
   "/api/auth/register",
@@ -69,19 +70,13 @@ async function handleRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
 
-  // Registration, verification, login, password recovery, logout,
-  // health checks, and the payment-provider webhook must remain reachable
-  // without an existing visitor session.
   if (isPublicRequest(url.pathname)) return context.next();
 
   const user = await getCurrentUser(request, env);
   if (user) return context.next();
 
-  // API callers need a machine-readable 401 rather than an HTML redirect.
   if (url.pathname.startsWith("/api/")) return unauthorizedApiResponse();
 
-  // Only navigational requests are redirected. Do not turn anonymous
-  // writes to non-API paths into redirects.
   if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response("Login required.", {
       status: 401,
@@ -103,7 +98,6 @@ async function handleRequest(context) {
     }
   });
 }
-
 
 export async function onRequest(context) {
   const response = await handleRequest(context);
