@@ -1,9 +1,16 @@
 import { hashAuthToken } from "../../_lib/auth-tokens.js";
+import { isRateLimited } from "../../_lib/rate-limit.js";
 import { errorResponse, isSameOrigin, json, readJson } from "../../_lib/http.js";
 
 export async function onRequestPost({ request, env }) {
   if (!isSameOrigin(request)) return errorResponse("Origin tidak valid.", 403);
-  if (!env.DB) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
+  if (!env.DB || !env.SESSION_SECRET) return errorResponse("Layanan akun belum dikonfigurasi.", 503);
+
+  // Verification tokens are high entropy, but invalid public attempts still
+  // cause hashing and D1 work. Apply an IP-only budget to bound that work.
+  if (await isRateLimited(env, request, "verify-email", "", 10, 3600)) {
+    return errorResponse("Terlalu banyak percobaan verifikasi. Coba lagi satu jam lagi.", 429);
+  }
 
   const body = await readJson(request);
   const token = typeof body?.token === "string" ? body.token : "";
