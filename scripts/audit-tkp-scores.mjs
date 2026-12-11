@@ -127,8 +127,10 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
   errors.push(...legacyScoreRationaleErrors);
 
   const calibratedItems = reviewManifest.items.filter((item) =>
-    item.severity === "high" && item.review_status === "calibrated"
+    item.review_status === "calibrated"
   );
+  const calibratedHighItems = calibratedItems.filter((item) => item.severity === "high");
+  const calibratedMediumItems = calibratedItems.filter((item) => item.severity === "medium");
   const pendingMediumItems = reviewManifest.items.filter((item) =>
     item.severity === "medium" && item.review_status === "pending"
   );
@@ -177,7 +179,8 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
     highPriorityReviewFlags: highPriorityFlags,
     mediumPriorityReviewFlags: mediumPriorityFlags,
     reviewFlagCount: reviewManifest.items.length,
-    calibratedHighPriorityPatterns: calibratedItems.length,
+    calibratedHighPriorityPatterns: calibratedHighItems.length,
+    calibratedMediumPriorityPatterns: calibratedMediumItems.length,
     pendingMediumPriorityPatterns: pendingMediumItems.length,
     calibratedQuestionCount,
     calibrationRationaleErrors,
@@ -191,17 +194,17 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
   if (Object.values(scoreDistribution).some((count) => count !== 450)) {
     errors.push("Expected exactly 450 occurrences of each score 1–5 across Batch 02 TKP options");
   }
-  if (reviewManifest.status !== "high_priority_calibrated_medium_pending") {
-    errors.push("Review manifest must report calibrated high-priority and pending medium-priority status");
+  if (reviewManifest.status !== "all_flagged_archetypes_calibrated") {
+    errors.push("Review manifest must report all flagged archetypes as calibrated");
   }
-  if (calibratedItems.length !== 19 || calibratedPatterns.size !== 19) {
-    errors.push(`Expected 19 calibrated high-priority archetypes, found ${calibratedItems.length}`);
+  if (calibratedHighItems.length !== 19) {
+    errors.push(`Expected 19 calibrated high-priority archetypes, found ${calibratedHighItems.length}`);
   }
-  if (pendingMediumItems.length !== 8) {
-    errors.push(`Expected 8 medium-priority archetypes to remain pending, found ${pendingMediumItems.length}`);
+  if (calibratedMediumItems.length !== 8 || pendingMediumItems.length !== 0) {
+    errors.push(`Expected 8 calibrated and 0 pending medium-priority archetypes, found ${calibratedMediumItems.length} calibrated and ${pendingMediumItems.length} pending`);
   }
-  if (calibratedQuestionCount !== 190) {
-    errors.push(`Expected 190 calibrated contextual items, found ${calibratedQuestionCount}`);
+  if (calibratedPatterns.size !== 27 || calibratedQuestionCount !== 270) {
+    errors.push(`Expected 27 calibrated archetypes / 270 contextual items, found ${calibratedPatterns.size} / ${calibratedQuestionCount}`);
   }
   if (calibrationRationaleErrors !== 0) {
     errors.push(`Expected all A–E calibrated rationales to align; found ${calibrationRationaleErrors} errors`);
@@ -228,8 +231,10 @@ console.log(`Average score per answered item: ${report.averageScorePerAnsweredIt
 console.log(`Repeated option texts with conflicting scores: ${report.conflictingRepeatedOptionTexts}`);
 console.log(`Unique prompts: ${report.uniquePromptCount}`);
 console.log(`Editorial flags: ${report.reviewFlagCount} (${report.highPriorityReviewFlags} high · ${report.mediumPriorityReviewFlags} medium)`);
-console.log(`Calibrated high-priority patterns/questions: ${report.calibratedHighPriorityPatterns}/${report.calibratedQuestionCount}`);
+console.log(`Calibrated high-priority patterns: ${report.calibratedHighPriorityPatterns}`);
+console.log(`Calibrated medium-priority patterns: ${report.calibratedMediumPriorityPatterns}`);
+console.log(`Calibrated questions with A–E rationales: ${report.calibratedQuestionCount}`);
 console.log(`Medium-priority patterns still pending: ${report.pendingMediumPriorityPatterns}`);
 for (const error of report.errors) console.error(`ERROR: ${error}`);
-console.log("Calibration is applied by the editorial sidecar; this audit verifies its score and rationale alignment. Medium-priority flags remain pending.");
+console.log("Calibration is applied by the editorial sidecar; this audit verifies all 27 flagged patterns and their score/rationale alignment.");
 if (report.errors.length) process.exitCode = 1;
