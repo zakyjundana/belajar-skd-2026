@@ -65,37 +65,6 @@
       }
     }
   },
-  "TKP-010": {
-    "topic": "Keamanan informasi",
-    "optionsByOldScore": {
-      "1": {
-        "expected": "Menolak membantu sama sekali meski ada prosedur pemulihan.",
-        "score": 4,
-        "explanation": "Tidak membagikan kredensial menjaga batas keamanan, tetapi menolak seluruh bantuan padahal prosedur pemulihan resmi tersedia belum menunjukkan kolaborasi dan orientasi layanan.",
-        "replacement": "Tidak membagikan kata sandi dan mengarahkan rekan ke dukungan TI, tetapi belum membantu menjalankan prosedur pemulihan akun yang tersedia."
-      },
-      "2": {
-        "expected": "Memakai satu akun bersama agar pekerjaan cepat selesai.",
-        "score": 1,
-        "explanation": "Akun bersama menghilangkan pertanggungjawaban per pengguna, menyulitkan audit aktivitas, dan memperbesar dampak saat kredensial disalahgunakan."
-      },
-      "3": {
-        "expected": "Mengirim kata sandi melalui pesan pribadi yang dianggap aman.",
-        "score": 2,
-        "explanation": "Mengirim kata sandi lewat pesan pribadi tetap membagikan kredensial melalui jalur yang belum tentu disetujui dan tidak memperbaiki akses secara resmi."
-      },
-      "4": {
-        "expected": "Memberikan kata sandi sementara lalu menggantinya nanti.",
-        "score": 3,
-        "explanation": "Mengganti kata sandi setelah dibagikan membatasi durasi paparan, tetapi tetap melewati pemulihan akun resmi dan membuka akses kepada pihak lain."
-      },
-      "5": {
-        "expected": "Tidak membagikan kata sandi, membantu rekan memakai prosedur pemulihan akun resmi, dan menghubungi dukungan TI bila perlu.",
-        "score": 5,
-        "explanation": "Menjaga kata sandi sekaligus membantu pemulihan melalui prosedur resmi menyelesaikan kebutuhan kerja tanpa mengorbankan kontrol akses."
-      }
-    }
-  },
   "TKP-014": {
     "topic": "Akuntabilitas",
     "optionsByOldScore": {
