@@ -133,7 +133,7 @@ export function auditTkpScores(batch01, batch02, reviewManifest) {
     scoreDistribution,
     averageScorePerAnsweredItem: tkp02.length
       ? Number((Object.values(scoreDistribution).reduce((sum, count, scoreIndex) =>
-          sum + count * (scoreIndex + 1), 0) / tkp02.length).toFixed(2))
+          sum + count * (scoreIndex + 1), 0) / (tkp02.length * 5)).toFixed(2))
       : 0,
     conflictingRepeatedOptionTexts: [...optionTextScores.values()].filter((scores) => scores.size > 1).length,
     uniquePromptCount: promptIds.size,
