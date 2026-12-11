@@ -22,7 +22,7 @@ The balanced score distribution is structurally valid, but does not prove that e
 
 ## Candidate review flags
 
-The attached `tkp-score-review.json` records 27 candidate archetypes for a second editorial pass: 20 high-priority and 7 medium-priority. Each flagged archetype is repeated across 10 contextual variants, so 270 records are in scope for review.
+The attached `tkp-score-review.json` records 27 candidate archetypes for a second editorial pass: 19 high-priority and 8 medium-priority. Each flagged archetype is repeated across 10 contextual variants, so 270 records are in scope for review.
 
 The flags focus on cases where an option with score 4 appears to normalize or reward conduct that may conflict with the intended competency: favoritism, unsupported exceptions, mishandling personal data, undocumented corrections, ignoring risk controls, coercive decisions, unsafe workarounds, deliberate data selection, or overpromising.
 
