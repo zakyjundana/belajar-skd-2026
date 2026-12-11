@@ -8,25 +8,70 @@ export function normalizeProviderStatus(value) {
   return "UNKNOWN";
 }
 
-export async function verifyPaymentWithProvider(env, payment) {
-  const providerData = await getKlikQrisStatus(env, payment.order_id);
+/**
+ * Validate a status response returned by the authenticated KlikQRIS merchant API.
+ *
+ * Signature recovery is deliberately opt-in and is used only by the protected
+ * reconciliation endpoint when an invoice was created upstream but its first
+ * response was not persisted locally. In that case, the merchant-authenticated
+ * status response must also echo the originally requested amount.
+ */
+export function verifyPaymentData(payment, providerData, { allowSignatureRecovery = false } = {}) {
+  if (!providerData || typeof providerData !== "object" ||
+      providerData.order_id !== payment.order_id) {
+    throw new Error("KlikQRIS order verification failed");
+  }
 
-  if (providerData.order_id !== payment.order_id ||
-      !safeEqual(String(providerData.signature || ""), String(payment.provider_signature || ""))) {
-    throw new Error("KlikQRIS identity/signature verification failed");
+  const providerSignature = typeof providerData.signature === "string"
+    ? providerData.signature.trim()
+    : "";
+  if (!providerSignature) throw new Error("KlikQRIS signature is missing");
+
+  if (payment.provider_signature) {
+    if (!safeEqual(providerSignature, String(payment.provider_signature))) {
+      throw new Error("KlikQRIS signature verification failed");
+    }
+  } else if (!allowSignatureRecovery) {
+    throw new Error("Stored payment signature is missing");
+  }
+
+  const requestedAmount = parseIdr(payment.amount_requested);
+  const providerAmount = providerData.amount === undefined
+    ? null
+    : parseIdr(providerData.amount);
+  if (requestedAmount === null ||
+      (providerAmount !== null && providerAmount !== requestedAmount) ||
+      (!payment.provider_signature && providerAmount !== requestedAmount)) {
+    throw new Error("KlikQRIS requested amount verification failed");
   }
 
   const totalAmount = parseIdr(providerData.total_amount);
-  if (totalAmount === null || totalAmount !== Number(payment.amount_due)) {
-    throw new Error("KlikQRIS amount verification failed");
+  if (totalAmount === null || totalAmount < requestedAmount || totalAmount > 10000000) {
+    throw new Error("KlikQRIS total amount verification failed");
   }
 
+  if (payment.amount_due !== null && typeof payment.amount_due !== "undefined") {
+    const recordedTotal = parseIdr(payment.amount_due);
+    if (recordedTotal === null || recordedTotal !== totalAmount) {
+      throw new Error("KlikQRIS amount verification failed");
+    }
+  }
+
+  const status = normalizeProviderStatus(providerData.status);
+  if (status === "UNKNOWN") throw new Error("KlikQRIS status is not recognized");
+
   return {
-    status: normalizeProviderStatus(providerData.status),
+    status,
     totalAmount,
-    paidAt: providerData.paid_at || null,
+    paidAt: providerData.paid_at || providerData.payment_date || null,
+    providerSignature,
     providerData
   };
+}
+
+export async function verifyPaymentWithProvider(env, payment) {
+  const providerData = await getKlikQrisStatus(env, payment.order_id);
+  return verifyPaymentData(payment, providerData);
 }
 
 export async function applyVerifiedPayment(env, payment, verification, eventPayload) {
