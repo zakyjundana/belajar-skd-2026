@@ -43,6 +43,7 @@ test("all Batch 02 TKP items use each score from 1 to 5 exactly once", () => {
 test("all 19 high-priority archetypes are recalibrated across ten variants each", () => {
   assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.patternCount, 19);
   assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.questionCount, 190);
+  assert.equal(loaded02.window.SKD_BATCH_02_TKP_CALIBRATION.revisedOptionCount, 19);
   assert.equal(calibrated.length, 190);
   for (const item of highPatterns) {
     const suffix = item.question_id.slice(-7);
@@ -96,6 +97,35 @@ test("the two clarified partial-response options are applied to all ten variants
   }
   for (const question of updatedProfessionalism) {
     assert.ok(question.o.includes("Mengingatkan rekan secara pribadi bahwa kesalahan perlu diperbaiki, tetapi belum memastikan koreksi dilakukan atau risiko dieskalasi."));
+  }
+});
+
+test("calibrated rationales remain attached after the application shuffles answer options", () => {
+  const permutation = [4, 1, 3, 0, 2];
+  for (const question of calibrated.filter((item) => item.id.endsWith("-SET01"))) {
+    const displayed = permutation.map((originalIndex, displayIndex) => ({
+      visibleLetter: "ABCDE"[displayIndex],
+      originalLetter: "ABCDE"[originalIndex],
+      score: question.scores[originalIndex],
+      rationale: question.score_rationales["ABCDE"[originalIndex]]
+    }));
+    for (const option of displayed) {
+      assert.ok(option.rationale.startsWith(`Skor ${option.score} —`),
+        `${question.id} displayed option ${option.visibleLetter} lost its original rationale`);
+    }
+  }
+});
+
+test("the eight medium-priority patterns remain unchanged and pending", () => {
+  const medium = reviewManifest.items.filter((item) => item.severity === "medium");
+  assert.equal(medium.length, 8);
+  for (const item of medium) {
+    const suffix = item.question_id.slice(-7);
+    const variants = batch02.questions.filter((question) => question.id.endsWith("-" + suffix));
+    assert.equal(variants.length, 10);
+    assert.equal(item.review_status, "pending");
+    assert.ok(variants.every((question) => !question.score_rationales),
+      `${suffix} should not be part of this high-priority calibration batch`);
   }
 });
 
