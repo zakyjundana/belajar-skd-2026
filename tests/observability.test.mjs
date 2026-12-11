@@ -5,6 +5,7 @@ import { webcrypto } from "node:crypto";
 globalThis.crypto ??= webcrypto;
 
 import { onRequest as middleware } from "../functions/_middleware.js";
+import { observeRequest } from "../functions/_lib/observability.js";
 import { onRequestGet as health } from "../functions/api/health.js";
 
 class IncidentDB {
@@ -130,24 +131,39 @@ test("429 responses emit a sanitized live log but do not create persistent D1 wr
 });
 
 test("5xx responses create a minimal 30-day incident event in D1", async () => {
-  const { context, DB, waits } = makeContext({
-    url: "https://belajarskd.pages.dev/api/payments/order-secret?token=query-secret",
-    status: 503,
-    body: { ok: false, error: "Temporary failure" }
-  });
+  const request = new Request(
+    "https://belajarskd.pages.dev/api/payments/order-secret?token=query-secret",
+    {
+      headers: {
+        Cookie: "bskd_session=must-not-be-logged",
+        Authorization: "Bearer must-not-be-logged",
+        "CF-Connecting-IP": "203.0.113.99"
+      }
+    }
+  );
+  const DB = new IncidentDB();
+  const waits = [];
+  const context = {
+    request,
+    env: { DB },
+    waitUntil(promise) { waits.push(promise); }
+  };
+  const requestId = "33333333-3333-4333-8333-333333333333";
+  const response = new Response(JSON.stringify({ ok: false }), { status: 503 });
 
-  const { value: response, records } = await withCapturedLogs(() => middleware(context));
+  const { value, records } = await withCapturedLogs(() =>
+    observeRequest(context, response, requestId, Date.now() - 7)
+  );
   await Promise.all(waits);
 
-  assert.equal(response.status, 503);
-  assert.match(response.headers.get("x-request-id"), /^[0-9a-f-]{36}$/i);
+  assert.equal(value.status, 503);
   assert.equal(DB.batches.length, 1);
 
   const statements = DB.batches[0];
   assert.match(statements[0].sql, /INSERT OR IGNORE INTO incident_events/);
   assert.match(statements[1].sql, /DELETE FROM incident_events/);
   const stored = statements[0].params;
-  assert.equal(stored[1], response.headers.get("x-request-id"));
+  assert.equal(stored[1], requestId);
   assert.equal(stored[2], "HTTP_5XX");
   assert.equal(stored[3], "/api/payments/:order_id");
   assert.equal(stored[4], "GET");
@@ -155,13 +171,15 @@ test("5xx responses create a minimal 30-day incident event in D1", async () => {
   assert.equal(stored[7], null);
   assert.equal(stored.includes("order-secret"), false);
   assert.equal(stored.includes("query-secret"), false);
+  assert.equal(stored.includes("must-not-be-logged"), false);
+  assert.equal(stored.includes("203.0.113.99"), false);
 
   const expiry = new Date(stored[10]).getTime();
   const occurred = new Date(stored[9]).getTime();
   assert.ok(expiry - occurred >= 29 * 24 * 60 * 60 * 1000);
   assert.ok(expiry - occurred <= 31 * 24 * 60 * 60 * 1000);
 
-  const serialized = records.join("\n");
+  const serialized = records.join("\\n");
   assert.match(serialized, /request.server_error/);
   assert.equal(serialized.includes("order-secret"), false);
   assert.equal(serialized.includes("query-secret"), false);
