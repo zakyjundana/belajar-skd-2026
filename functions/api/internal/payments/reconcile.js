@@ -8,7 +8,6 @@ import { errorResponse, json } from "../../../_lib/http.js";
 
 const MAX_BATCH_SIZE = 20;
 const MIN_AGE_MINUTES = 5;
-const MAX_QRIS_TOTAL_IDR = 10000000;
 
 function getBearerToken(request) {
   const header = request.headers.get("authorization") || "";
@@ -30,7 +29,7 @@ function safeProviderSnapshot(data) {
 
 export async function onRequestPost({ request, env }) {
   if (request.method !== "POST") {
-    return errorResponse("Method tidak diizinkan.", 405, { Allow: "POST" });
+    return json({ ok: false, error: "Method tidak diizinkan." }, 405, { Allow: "POST" });
   }
 
   const configuredSecret = env.PAYMENT_RECONCILE_SECRET;
@@ -71,9 +70,8 @@ export async function onRequestPost({ request, env }) {
   };
 
   for (const payment of candidates) {
-    const missingMetadata = !payment.provider_signature ||
-      parseIdr(payment.amount_due) === null ||
-      parseIdr(payment.amount_due) <= 0;
+    const recordedTotal = parseIdr(payment.amount_due);
+    const missingMetadata = !payment.provider_signature || recordedTotal === null || recordedTotal <= 0;
 
     try {
       let verification;
