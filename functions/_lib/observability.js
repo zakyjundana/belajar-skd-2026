@@ -1,11 +1,22 @@
 const LOGGABLE_STATUSES = new Set([401, 403, 429]);
 const INCIDENT_RETENTION_DAYS = 30;
 
+const KNOWN_ROUTES = new Set([
+  "/account", "/account/", "/account.html",
+  "/api/health", "/api/webhooks/klikqris",
+  "/api/auth/login", "/api/auth/register",
+  "/api/auth/forgot-password", "/api/auth/resend-verification",
+  "/api/auth/reset-password", "/api/auth/verify-email",
+  "/api/auth/logout", "/api/auth/me",
+  "/api/access", "/api/checkout/create", "/api/plans"
+]);
+
 function routeLabel(pathname) {
   if (/^\/api\/payments\/[^/]+\/?$/.test(pathname)) {
     return "/api/payments/:order_id";
   }
-  return pathname.length > 160 ? pathname.slice(0, 160) : pathname;
+  if (KNOWN_ROUTES.has(pathname)) return pathname;
+  return pathname.startsWith("/api/") ? "/api/:unknown" : "/:page";
 }
 
 function errorClass(error) {
