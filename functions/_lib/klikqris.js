@@ -11,9 +11,9 @@ export function parseIdr(value) {
   if (typeof value !== "string") return null;
 
   const normalized = value.trim();
-  if (!/^\\d+$/.test(normalized)) return null;
+  if (!/^\d+(?:\.0+)?$/.test(normalized)) return null;
 
-  const amount = Number(normalized);
+  const amount = Number(normalized.split(".")[0]);
   return Number.isSafeInteger(amount) ? amount : null;
 }
 
