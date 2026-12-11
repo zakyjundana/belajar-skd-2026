@@ -1,6 +1,6 @@
 # TKP score calibration — 19 priority archetypes
 
-**Status:** calibrated in the editorial sidecar for all 190 Batch 02 variants (19 patterns × 10 contexts). Eight medium-priority patterns remain pending.
+**Scope:** this document records the 19 high-priority archetypes calibrated across 190 Batch 02 variants (19 patterns × 10 contexts). The separate `TKP_SCORE_CALIBRATION_MEDIUM_8.md` documents the remaining eight flagged archetypes, now calibrated across 80 variants.
 
 ## Calibration basis
 
@@ -13,7 +13,7 @@ Scoring principles used for every five-option set:
 - **2:** materially ineffective, unfair, passive, or procedurally unsafe response that creates avoidable risk.
 - **1:** most harmful choice in the set, such as deliberate misconduct, serious privacy/safety exposure, concealment, arbitrary action, or abandonment of responsibility.
 
-All ten contextual variants of each archetype use the same option-to-score mapping and A–E explanations. Where an existing option set did not contain a defensible score-4 intermediate action, one option in each of the 19 patterns was refined into a constructive but incomplete step consistently across all ten variants.
+All ten contextual variants of each archetype use the same option-to-score mapping and A–E explanations. Where an existing option set did not contain a defensible score-4 intermediate action, one option in each of these 19 high-priority patterns was refined into a constructive but incomplete step consistently across all ten variants. The medium-priority pass applied the same safeguard to eight additional patterns.
 
 ## Recalibrated patterns
 
@@ -43,9 +43,9 @@ All ten contextual variants of each archetype use the same option-to-score mappi
 ## Files and safeguards
 
 - `question-bank/batch-02-tkp-calibration.js` applies changes by original question archetype and original score, after verifying the exact option text for each source option.
-- The sidecar updates all ten context variants for each of the 19 archetypes, including five A–E explanations per item (950 explanations total).
+- The sidecar updates all ten context variants for each of the 19 high-priority archetypes, including five A–E explanations per item (950 explanations in this high-priority batch). The medium-priority batch adds 80 variants and 400 explanations.
 - Option letters are attached to their original option positions. The app's existing randomized-option mapping carries each explanation with its option when displayed.
-- Nineteen score-4 option phrasings (one per pattern) were clarified across all ten variants so score 4 represents a constructive but incomplete step rather than a harmful act.
+- Nineteen score-4 option phrasings (one per high-priority pattern) were clarified across all ten variants so score 4 represents a constructive but incomplete step rather than a harmful act.
 - Automated tests check 19 × 10 coverage, one score from 1–5 per question, A–E rationale alignment, identical mappings across the ten contexts, and consistency after option shuffling.
 - No TWK/TIU answer keys, D1 data, payment settings, or account features are changed.
 
