@@ -1,7 +1,7 @@
 -- Server-side session records allow individual logout to revoke a copied cookie.
 -- The cookie still contains a signed random session ID; only its SHA-256 hash is stored here.
 CREATE TABLE IF NOT EXISTS auth_sessions (
-  session_hash TEXT PRIMARY KEY,
+  session_hash TEXT PRIMARY KEY NOT NULL,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   expires_at TEXT NOT NULL,
   revoked_at TEXT,
