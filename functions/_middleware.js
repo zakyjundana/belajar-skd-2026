@@ -32,14 +32,22 @@ const PUBLIC_PAGE_PATHS = new Set(["/account", "/account/", "/account.html"]);
 const PUBLIC_ASSET_PATHS = new Set(["/assets/account.js", "/favicon.svg"]);
 const PUBLIC_API_PATHS = new Set([
   "/api/health",
-  "/api/webhooks/klikqris"
+  "/api/webhooks/klikqris",
+  // Exact allowlist: do not make future /api/auth/* routes public by default.
+  "/api/auth/login",
+  "/api/auth/register",
+  "/api/auth/forgot-password",
+  "/api/auth/resend-verification",
+  "/api/auth/reset-password",
+  "/api/auth/verify-email",
+  "/api/auth/logout",
+  "/api/auth/me"
 ]);
 
 function isPublicRequest(pathname) {
   return PUBLIC_PAGE_PATHS.has(pathname) ||
     PUBLIC_ASSET_PATHS.has(pathname) ||
-    PUBLIC_API_PATHS.has(pathname) ||
-    pathname.startsWith("/api/auth/");
+    PUBLIC_API_PATHS.has(pathname);
 }
 
 function unauthorizedApiResponse() {
