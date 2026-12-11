@@ -231,6 +231,9 @@ const GEN={hit:gHit,der:gDer,fan:gAna,fse:gSer,fma:gMat};
 if (Array.isArray(window.SKD_BATCH_01?.questions)) {
  window.SKD_BATCH_01.questions.forEach(item=>Q.push({...item}));
 }
+if (Array.isArray(window.SKD_BATCH_02?.questions)) {
+ window.SKD_BATCH_02.questions.forEach(item=>Q.push({...item}));
+}
 const rationaleApplied=[],rationaleUnmatched=[];
 for(const spec of (window.SKD_LEGACY_RATIONALES||[])){
  const item=Q.find(x=>x.k===spec.k&&x.q.includes(spec.needle)&&!x[spec.field]);
@@ -256,7 +259,8 @@ function inst(raw){if(!raw)return null;
 const draw=(k,n)=>{
  const fixed=shuf(pool(k));
  if(!GEN[k])return fixed.slice(0,n).map(inst);
- const fixedCount=Math.min(fixed.length,Math.ceil(n*0.2));
+ // Prefer the expanded editorial bank while retaining a small generated share when available.
+ const fixedCount=Math.min(fixed.length,Math.ceil(n*0.8));
  const out=fixed.slice(0,fixedCount).map(inst);
  while(out.length<n)out.push(inst({gen:GEN[k],k}));
  return shuf(out);
@@ -403,8 +407,8 @@ function build(){const tw=shuf(TOP.TWK.flatMap(t=>pool(t.k))).slice(0,30).map(in
  const tp=shuf(TOP.TKP.flatMap(t=>pool(t.k))).slice(0,45).map(inst);
  return[...tw.map(x=>({...x,s:'TWK'})),...ti.map(x=>({...x,s:'TIU'})),...tp.map(x=>({...x,s:'TKP'}))]}
 function tryout(anim){const B=$('#tbody');
- if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi penuh seperti CAT BKN. Timer berjalan sejak tombol mulai ditekan dan tryout selesai otomatis saat waktu habis.</p></div></div>
-  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang batas</dt><dd>TWK 65, TIU 80, TKP 166, ketiganya wajib terpenuhi</dd><dt>Komposisi TIU</dt><dd>Verbal 13, numerik 15, figural 7, soal numerik dan figural baru setiap tryout</dd></dl><button class="pri" id="tstart">Mulai tryout</button></div>`;
+ if(!TO){B.innerHTML=`<div class="head"><div><h1>Tryout SKD 2026</h1><p class="lead">Simulasi penuh 110 soal. Setiap percobaan mengambil kombinasi acak dari bank soal yang lebih luas, sehingga soal dapat berbeda saat kamu mengulang tryout. Timer berjalan sejak tombol mulai ditekan dan tryout selesai otomatis saat waktu habis.</p></div></div>
+  <div class="qcard start"><dl><dt>Soal</dt><dd>110: TWK 30, TIU 35, TKP 45</dd><dt>Waktu</dt><dd>100 menit</dd><dt>Penilaian</dt><dd>TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1–5 sesuai pilihan</dd><dt>Ambang batas</dt><dd>TWK 65, TIU 80, TKP 166, ketiganya wajib terpenuhi</dd><dt>Bank soal</dt><dd>1.100 soal editorial baru ditambah bank lama dan generator soal; kombinasi diacak setiap tryout</dd></dl><button class="pri" id="tstart">Mulai tryout</button></div>`;
   $('#tstart').onclick=()=>{TO={items:build(),ans:{},flag:{},i:0,end:Date.now()+100*60000,done:false};startTick();tryout(1)};return}
  if(TO.done)return result();
  const it=TO.items[TO.i],sec=(a,b)=>TO.items.slice(a,b).map((_,j)=>{const i=a+j;return `<button data-n="${i}" class="${TO.flag[i]?'f':TO.ans[i]!=null?'a':''}${i==TO.i?' c':''}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('');
