@@ -13,7 +13,7 @@ Scoring principles used for every five-option set:
 - **2:** materially ineffective, unfair, passive, or procedurally unsafe response that creates avoidable risk.
 - **1:** most harmful choice in the set, such as deliberate misconduct, serious privacy/safety exposure, concealment, arbitrary action, or abandonment of responsibility.
 
-All ten contextual variants of each archetype use the same option-to-score mapping and A–E explanations. Where an existing option set did not contain a defensible score-4 intermediate action, that option wording was refined consistently across all ten variants.
+All ten contextual variants of each archetype use the same option-to-score mapping and A–E explanations. Where an existing option set did not contain a defensible score-4 intermediate action, one option in each of the 19 patterns was refined into a constructive but incomplete step consistently across all ten variants.
 
 ## Recalibrated patterns
 
@@ -45,7 +45,7 @@ All ten contextual variants of each archetype use the same option-to-score mappi
 - `question-bank/batch-02-tkp-calibration.js` applies changes by original question archetype and original score, after verifying the exact option text for each source option.
 - The sidecar updates all ten context variants for each of the 19 archetypes, including five A–E explanations per item (950 explanations total).
 - Option letters are attached to their original option positions. The app's existing randomized-option mapping carries each explanation with its option when displayed.
-- Two weak option phrasings were clarified across all ten variants so score 4 represents a constructive but incomplete step rather than a harmful act.
+- Nineteen score-4 option phrasings (one per pattern) were clarified across all ten variants so score 4 represents a constructive but incomplete step rather than a harmful act.
 - Automated tests check 19 × 10 coverage, one score from 1–5 per question, A–E rationale alignment, identical mappings across the ten contexts, and consistency after option shuffling.
 - No TWK/TIU answer keys, D1 data, payment settings, or account features are changed.
 
