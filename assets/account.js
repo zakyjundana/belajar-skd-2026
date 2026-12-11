@@ -1,4 +1,3 @@
-
     const $ = (selector) => document.querySelector(selector);
     const forms = ["loginForm","registerForm","forgotForm","resetForm"];
     let resetToken = "";
@@ -185,7 +184,8 @@
 
     $("#logoutButton").addEventListener("click", async () => {
       try {
-        await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
+        const response = await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
+        if (!response.ok) throw new Error("Server belum berhasil mencabut sesi.");
         $("#signedIn").classList.add("hidden");
         $("#authForms").classList.remove("hidden");
         showMode("loginForm");
@@ -211,6 +211,9 @@
         }
         verifyToken = "";
       } else if (resetToken) {
+        // Remove the one-time reset secret from the address bar and browser
+        // history before the user interacts with the password form.
+        history.replaceState({}, "", "/account.html");
         showMode("resetForm");
         setMessage("Link reset aktif. Buat password baru.", "success");
       } else {
@@ -220,4 +223,3 @@
     }
 
     start();
-  
