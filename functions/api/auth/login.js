@@ -36,7 +36,10 @@ export async function onRequestPost(context) {
     return errorResponse("Email atau password salah.", 401);
   }
 
-  if (await isRateLimited(env, request, "login", email, 10, 15 * 60)) {
+  if (await isRateLimited(env, request, "login", email, 10, 15 * 60, {
+    identityMaximum: 20,
+    ipMaximum: 100
+  })) {
     return errorResponse("Terlalu banyak percobaan login. Coba lagi 15 menit lagi.", 429);
   }
 

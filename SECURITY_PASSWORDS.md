@@ -30,16 +30,16 @@ The pepper is defense-in-depth against a database-only compromise; it does **not
 4. A successful login with a version 0 hash schedules a compare-and-swap rehash using `context.waitUntil()`. The login response is not delayed; failed background rehash does not deny a valid login.
 5. Version 1 login requires the same `PASSWORD_PEPPER`. Do not rotate this secret without a versioned pepper-rotation plan.
 
-## Secret management and rollout
+## Secret management and Production rollout
 
 - Generate an independent secret of at least 32 random bytes for `PASSWORD_PEPPER`. Do not reuse `SESSION_SECRET`, Resend keys, or any other secret.
-- Set `PASSWORD_PEPPER` as a Cloudflare Pages **Secret** in both Preview and Production environments.
-- Preview and Production should use different random values because they use different D1 databases.
-- Preview's `PASSWORD_PEPPER` has been configured for this branch. Production has not been changed.
-- Apply migration 0004 to Preview before testing the branch.
-- Before deploying this code to Production, apply migration 0004 to Production and set Production `PASSWORD_PEPPER`. Existing Production sessions and hashes remain valid; no plaintext password is required.
+- Preview and Production use different random `PASSWORD_PEPPER` secrets because they use different D1 databases.
+- The Preview and Production Pages environments have both been configured with their respective secret.
+- Migration `0004_password_version.sql` has been applied to both Preview and Production D1 databases.
+- A Production D1 backup was exported and successfully restored into a separate test database before the Production migration.
+- Step 02 is merged into `main` and deployed to the `belajarskd` Production Pages project. Existing accounts remain compatible and are upgraded to v1 after successful logins where background rehash succeeds.
 - Keep the pepper in a secure password manager/secret vault. Cloudflare does not reveal secret values after they are set.
 
 ## Tests
 
-Run `npm test`. Tests cover v0 compatibility, v1 pepper verification, wrong-password and wrong-pepper rejection, Unicode normalization, malformed hashes, the runtime iteration ceiling, and the new password-length policy.
+Run `npm test`. Password tests cover v0 compatibility, v1 pepper verification, wrong-password and wrong-pepper rejection, Unicode normalization, malformed hashes, the runtime iteration ceiling, and the new password-length policy.

@@ -12,7 +12,10 @@ export async function onRequestPost({ request, env }) {
   const body = await readJson(request);
   const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
   if (!email || email.length > 254) return errorResponse("Email belum benar.");
-  if (await isRateLimited(env, request, "resend-verification", email, 3, 3600)) {
+  if (await isRateLimited(env, request, "resend-verification", email, 3, 3600, {
+    identityMaximum: 3,
+    ipMaximum: 30
+  })) {
     return errorResponse("Terlalu banyak permintaan. Coba lagi nanti.", 429);
   }
 
