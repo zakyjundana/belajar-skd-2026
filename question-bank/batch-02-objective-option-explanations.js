@@ -231,316 +231,316 @@
   "SKD26-SET01-TIU-001": {
     "option_explanations": {
       "A": "Tepat. Setiap suku bertambah 4. Setelah 21, suku berikutnya adalah 21 + 4 = 25.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25."
+      "B": "Opsi 20 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 32 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 13 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-002": {
     "option_explanations": {
       "A": "Tepat. Setiap suku dikalikan 2. Suku berikutnya adalah 64 × 2 = 128.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128."
+      "B": "Opsi 141 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 135 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 116 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 123 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 27.",
+      "A": "Opsi 22 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 27; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 27.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 27.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 27."
+      "C": "Opsi 15 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 27; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 34 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 27; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 40 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 27. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 27; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 39. Nilai 34 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 39. Nilai 27 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 39. Nilai 52 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 39. Nilai 46 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 34 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+      "B": "Nilai 27 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+      "C": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
+      "D": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas. Hasil yang benar adalah 39.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 260 = 39 berkas."
     }
   },
   "SKD26-SET01-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 224. Nilai 231 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 224. Nilai 219 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 224. Nilai 212 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
+      "B": "Nilai 219 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
+      "C": "Nilai 212 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224.",
       "D": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 224. Nilai 237 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 237 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 280 × 80% = 224 permohonan. Hasil yang benar adalah 224."
     }
   },
   "SKD26-SET01-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 76. Nilai 89 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 76. Nilai 71 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 76. Nilai 64 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 76. Nilai 83 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+      "B": "Nilai 71 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+      "C": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
+      "D": "Nilai 83 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas. Hasil yang benar adalah 76.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 304 = 76 berkas."
     }
   },
   "SKD26-SET01-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 231. Nilai 238 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 231. Nilai 244 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 231. Nilai 219 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 238 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
+      "B": "Nilai 244 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
+      "C": "Nilai 219 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231.",
       "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 231. Nilai 226 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 226 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 330 × 70% = 231 permohonan. Hasil yang benar adalah 231."
     }
   },
   "SKD26-SET01-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 119. Nilai 114 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 119. Nilai 132 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 119. Nilai 126 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 119. Nilai 107 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+      "B": "Nilai 132 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+      "C": "Nilai 126 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
+      "D": "Nilai 107 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas. Hasil yang benar adalah 119.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 340 = 119 berkas."
     }
   },
   "SKD26-SET01-TIU-009": {
     "option_explanations": {
       "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 222. Nilai 235 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 222. Nilai 229 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 222. Nilai 217 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 222. Nilai 210 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 235 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+      "C": "Nilai 229 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+      "D": "Nilai 217 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222.",
+      "E": "Nilai 210 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 370 × 60% = 222 permohonan. Hasil yang benar adalah 222."
     }
   },
   "SKD26-SET01-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 peserta. Hasil yang benar adalah 15.",
+      "B": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 peserta. Hasil yang benar adalah 15.",
       "C": "Tepat. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 peserta.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 peserta. Hasil yang benar adalah 15.",
+      "E": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 peserta. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET01-TIU-011": {
     "option_explanations": {
       "A": "Tepat. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 peserta.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "B": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 peserta. Hasil yang benar adalah 24.",
+      "C": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 peserta. Hasil yang benar adalah 24.",
+      "D": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 peserta. Hasil yang benar adalah 24.",
+      "E": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 peserta. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET01-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 peserta. Hasil yang benar adalah 35.",
+      "B": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 peserta. Hasil yang benar adalah 35.",
       "C": "Tepat. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 peserta.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "D": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 peserta. Hasil yang benar adalah 35.",
+      "E": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 peserta. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET01-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 peserta. Hasil yang benar adalah 48.",
+      "B": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 peserta. Hasil yang benar adalah 48.",
       "C": "Tepat. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 peserta.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "D": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 peserta. Hasil yang benar adalah 48.",
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 peserta. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET01-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 peserta. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 peserta. Hasil yang benar adalah 8.",
+      "C": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 peserta. Hasil yang benar adalah 8.",
+      "D": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 peserta. Hasil yang benar adalah 8.",
       "E": "Tepat. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 peserta."
     }
   },
   "SKD26-SET01-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
+      "A": "Waktu pada opsi 2.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.21 hari.",
       "B": "Tepat. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari."
+      "C": "Waktu pada opsi 3.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 3.21 hari.",
+      "D": "Waktu pada opsi 2.71 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.71 hari.",
+      "E": "Waktu pada opsi 1.31 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 1.31 hari."
     }
   },
   "SKD26-SET01-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
+      "A": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari.",
+      "B": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari.",
+      "C": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
+      "D": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari.",
       "E": "Tepat. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari."
     }
   },
   "SKD26-SET01-TIU-017": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari."
+      "B": "Waktu pada opsi 4.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.58 hari.",
+      "C": "Waktu pada opsi 4.08 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.08 hari.",
+      "D": "Waktu pada opsi 2.68 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 2.68 hari.",
+      "E": "Waktu pada opsi 3.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 3.58 hari."
     }
   },
   "SKD26-SET01-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
+      "A": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari.",
       "B": "Tepat. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari."
+      "C": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
+      "D": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari.",
+      "E": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/4 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari."
     }
   },
   "SKD26-SET01-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
+      "A": "Opsi ini menyatakan “Sebagian arsip digital bukan dokumen terverifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
+      "B": "Opsi ini menyatakan “Tidak ada berkas layanan yang memenuhi kriteria dokumen terverifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
+      "C": "Opsi ini menyatakan “Semua dokumen terverifikasi termasuk berkas layanan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
       "D": "Tepat. Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi."
+      "E": "Opsi ini menyatakan “Semua berkas layanan memenuhi kriteria dokumen terverifikasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”."
     }
   },
   "SKD26-SET01-TIU-020": {
     "option_explanations": {
       "A": "Tepat. Karena semua berkas layanan termasuk arsip digital dan tidak ada arsip digital yang termasuk dokumen terverifikasi, maka tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada berkas layanan yang termasuk dokumen terverifikasi."
+      "B": "Opsi ini menyatakan “Semua berkas layanan termasuk dokumen terverifikasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+      "C": "Opsi ini menyatakan “Sebagian berkas layanan termasuk dokumen terverifikasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+      "D": "Opsi ini menyatakan “Tidak dapat diketahui hubungan arsip digital dan berkas layanan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+      "E": "Opsi ini menyatakan “Semua dokumen terverifikasi termasuk berkas layanan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”."
     }
   },
   "SKD26-SET01-TIU-021": {
     "option_explanations": {
       "A": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: arsip digital belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: arsip digital belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: arsip digital belum diperiksa.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: arsip digital belum diperiksa."
+      "B": "Opsi ini menyatakan “Semua arsip digital tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “arsip digital belum diperiksa”.",
+      "C": "Opsi ini menyatakan “arsip digital pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “arsip digital belum diperiksa”.",
+      "D": "Opsi ini menyatakan “dokumen terverifikasi tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “arsip digital belum diperiksa”.",
+      "E": "Opsi ini menyatakan “arsip digital pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “arsip digital belum diperiksa”."
     }
   },
   "SKD26-SET01-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian arsip digital memenuhi kriteria berkas layanan.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian arsip digital memenuhi kriteria berkas layanan.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian arsip digital memenuhi kriteria berkas layanan.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian arsip digital memenuhi kriteria berkas layanan.",
+      "A": "Opsi ini menyatakan “Semua berkas layanan adalah arsip digital”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+      "B": "Opsi ini menyatakan “Semua arsip digital memenuhi kriteria berkas layanan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+      "C": "Opsi ini menyatakan “Sebagian dokumen terverifikasi bukan berkas layanan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
+      "D": "Opsi ini menyatakan “Tidak ada arsip digital memenuhi kriteria berkas layanan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian arsip digital memenuhi kriteria berkas layanan”.",
       "E": "Tepat. Sebagian arsip digital memiliki karakteristik dokumen terverifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
     }
   },
   "SKD26-SET01-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan tidak termasuk arsip digital.",
+      "A": "Opsi ini menyatakan “Semua dokumen terverifikasi termasuk arsip digital”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan tidak termasuk arsip digital”.",
       "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan tidak termasuk arsip digital.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan tidak termasuk arsip digital.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian berkas layanan tidak termasuk arsip digital."
+      "C": "Opsi ini menyatakan “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan tidak termasuk arsip digital”.",
+      "D": "Opsi ini menyatakan “Sebagian arsip digital termasuk berkas layanan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan tidak termasuk arsip digital”.",
+      "E": "Opsi ini menyatakan “Semua berkas layanan termasuk arsip digital”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian berkas layanan tidak termasuk arsip digital”."
     }
   },
   "SKD26-SET01-TIU-024": {
     "option_explanations": {
       "A": "Tepat. Ketentuan membentuk urutan tunggal: Pencatatan → Verifikasi → Analisis → Penerbitan dokumen. Karena itu tahap ketiga adalah Analisis.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis pada posisi yang ditanyakan."
+      "B": "Opsi “Pencatatan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pencatatan → Verifikasi → Analisis → Penerbitan dokumen; posisi yang diminta ditempati oleh “Analisis”.",
+      "C": "Opsi “Verifikasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pencatatan → Verifikasi → Analisis → Penerbitan dokumen; posisi yang diminta ditempati oleh “Analisis”.",
+      "D": "Opsi “Penerbitan dokumen” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pencatatan → Verifikasi → Analisis → Penerbitan dokumen; posisi yang diminta ditempati oleh “Analisis”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pencatatan → Verifikasi → Analisis → Penerbitan dokumen; posisi yang diminta ditempati oleh “Analisis”."
     }
   },
   "SKD26-SET01-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Niko pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Niko pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Niko pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Niko pada posisi yang ditanyakan.",
+      "A": "Opsi “Mira” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Niko”.",
+      "B": "Opsi “Oki” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Niko”.",
+      "C": "Opsi “Prita” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Niko”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Niko”.",
       "E": "Tepat. Urutan yang memenuhi semua syarat adalah Mira, Niko, Oki, lalu Prita. Dengan demikian peserta pada giliran kedua adalah Niko."
     }
   },
   "SKD26-SET01-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan program literasi, pelatihan petugas, dan sosialisasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan program literasi, pelatihan petugas, dan sosialisasi pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan program literasi, pelatihan petugas, dan sosialisasi pada posisi yang ditanyakan.",
+      "A": "Opsi “pelatihan petugas, layanan bergerak, dan sosialisasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “program literasi, pelatihan petugas, dan sosialisasi”.",
+      "B": "Opsi “program literasi, sosialisasi, dan pembangunan ruang” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “program literasi, pelatihan petugas, dan sosialisasi”.",
+      "C": "Opsi “program literasi, pelatihan petugas, dan pembangunan ruang” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “program literasi, pelatihan petugas, dan sosialisasi”.",
       "D": "Tepat. Kombinasi program literasi, pelatihan petugas, dan sosialisasi memenuhi seluruh syarat: program literasi terpilih, ada pelatihan petugas, tidak ada layanan bergerak sehingga syarat tambahan sosialisasi tidak terpicu, dan pelatihan petugas tidak digabung dengan pembangunan ruang. Opsi lain melanggar setidaknya satu ketentuan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan program literasi, pelatihan petugas, dan sosialisasi pada posisi yang ditanyakan."
+      "E": "Opsi “program literasi, pelatihan petugas, dan layanan bergerak” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “program literasi, pelatihan petugas, dan sosialisasi”."
     }
   },
   "SKD26-SET01-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "C": "Tepat. Karena meja 2 sudah ditempati Andi, pasangan Bima–Citra tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Dedi menempati meja 1.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "D": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET01-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 73.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 73.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 73.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 73.",
+      "A": "Opsi 80 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 73; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 68 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 73; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 85 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 73; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 75 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 73; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 53, nilai berikutnya adalah 73."
     }
   },
   "SKD26-SET01-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
+      "A": "Opsi 91 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 108 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 98 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 48, nilai berikutnya adalah 96.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96."
+      "E": "Opsi 103 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 95.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 95.",
+      "A": "Opsi 107 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 95; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 97 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 95; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 47, nilai berikutnya adalah 95.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 95.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 95."
+      "D": "Opsi 102 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 95; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 90 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 95; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 10.",
+      "A": "Opsi 12 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 10; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 27, nilai berikutnya adalah 10.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 10.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 10.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 10."
+      "C": "Opsi 17 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 10; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 5 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 10; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 22 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 10; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET01-TIU-032": {
     "option_explanations": {
       "A": "Tepat. Pasangan pertama menunjukkan rotasi 45° searah jarum jam (→ menjadi ↘). Terapkan rotasi yang sama pada ↓, hasilnya ↙.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙."
+      "B": "Opsi ← menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° searah jarum jam (→ menjadi ↘). Terapkan rotasi yang sama pada ↓, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
+      "C": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° searah jarum jam (→ menjadi ↘). Terapkan rotasi yang sama pada ↓, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
+      "D": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° searah jarum jam (→ menjadi ↘). Terapkan rotasi yang sama pada ↓, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↘ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° searah jarum jam (→ menjadi ↘). Terapkan rotasi yang sama pada ↓, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET01-TIU-033": {
     "option_explanations": {
       "A": "Tepat. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○○○○○○.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○○○○○○.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○○○○○○.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○○○○○○."
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Jumlah simbol pada opsi ini 4, sedangkan pola membutuhkan 6. Bentuknya lingkaran hitam, sementara kelompok yang benar memakai lingkaran kosong. Kelompok berikutnya harus sama dengan ○○○○○○.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Bentuknya tanda plus, sementara kelompok yang benar memakai lingkaran kosong. Kelompok berikutnya harus sama dengan ○○○○○○.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Bentuknya lingkaran hitam, sementara kelompok yang benar memakai lingkaran kosong. Kelompok berikutnya harus sama dengan ○○○○○○.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ● dan ○, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ●, berikutnya enam ○. Jumlah simbol pada opsi ini 5, sedangkan pola membutuhkan 6. Kelompok berikutnya harus sama dengan ○○○○○○."
     }
   },
   "SKD26-SET01-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●○○○.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●○○○.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●○○○.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●○○○.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ● bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya lingkaran kosong dan lingkaran hitam, sementara kelompok yang benar memakai lingkaran hitam dan lingkaran kosong. Kelompok berikutnya harus sama dengan ●○○○.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ● bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya lingkaran kosong, sementara kelompok yang benar memakai lingkaran hitam dan lingkaran kosong. Kelompok berikutnya harus sama dengan ●○○○.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ● bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya lingkaran kosong dan lingkaran hitam, sementara kelompok yang benar memakai lingkaran hitam dan lingkaran kosong. Kelompok berikutnya harus sama dengan ●○○○.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ● bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya lingkaran kosong dan lingkaran hitam, sementara kelompok yang benar memakai lingkaran hitam dan lingkaran kosong. Kelompok berikutnya harus sama dengan ●○○○.",
       "E": "Tepat. Simbol ● bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan."
     }
   },
   "SKD26-SET01-TIU-035": {
     "option_explanations": {
       "A": "Tepat. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲."
+      "B": "Opsi ini memakai simbol persegi hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga hitam. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■ tidak sesuai.",
+      "C": "Opsi ini memakai simbol lingkaran hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga hitam. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ● tidak sesuai.",
+      "D": "Opsi ini memakai simbol lingkaran kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga hitam. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ○ tidak sesuai.",
+      "E": "Opsi ini memakai simbol segitiga kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga hitam. Bentuk bergerak satu posisi dalam siklus ● → ▲ → ■ pada setiap baris. Karena baris ketiga dimulai ■ lalu ●, sel terakhir adalah ▲. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan △ tidak sesuai."
     }
   },
   "SKD26-SET02-TWK-001": {
@@ -816,316 +816,316 @@
   "SKD26-SET02-TIU-001": {
     "option_explanations": {
       "A": "Tepat. Setiap suku bertambah 5. Setelah 26, suku berikutnya adalah 26 + 5 = 31.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31."
+      "B": "Opsi 26 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 19 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1215.",
+      "A": "Opsi 1228 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1215; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Setiap suku dikalikan 3. Suku berikutnya adalah 405 × 3 = 1215.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1215.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1215.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1215."
+      "C": "Opsi 1222 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1215; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 1210 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1215; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 1203 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1215; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
+      "A": "Opsi 19 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31."
+      "C": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 26 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 31. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 42. Nilai 55 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 42. Nilai 49 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 42. Nilai 37 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 42. Nilai 30 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+      "D": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42.",
+      "E": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 280 = 42 berkas. Hasil yang benar adalah 42."
     }
   },
   "SKD26-SET02-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 236. Nilai 224 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 236. Nilai 243 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 236. Nilai 231 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 236. Nilai 249 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 224 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+      "B": "Nilai 243 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+      "C": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
+      "D": "Nilai 249 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan. Hasil yang benar adalah 236.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 295 × 80% = 236 permohonan."
     }
   },
   "SKD26-SET02-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 80. Nilai 75 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 75 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 80. Nilai 93 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 80. Nilai 87 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 80. Nilai 68 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 93 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+      "D": "Nilai 87 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80.",
+      "E": "Nilai 68 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 320 = 80 berkas. Hasil yang benar adalah 80."
     }
   },
   "SKD26-SET02-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 238. Nilai 233 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 238. Nilai 245 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 238. Nilai 226 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 233 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
+      "B": "Nilai 245 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
+      "C": "Nilai 226 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238.",
       "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 238. Nilai 251 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 251 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 340 × 70% = 238 permohonan. Hasil yang benar adalah 238."
     }
   },
   "SKD26-SET02-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 126. Nilai 133 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 126. Nilai 121 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 133 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
+      "B": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 126. Nilai 139 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 126. Nilai 114 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 139 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126.",
+      "E": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 360 = 126 berkas. Hasil yang benar adalah 126."
     }
   },
   "SKD26-SET02-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 234. Nilai 229 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 234. Nilai 241 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 234. Nilai 222 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 234. Nilai 247 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 229 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+      "B": "Nilai 241 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+      "C": "Nilai 222 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
+      "D": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan. Hasil yang benar adalah 234.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 390 × 60% = 234 permohonan."
     }
   },
   "SKD26-SET02-TIU-010": {
     "option_explanations": {
       "A": "Tepat. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 pegawai.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "B": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 pegawai. Hasil yang benar adalah 24.",
+      "C": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 pegawai. Hasil yang benar adalah 24.",
+      "D": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 pegawai. Hasil yang benar adalah 24.",
+      "E": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 pegawai. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET02-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 pegawai. Hasil yang benar adalah 35.",
       "B": "Tepat. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 pegawai.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "C": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 pegawai. Hasil yang benar adalah 35.",
+      "D": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 pegawai. Hasil yang benar adalah 35.",
+      "E": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 pegawai. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET02-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 pegawai. Hasil yang benar adalah 48.",
+      "B": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 pegawai. Hasil yang benar adalah 48.",
+      "C": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 pegawai. Hasil yang benar adalah 48.",
       "D": "Tepat. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 pegawai.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "E": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 pegawai. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET02-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 pegawai. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 pegawai. Hasil yang benar adalah 8.",
+      "C": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 pegawai. Hasil yang benar adalah 8.",
       "D": "Tepat. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 pegawai.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8."
+      "E": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 pegawai. Hasil yang benar adalah 8."
     }
   },
   "SKD26-SET02-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 pegawai. Hasil yang benar adalah 15.",
       "B": "Tepat. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 pegawai.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "C": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 pegawai. Hasil yang benar adalah 15.",
+      "D": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 pegawai. Hasil yang benar adalah 15.",
+      "E": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 pegawai. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET02-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
+      "A": "Waktu pada opsi 2.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 2.72 hari.",
+      "B": "Waktu pada opsi 1.82 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 1.82 hari.",
+      "C": "Waktu pada opsi 3.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.72 hari.",
+      "D": "Waktu pada opsi 3.22 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.22 hari.",
       "E": "Tepat. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari."
     }
   },
   "SKD26-SET02-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
+      "A": "Waktu pada opsi 4.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 4.42 hari.",
       "B": "Tepat. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari."
+      "C": "Waktu pada opsi 2.52 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 2.52 hari.",
+      "D": "Waktu pada opsi 3.92 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.92 hari.",
+      "E": "Waktu pada opsi 3.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.42 hari."
     }
   },
   "SKD26-SET02-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
+      "A": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
+      "B": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
+      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari.",
       "D": "Tepat. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari."
+      "E": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari."
     }
   },
   "SKD26-SET02-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.43 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.43 hari hari.",
+      "A": "Waktu pada opsi 2.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/5 = (7)/10 pekerjaan per hari. Waktu = 10/7 = 1.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.43 hari, bukan 2.93 hari.",
+      "B": "Waktu pada opsi 2.43 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/5 = (7)/10 pekerjaan per hari. Waktu = 10/7 = 1.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.43 hari, bukan 2.43 hari.",
       "C": "Tepat. Laju gabungan = 1/2 + 1/5 = (7)/10 pekerjaan per hari. Waktu = 10/7 = 1.43 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.43 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.43 hari hari."
+      "D": "Waktu pada opsi 1.03 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/5 = (7)/10 pekerjaan per hari. Waktu = 10/7 = 1.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.43 hari, bukan 1.03 hari.",
+      "E": "Waktu pada opsi 1.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/5 = (7)/10 pekerjaan per hari. Waktu = 10/7 = 1.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.43 hari, bukan 1.93 hari."
     }
   },
   "SKD26-SET02-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
+      "A": "Opsi ini menyatakan “Semua pegawai unit memenuhi kriteria petugas evaluasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
+      "B": "Opsi ini menyatakan “Semua petugas evaluasi termasuk pegawai unit”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
       "C": "Tepat. Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit memenuhi kriteria petugas evaluasi."
+      "D": "Opsi ini menyatakan “Sebagian analis data bukan petugas evaluasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
+      "E": "Opsi ini menyatakan “Tidak ada pegawai unit yang memenuhi kriteria petugas evaluasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”."
     }
   },
   "SKD26-SET02-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai unit yang termasuk petugas evaluasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai unit yang termasuk petugas evaluasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai unit yang termasuk petugas evaluasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai unit yang termasuk petugas evaluasi.",
+      "A": "Opsi ini menyatakan “Sebagian pegawai unit termasuk petugas evaluasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+      "B": "Opsi ini menyatakan “Semua pegawai unit termasuk petugas evaluasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+      "C": "Opsi ini menyatakan “Tidak dapat diketahui hubungan analis data dan pegawai unit”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+      "D": "Opsi ini menyatakan “Semua petugas evaluasi termasuk pegawai unit”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
       "E": "Tepat. Karena semua pegawai unit termasuk analis data dan tidak ada analis data yang termasuk petugas evaluasi, maka tidak ada pegawai unit yang termasuk petugas evaluasi."
     }
   },
   "SKD26-SET02-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: analis data belum diperiksa.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: analis data belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: analis data belum diperiksa.",
+      "A": "Opsi ini menyatakan “petugas evaluasi tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “analis data belum diperiksa”.",
+      "B": "Opsi ini menyatakan “analis data pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “analis data belum diperiksa”.",
+      "C": "Opsi ini menyatakan “Semua analis data tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “analis data belum diperiksa”.",
       "D": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: analis data belum diperiksa."
+      "E": "Opsi ini menyatakan “analis data pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “analis data belum diperiksa”."
     }
   },
   "SKD26-SET02-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian analis data memenuhi kriteria pegawai unit.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian analis data memenuhi kriteria pegawai unit.",
+      "A": "Opsi ini menyatakan “Semua pegawai unit adalah analis data”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
+      "B": "Opsi ini menyatakan “Semua analis data memenuhi kriteria pegawai unit”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
       "C": "Tepat. Sebagian analis data memiliki karakteristik petugas evaluasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian analis data memenuhi kriteria pegawai unit.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian analis data memenuhi kriteria pegawai unit."
+      "D": "Opsi ini menyatakan “Tidak ada analis data memenuhi kriteria pegawai unit”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”.",
+      "E": "Opsi ini menyatakan “Sebagian petugas evaluasi bukan pegawai unit”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian analis data memenuhi kriteria pegawai unit”."
     }
   },
   "SKD26-SET02-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit tidak termasuk analis data.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit tidak termasuk analis data.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit tidak termasuk analis data.",
+      "A": "Opsi ini menyatakan “Sebagian analis data termasuk pegawai unit”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit tidak termasuk analis data”.",
+      "B": "Opsi ini menyatakan “Semua pegawai unit termasuk analis data”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit tidak termasuk analis data”.",
+      "C": "Opsi ini menyatakan “Tidak ada pegawai unit yang termasuk petugas evaluasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit tidak termasuk analis data”.",
       "D": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai unit tidak termasuk analis data."
+      "E": "Opsi ini menyatakan “Semua petugas evaluasi termasuk analis data”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai unit tidak termasuk analis data”."
     }
   },
   "SKD26-SET02-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Validasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Validasi pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Validasi pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Validasi pada posisi yang ditanyakan.",
+      "A": "Opsi “Registrasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Registrasi → Pemeriksaan → Validasi → Pengiriman berkas; posisi yang diminta ditempati oleh “Validasi”.",
+      "B": "Opsi “Pemeriksaan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Registrasi → Pemeriksaan → Validasi → Pengiriman berkas; posisi yang diminta ditempati oleh “Validasi”.",
+      "C": "Opsi “Pengiriman berkas” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Registrasi → Pemeriksaan → Validasi → Pengiriman berkas; posisi yang diminta ditempati oleh “Validasi”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Registrasi → Pemeriksaan → Validasi → Pengiriman berkas; posisi yang diminta ditempati oleh “Validasi”.",
       "E": "Tepat. Ketentuan membentuk urutan tunggal: Registrasi → Pemeriksaan → Validasi → Pengiriman berkas. Karena itu tahap ketiga adalah Validasi."
     }
   },
   "SKD26-SET02-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Bima pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Bima pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Bima pada posisi yang ditanyakan.",
+      "A": "Opsi “Citra” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Bima”.",
+      "B": "Opsi “Danu” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Bima”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Bima”.",
       "D": "Tepat. Urutan yang memenuhi semua syarat adalah Ayu, Bima, Citra, lalu Danu. Dengan demikian peserta pada giliran kedua adalah Bima.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Bima pada posisi yang ditanyakan."
+      "E": "Opsi “Ayu” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Bima”."
     }
   },
   "SKD26-SET02-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan warga, pemeriksaan berkas, dan publikasi informasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan warga, pemeriksaan berkas, dan publikasi informasi pada posisi yang ditanyakan.",
+      "A": "Opsi “pendataan warga, publikasi informasi, dan pengadaan perangkat” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan warga, pemeriksaan berkas, dan publikasi informasi”.",
+      "B": "Opsi “pendataan warga, pemeriksaan berkas, dan pengadaan perangkat” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan warga, pemeriksaan berkas, dan publikasi informasi”.",
       "C": "Tepat. Kombinasi pendataan warga, pemeriksaan berkas, dan publikasi informasi memenuhi seluruh syarat: pendataan warga terpilih, ada pemeriksaan berkas, tidak ada pendampingan warga sehingga syarat tambahan publikasi informasi tidak terpicu, dan pemeriksaan berkas tidak digabung dengan pengadaan perangkat. Opsi lain melanggar setidaknya satu ketentuan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan warga, pemeriksaan berkas, dan publikasi informasi pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan warga, pemeriksaan berkas, dan publikasi informasi pada posisi yang ditanyakan."
+      "D": "Opsi “pendataan warga, pemeriksaan berkas, dan pendampingan warga” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan warga, pemeriksaan berkas, dan publikasi informasi”.",
+      "E": "Opsi “pemeriksaan berkas, pendampingan warga, dan publikasi informasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan warga, pemeriksaan berkas, dan publikasi informasi”."
     }
   },
   "SKD26-SET02-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "B": "Tepat. Karena meja 2 sudah ditempati Ayu, pasangan Bagas–Cici tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Damar menempati meja 1.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "C": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET02-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 74.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 74.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 74.",
+      "A": "Opsi 69 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 74; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 86 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 74; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 76 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 74; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 54, nilai berikutnya adalah 74.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 74."
+      "E": "Opsi 81 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 74; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
+      "A": "Opsi 140 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 130 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 64, nilai berikutnya adalah 128.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 128."
+      "D": "Opsi 135 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 123 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 128; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 127.",
+      "A": "Opsi 129 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 127; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 63, nilai berikutnya adalah 127.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 127.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 127.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 127."
+      "C": "Opsi 134 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 127; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 122 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 127; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 139 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 127; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-031": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 28, nilai berikutnya adalah 11.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 11.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 11.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 11.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 11."
+      "B": "Opsi 18 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 11; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 6 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 11; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 23 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 11; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 13 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 11; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET02-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↗.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↗.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↗.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↗.",
+      "A": "Opsi → menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (↓ menjadi ←). Terapkan rotasi yang sama pada ↖, hasilnya ↗. Hasil transformasi yang konsisten adalah ↗, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (↓ menjadi ←). Terapkan rotasi yang sama pada ↖, hasilnya ↗. Hasil transformasi yang konsisten adalah ↗, sehingga arah pada opsi ini tidak tepat.",
+      "C": "Opsi ↘ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (↓ menjadi ←). Terapkan rotasi yang sama pada ↖, hasilnya ↗. Hasil transformasi yang konsisten adalah ↗, sehingga arah pada opsi ini tidak tepat.",
+      "D": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (↓ menjadi ←). Terapkan rotasi yang sama pada ↖, hasilnya ↗. Hasil transformasi yang konsisten adalah ↗, sehingga arah pada opsi ini tidak tepat.",
       "E": "Tepat. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (↓ menjadi ←). Terapkan rotasi yang sama pada ↖, hasilnya ↗."
     }
   },
   "SKD26-SET02-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan □□□□□□.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan □□□□□□.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan □□□□□□.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan □□□□□□.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Bentuknya persegi hitam, sementara kelompok yang benar memakai persegi kosong. Kelompok berikutnya harus sama dengan □□□□□□.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Bentuknya tanda plus, sementara kelompok yang benar memakai persegi kosong. Kelompok berikutnya harus sama dengan □□□□□□.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Jumlah simbol pada opsi ini 4, sedangkan pola membutuhkan 6. Bentuknya persegi hitam, sementara kelompok yang benar memakai persegi kosong. Kelompok berikutnya harus sama dengan □□□□□□.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □. Jumlah simbol pada opsi ini 5, sedangkan pola membutuhkan 6. Kelompok berikutnya harus sama dengan □□□□□□.",
       "E": "Tepat. Bentuk bergantian antara ■ dan □, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ■, berikutnya enam □."
     }
   },
   "SKD26-SET02-TIU-034": {
     "option_explanations": {
       "A": "Tepat. Simbol ■ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■□□□.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■□□□.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■□□□.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■□□□."
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ■ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya persegi kosong, sementara kelompok yang benar memakai persegi hitam dan persegi kosong. Kelompok berikutnya harus sama dengan ■□□□.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ■ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya persegi kosong dan persegi hitam, sementara kelompok yang benar memakai persegi hitam dan persegi kosong. Kelompok berikutnya harus sama dengan ■□□□.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ■ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya persegi kosong dan persegi hitam, sementara kelompok yang benar memakai persegi hitam dan persegi kosong. Kelompok berikutnya harus sama dengan ■□□□.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ■ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya persegi kosong dan persegi hitam, sementara kelompok yang benar memakai persegi hitam dan persegi kosong. Kelompok berikutnya harus sama dengan ■□□□."
     }
   },
   "SKD26-SET02-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↑.",
+      "A": "Opsi ini memakai simbol ←, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↑. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ← tidak sesuai.",
       "B": "Tepat. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↑.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↑.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↑."
+      "C": "Opsi ini memakai simbol ↗, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↑. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↗ tidak sesuai.",
+      "D": "Opsi ini memakai simbol ↓, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↑. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↓ tidak sesuai.",
+      "E": "Opsi ini memakai simbol →, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↑. Arah panah berputar 90° searah jarum jam saat bergerak ke kanan maupun ke bawah. Setelah ↓ lalu ←, arah berikutnya kembali ↑. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan → tidak sesuai."
     }
   },
   "SKD26-SET03-TWK-001": {
@@ -1401,316 +1401,316 @@
   "SKD26-SET03-TIU-001": {
     "option_explanations": {
       "A": "Tepat. Setiap suku bertambah 6. Setelah 31, suku berikutnya adalah 31 + 6 = 37.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37."
+      "B": "Opsi 50 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 32 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
+      "A": "Opsi 187 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 180 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Setiap suku dikalikan 2. Suku berikutnya adalah 96 × 2 = 192.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192."
+      "D": "Opsi 199 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 205 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 26.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 26.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 26.",
+      "A": "Opsi 14 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 26; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 39 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 26; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 21 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 26; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 26."
+      "E": "Opsi 33 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 26. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 26; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-004": {
     "option_explanations": {
       "A": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 45. Nilai 58 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 45. Nilai 33 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 45. Nilai 52 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 45. Nilai 40 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+      "C": "Nilai 33 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+      "D": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45.",
+      "E": "Nilai 40 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 300 = 45 berkas. Hasil yang benar adalah 45."
     }
   },
   "SKD26-SET03-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 259 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 265 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 240 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
+      "B": "Nilai 265 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
+      "C": "Nilai 240 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252.",
       "D": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 247 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 315 × 80% = 252 permohonan. Hasil yang benar adalah 252."
     }
   },
   "SKD26-SET03-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 84. Nilai 97 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 84. Nilai 79 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 84. Nilai 72 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 97 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
+      "B": "Nilai 79 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
+      "C": "Nilai 72 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84.",
       "D": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 84. Nilai 91 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 91 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 336 = 84 berkas. Hasil yang benar adalah 84."
     }
   },
   "SKD26-SET03-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 259 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 265 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 240 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
+      "B": "Nilai 265 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
+      "C": "Nilai 240 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252.",
       "D": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 252. Nilai 247 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 247 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 360 × 70% = 252 permohonan. Hasil yang benar adalah 252."
     }
   },
   "SKD26-SET03-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 133. Nilai 121 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 133. Nilai 128 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 133. Nilai 140 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 133. Nilai 146 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 128 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
+      "D": "Nilai 140 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133.",
+      "E": "Nilai 146 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 380 = 133 berkas. Hasil yang benar adalah 133."
     }
   },
   "SKD26-SET03-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 243. Nilai 256 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 243. Nilai 231 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 243. Nilai 238 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 243. Nilai 250 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 256 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+      "B": "Nilai 231 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+      "C": "Nilai 238 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
+      "D": "Nilai 250 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan. Hasil yang benar adalah 243.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 405 × 60% = 243 permohonan."
     }
   },
   "SKD26-SET03-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 permohonan. Hasil yang benar adalah 35.",
       "B": "Tepat. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 permohonan.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "C": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 permohonan. Hasil yang benar adalah 35.",
+      "D": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 permohonan. Hasil yang benar adalah 35.",
+      "E": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 permohonan. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET03-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 80/10 = 8; kelompok A = 6 × 8 = 48 permohonan. Hasil yang benar adalah 48.",
+      "B": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 80/10 = 8; kelompok A = 6 × 8 = 48 permohonan. Hasil yang benar adalah 48.",
+      "C": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 80/10 = 8; kelompok A = 6 × 8 = 48 permohonan. Hasil yang benar adalah 48.",
+      "D": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 80/10 = 8; kelompok A = 6 × 8 = 48 permohonan. Hasil yang benar adalah 48.",
       "E": "Tepat. Total bagian = 10. Satu bagian = 80/10 = 8; kelompok A = 6 × 8 = 48 permohonan."
     }
   },
   "SKD26-SET03-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 permohonan. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 permohonan. Hasil yang benar adalah 8.",
       "C": "Tepat. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 permohonan.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8."
+      "D": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 permohonan. Hasil yang benar adalah 8.",
+      "E": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 permohonan. Hasil yang benar adalah 8."
     }
   },
   "SKD26-SET03-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 permohonan. Hasil yang benar adalah 15.",
       "B": "Tepat. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 permohonan.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "C": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 permohonan. Hasil yang benar adalah 15.",
+      "D": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 permohonan. Hasil yang benar adalah 15.",
+      "E": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 permohonan. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET03-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 permohonan. Hasil yang benar adalah 24.",
+      "B": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 permohonan. Hasil yang benar adalah 24.",
+      "C": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 permohonan. Hasil yang benar adalah 24.",
+      "D": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 permohonan. Hasil yang benar adalah 24.",
       "E": "Tepat. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 permohonan."
     }
   },
   "SKD26-SET03-TIU-015": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari."
+      "B": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 4.23 hari.",
+      "C": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 2.33 hari.",
+      "D": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.73 hari.",
+      "E": "Waktu pada opsi 3.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.23 hari."
     }
   },
   "SKD26-SET03-TIU-016": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari."
+      "B": "Waktu pada opsi 4.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.93 hari.",
+      "C": "Waktu pada opsi 3.03 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.03 hari.",
+      "D": "Waktu pada opsi 3.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.93 hari.",
+      "E": "Waktu pada opsi 4.43 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.43 hari."
     }
   },
   "SKD26-SET03-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
+      "A": "Waktu pada opsi 0.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 0.93 hari.",
+      "B": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.83 hari.",
+      "C": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.33 hari.",
+      "D": "Waktu pada opsi 1.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 1.83 hari.",
       "E": "Tepat. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari."
     }
   },
   "SKD26-SET03-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
+      "A": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari.",
+      "B": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari.",
+      "C": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
+      "D": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
       "E": "Tepat. Laju gabungan = 1/3 + 1/6 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari."
     }
   },
   "SKD26-SET03-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan memenuhi kriteria dokumen lengkap.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan memenuhi kriteria dokumen lengkap.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan memenuhi kriteria dokumen lengkap.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan memenuhi kriteria dokumen lengkap.",
+      "A": "Opsi ini menyatakan “Sebagian proposal layak bukan dokumen lengkap”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+      "B": "Opsi ini menyatakan “Semua pengajuan memenuhi kriteria dokumen lengkap”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+      "C": "Opsi ini menyatakan “Tidak ada pengajuan yang memenuhi kriteria dokumen lengkap”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
+      "D": "Opsi ini menyatakan “Semua dokumen lengkap termasuk pengajuan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
       "E": "Tepat. Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap."
     }
   },
   "SKD26-SET03-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengajuan yang termasuk dokumen lengkap.",
+      "A": "Opsi ini menyatakan “Tidak dapat diketahui hubungan proposal layak dan pengajuan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
       "B": "Tepat. Karena semua pengajuan termasuk proposal layak dan tidak ada proposal layak yang termasuk dokumen lengkap, maka tidak ada pengajuan yang termasuk dokumen lengkap.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengajuan yang termasuk dokumen lengkap.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengajuan yang termasuk dokumen lengkap.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengajuan yang termasuk dokumen lengkap."
+      "C": "Opsi ini menyatakan “Sebagian pengajuan termasuk dokumen lengkap”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+      "D": "Opsi ini menyatakan “Semua pengajuan termasuk dokumen lengkap”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+      "E": "Opsi ini menyatakan “Semua dokumen lengkap termasuk pengajuan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”."
     }
   },
   "SKD26-SET03-TIU-021": {
     "option_explanations": {
       "A": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: proposal layak belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: proposal layak belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: proposal layak belum diperiksa.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: proposal layak belum diperiksa."
+      "B": "Opsi ini menyatakan “proposal layak pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “proposal layak belum diperiksa”.",
+      "C": "Opsi ini menyatakan “dokumen lengkap tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “proposal layak belum diperiksa”.",
+      "D": "Opsi ini menyatakan “proposal layak pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “proposal layak belum diperiksa”.",
+      "E": "Opsi ini menyatakan “Semua proposal layak tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “proposal layak belum diperiksa”."
     }
   },
   "SKD26-SET03-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian proposal layak memenuhi kriteria pengajuan.",
+      "A": "Opsi ini menyatakan “Semua pengajuan adalah proposal layak”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”.",
       "B": "Tepat. Sebagian proposal layak memiliki karakteristik dokumen lengkap, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian proposal layak memenuhi kriteria pengajuan.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian proposal layak memenuhi kriteria pengajuan.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian proposal layak memenuhi kriteria pengajuan."
+      "C": "Opsi ini menyatakan “Tidak ada proposal layak memenuhi kriteria pengajuan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”.",
+      "D": "Opsi ini menyatakan “Sebagian dokumen lengkap bukan pengajuan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”.",
+      "E": "Opsi ini menyatakan “Semua proposal layak memenuhi kriteria pengajuan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian proposal layak memenuhi kriteria pengajuan”."
     }
   },
   "SKD26-SET03-TIU-023": {
     "option_explanations": {
       "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan tidak termasuk proposal layak.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan tidak termasuk proposal layak.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan tidak termasuk proposal layak.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengajuan tidak termasuk proposal layak."
+      "B": "Opsi ini menyatakan “Tidak ada pengajuan yang termasuk dokumen lengkap”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
+      "C": "Opsi ini menyatakan “Sebagian proposal layak termasuk pengajuan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
+      "D": "Opsi ini menyatakan “Semua dokumen lengkap termasuk proposal layak”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan tidak termasuk proposal layak”.",
+      "E": "Opsi ini menyatakan “Semua pengajuan termasuk proposal layak”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengajuan tidak termasuk proposal layak”."
     }
   },
   "SKD26-SET03-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Penilaian pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Penilaian pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Penilaian pada posisi yang ditanyakan.",
+      "A": "Opsi “Pengelompokan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan → Pengelompokan → Penilaian → Penetapan hasil; posisi yang diminta ditempati oleh “Penilaian”.",
+      "B": "Opsi “Penetapan hasil” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan → Pengelompokan → Penilaian → Penetapan hasil; posisi yang diminta ditempati oleh “Penilaian”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan → Pengelompokan → Penilaian → Penetapan hasil; posisi yang diminta ditempati oleh “Penilaian”.",
       "D": "Tepat. Ketentuan membentuk urutan tunggal: Penerimaan → Pengelompokan → Penilaian → Penetapan hasil. Karena itu tahap ketiga adalah Penilaian.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Penilaian pada posisi yang ditanyakan."
+      "E": "Opsi “Penerimaan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan → Pengelompokan → Penilaian → Penetapan hasil; posisi yang diminta ditempati oleh “Penilaian”."
     }
   },
   "SKD26-SET03-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Seno pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Seno pada posisi yang ditanyakan.",
+      "A": "Opsi “Umar” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Seno”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Seno”.",
       "C": "Tepat. Urutan yang memenuhi semua syarat adalah Rani, Seno, Tari, lalu Umar. Dengan demikian peserta pada giliran kedua adalah Seno.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Seno pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Seno pada posisi yang ditanyakan."
+      "D": "Opsi “Rani” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Seno”.",
+      "E": "Opsi “Tari” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Seno”."
     }
   },
   "SKD26-SET03-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan risiko, pelatihan relawan, dan distribusi bantuan pada posisi yang ditanyakan.",
+      "A": "Opsi “pemetaan risiko, pelatihan relawan, dan kampanye keselamatan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan risiko, pelatihan relawan, dan distribusi bantuan”.",
       "B": "Tepat. Kombinasi pemetaan risiko, pelatihan relawan, dan distribusi bantuan memenuhi seluruh syarat: pemetaan risiko terpilih, ada pelatihan relawan, tidak ada simulasi evakuasi sehingga syarat tambahan distribusi bantuan tidak terpicu, dan pelatihan relawan tidak digabung dengan kampanye keselamatan. Opsi lain melanggar setidaknya satu ketentuan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan risiko, pelatihan relawan, dan distribusi bantuan pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan risiko, pelatihan relawan, dan distribusi bantuan pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan risiko, pelatihan relawan, dan distribusi bantuan pada posisi yang ditanyakan."
+      "C": "Opsi “pemetaan risiko, pelatihan relawan, dan simulasi evakuasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan risiko, pelatihan relawan, dan distribusi bantuan”.",
+      "D": "Opsi “pelatihan relawan, simulasi evakuasi, dan distribusi bantuan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan risiko, pelatihan relawan, dan distribusi bantuan”.",
+      "E": "Opsi “pemetaan risiko, distribusi bantuan, dan kampanye keselamatan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan risiko, pelatihan relawan, dan distribusi bantuan”."
     }
   },
   "SKD26-SET03-TIU-027": {
     "option_explanations": {
       "A": "Tepat. Karena meja 2 sudah ditempati Raka, pasangan Sinta–Tono tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Vera menempati meja 1.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "B": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET03-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 75.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 75.",
+      "A": "Opsi 87 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 75; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 77 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 75; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 55, nilai berikutnya adalah 75.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 75.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 75."
+      "D": "Opsi 82 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 75; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 70 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 75; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
+      "A": "Opsi 162 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 80, nilai berikutnya adalah 160.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160."
+      "C": "Opsi 167 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 155 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 172 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-030": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 79, nilai berikutnya adalah 159.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 159.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 159.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 159.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 159."
+      "B": "Opsi 166 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 159; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 154 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 159; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 171 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 159; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 161 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 159; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET03-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 12.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 12.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 12.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 12.",
+      "A": "Opsi 19 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 12; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 7 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 12; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 24 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 12; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 14 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 12; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 29, nilai berikutnya adalah 12."
     }
   },
   "SKD26-SET03-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙.",
+      "A": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada →, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada →, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
+      "C": "Opsi ↘ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada →, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat.",
       "D": "Tepat. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada →, hasilnya ↙.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↙."
+      "E": "Opsi ← menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada →, hasilnya ↙. Hasil transformasi yang konsisten adalah ↙, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET03-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △△△△△△.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △△△△△△.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △△△△△△.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Jumlah simbol pada opsi ini 5, sedangkan pola membutuhkan 6. Kelompok berikutnya harus sama dengan △△△△△△.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Bentuknya tanda plus, sementara kelompok yang benar memakai segitiga kosong. Kelompok berikutnya harus sama dengan △△△△△△.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Jumlah simbol pada opsi ini 4, sedangkan pola membutuhkan 6. Bentuknya segitiga hitam, sementara kelompok yang benar memakai segitiga kosong. Kelompok berikutnya harus sama dengan △△△△△△.",
       "D": "Tepat. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △△△△△△."
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▲ dan △, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▲, berikutnya enam △. Bentuknya segitiga hitam, sementara kelompok yang benar memakai segitiga kosong. Kelompok berikutnya harus sama dengan △△△△△△."
     }
   },
   "SKD26-SET03-TIU-034": {
     "option_explanations": {
       "A": "Tepat. Simbol ▲ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲△△△.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲△△△.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲△△△.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▲△△△."
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▲ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya segitiga kosong, sementara kelompok yang benar memakai segitiga hitam dan segitiga kosong. Kelompok berikutnya harus sama dengan ▲△△△.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▲ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya segitiga kosong dan segitiga hitam, sementara kelompok yang benar memakai segitiga hitam dan segitiga kosong. Kelompok berikutnya harus sama dengan ▲△△△.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▲ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya segitiga kosong dan segitiga hitam, sementara kelompok yang benar memakai segitiga hitam dan segitiga kosong. Kelompok berikutnya harus sama dengan ▲△△△.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▲ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Bentuknya segitiga kosong dan segitiga hitam, sementara kelompok yang benar memakai segitiga hitam dan segitiga kosong. Kelompok berikutnya harus sama dengan ▲△△△."
     }
   },
   "SKD26-SET03-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■.",
+      "A": "Opsi ini memakai simbol ■■, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■■ tidak sesuai.",
       "B": "Tepat. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■."
+      "C": "Opsi ini memakai simbol ■■■■, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■■■■ tidak sesuai.",
+      "D": "Opsi ini memakai simbol ▲▲▲, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ▲▲▲ tidak sesuai.",
+      "E": "Opsi ini memakai simbol ●●●, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■. Pada setiap baris, jumlah simbol bertambah satu dari kolom pertama ke kolom ketiga. Baris ketiga berisi satu, dua, lalu tiga persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ●●● tidak sesuai."
     }
   },
   "SKD26-SET04-TWK-001": {
@@ -1985,317 +1985,317 @@
   },
   "SKD26-SET04-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
+      "A": "Opsi 56 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 31 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Setiap suku bertambah 7. Setelah 36, suku berikutnya adalah 36 + 7 = 43.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43."
+      "D": "Opsi 50 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 486.",
+      "A": "Opsi 493 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 486; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Setiap suku dikalikan 3. Suku berikutnya adalah 162 × 3 = 486.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 486.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 486.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 486."
+      "C": "Opsi 474 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 486; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 481 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 486; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 499 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 486; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 30.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 30.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 30.",
+      "A": "Opsi 37 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 30; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 18 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 30; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 30; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 30."
+      "E": "Opsi 43 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 30. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 30; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 48. Nilai 43 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 320 = 48 berkas. Hasil yang benar adalah 48.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 320 = 48 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 48. Nilai 36 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 48. Nilai 61 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 48. Nilai 55 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 320 = 48 berkas. Hasil yang benar adalah 48.",
+      "D": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 320 = 48 berkas. Hasil yang benar adalah 48.",
+      "E": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 320 = 48 berkas. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET04-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 271 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 271 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 259 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 277 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 252 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
+      "D": "Nilai 277 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264.",
+      "E": "Nilai 252 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 330 × 80% = 264 permohonan. Hasil yang benar adalah 264."
     }
   },
   "SKD26-SET04-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 89. Nilai 84 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 89. Nilai 102 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 89. Nilai 96 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 89. Nilai 77 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 84 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 356 = 89 berkas. Hasil yang benar adalah 89.",
+      "B": "Nilai 102 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 356 = 89 berkas. Hasil yang benar adalah 89.",
+      "C": "Nilai 96 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 356 = 89 berkas. Hasil yang benar adalah 89.",
+      "D": "Nilai 77 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 356 = 89 berkas. Hasil yang benar adalah 89.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 356 = 89 berkas."
     }
   },
   "SKD26-SET04-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 266. Nilai 279 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 266. Nilai 273 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 266. Nilai 261 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 266. Nilai 254 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 279 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+      "B": "Nilai 273 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+      "C": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
+      "D": "Nilai 254 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan. Hasil yang benar adalah 266.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 380 × 70% = 266 permohonan."
     }
   },
   "SKD26-SET04-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 140. Nilai 135 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 140. Nilai 147 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 140. Nilai 153 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 140. Nilai 128 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 135 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+      "B": "Nilai 147 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+      "C": "Nilai 153 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
+      "D": "Nilai 128 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas. Hasil yang benar adalah 140.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 400 = 140 berkas."
     }
   },
   "SKD26-SET04-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 255. Nilai 268 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 255. Nilai 243 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 255. Nilai 262 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 255. Nilai 250 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+      "B": "Nilai 243 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+      "C": "Nilai 262 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
+      "D": "Nilai 250 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan. Hasil yang benar adalah 255.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 425 × 60% = 255 permohonan."
     }
   },
   "SKD26-SET04-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 berkas. Hasil yang benar adalah 48.",
       "B": "Tepat. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 berkas.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "C": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 berkas. Hasil yang benar adalah 48.",
+      "D": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 berkas. Hasil yang benar adalah 48.",
+      "E": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 berkas. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET04-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 32/8 = 4; kelompok A = 2 × 4 = 8 berkas. Hasil yang benar adalah 8.",
+      "B": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 32/8 = 4; kelompok A = 2 × 4 = 8 berkas. Hasil yang benar adalah 8.",
       "C": "Tepat. Total bagian = 8. Satu bagian = 32/8 = 4; kelompok A = 2 × 4 = 8 berkas.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8."
+      "D": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 32/8 = 4; kelompok A = 2 × 4 = 8 berkas. Hasil yang benar adalah 8.",
+      "E": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 32/8 = 4; kelompok A = 2 × 4 = 8 berkas. Hasil yang benar adalah 8."
     }
   },
   "SKD26-SET04-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 50/10 = 5; kelompok A = 3 × 5 = 15 berkas. Hasil yang benar adalah 15.",
       "B": "Tepat. Total bagian = 10. Satu bagian = 50/10 = 5; kelompok A = 3 × 5 = 15 berkas.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "C": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 50/10 = 5; kelompok A = 3 × 5 = 15 berkas. Hasil yang benar adalah 15.",
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 50/10 = 5; kelompok A = 3 × 5 = 15 berkas. Hasil yang benar adalah 15.",
+      "E": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 50/10 = 5; kelompok A = 3 × 5 = 15 berkas. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET04-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 72/12 = 6; kelompok A = 4 × 6 = 24 berkas. Hasil yang benar adalah 24.",
+      "B": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 72/12 = 6; kelompok A = 4 × 6 = 24 berkas. Hasil yang benar adalah 24.",
       "C": "Tepat. Total bagian = 12. Satu bagian = 72/12 = 6; kelompok A = 4 × 6 = 24 berkas.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "D": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 72/12 = 6; kelompok A = 4 × 6 = 24 berkas. Hasil yang benar adalah 24.",
+      "E": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 72/12 = 6; kelompok A = 4 × 6 = 24 berkas. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET04-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 berkas. Hasil yang benar adalah 35.",
+      "B": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 berkas. Hasil yang benar adalah 35.",
+      "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 berkas. Hasil yang benar adalah 35.",
+      "D": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 berkas. Hasil yang benar adalah 35.",
       "E": "Tepat. Total bagian = 8. Satu bagian = 56/8 = 7; kelompok A = 5 × 7 = 35 berkas."
     }
   },
   "SKD26-SET04-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
+      "A": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 3.73 hari.",
+      "B": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.23 hari.",
       "C": "Tepat. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari."
+      "D": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 2.83 hari.",
+      "E": "Waktu pada opsi 4.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.73 hari."
     }
   },
   "SKD26-SET04-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
+      "A": "Waktu pada opsi 0.80 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 0.80 hari.",
+      "B": "Waktu pada opsi 2.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.70 hari.",
       "C": "Tepat. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari."
+      "D": "Waktu pada opsi 1.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 1.70 hari.",
+      "E": "Waktu pada opsi 2.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.20 hari."
     }
   },
   "SKD26-SET04-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
+      "A": "Waktu pada opsi 2.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.38 hari.",
+      "B": "Waktu pada opsi 3.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 3.38 hari.",
+      "C": "Waktu pada opsi 1.48 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 1.48 hari.",
       "D": "Tepat. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari."
+      "E": "Waktu pada opsi 2.88 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.88 hari."
     }
   },
   "SKD26-SET04-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.55 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.55 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.55 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.55 hari hari.",
+      "A": "Waktu pada opsi 2.15 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/7 = (11)/28 pekerjaan per hari. Waktu = 28/11 = 2.55 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.55 hari, bukan 2.15 hari.",
+      "B": "Waktu pada opsi 4.05 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/7 = (11)/28 pekerjaan per hari. Waktu = 28/11 = 2.55 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.55 hari, bukan 4.05 hari.",
+      "C": "Waktu pada opsi 3.05 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/7 = (11)/28 pekerjaan per hari. Waktu = 28/11 = 2.55 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.55 hari, bukan 3.05 hari.",
+      "D": "Waktu pada opsi 3.55 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/7 = (11)/28 pekerjaan per hari. Waktu = 28/11 = 2.55 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.55 hari, bukan 3.55 hari.",
       "E": "Tepat. Laju gabungan = 1/4 + 1/7 = (11)/28 pekerjaan per hari. Waktu = 28/11 = 2.55 hari."
     }
   },
   "SKD26-SET04-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur memenuhi kriteria perangkat terpantau.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur memenuhi kriteria perangkat terpantau.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur memenuhi kriteria perangkat terpantau.",
+      "A": "Opsi ini menyatakan “Tidak ada alat ukur yang memenuhi kriteria perangkat terpantau”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
+      "B": "Opsi ini menyatakan “Semua perangkat terpantau termasuk alat ukur”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
+      "C": "Opsi ini menyatakan “Semua alat ukur memenuhi kriteria perangkat terpantau”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
       "D": "Tepat. Sebagian alat ukur termasuk sensor aktif, dan semua sensor aktif memenuhi kriteria perangkat terpantau; maka sebagian alat ukur memenuhi kriteria perangkat terpantau.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur memenuhi kriteria perangkat terpantau."
+      "E": "Opsi ini menyatakan “Sebagian sensor aktif bukan perangkat terpantau”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”."
     }
   },
   "SKD26-SET04-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada alat ukur yang termasuk perangkat terpantau.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada alat ukur yang termasuk perangkat terpantau.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada alat ukur yang termasuk perangkat terpantau.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada alat ukur yang termasuk perangkat terpantau.",
+      "A": "Opsi ini menyatakan “Sebagian alat ukur termasuk perangkat terpantau”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+      "B": "Opsi ini menyatakan “Tidak dapat diketahui hubungan sensor aktif dan alat ukur”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+      "C": "Opsi ini menyatakan “Semua perangkat terpantau termasuk alat ukur”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+      "D": "Opsi ini menyatakan “Semua alat ukur termasuk perangkat terpantau”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
       "E": "Tepat. Karena semua alat ukur termasuk sensor aktif dan tidak ada sensor aktif yang termasuk perangkat terpantau, maka tidak ada alat ukur yang termasuk perangkat terpantau."
     }
   },
   "SKD26-SET04-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: sensor aktif belum diperiksa.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: sensor aktif belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: sensor aktif belum diperiksa.",
+      "A": "Opsi ini menyatakan “sensor aktif pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “sensor aktif belum diperiksa”.",
+      "B": "Opsi ini menyatakan “Semua sensor aktif tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “sensor aktif belum diperiksa”.",
+      "C": "Opsi ini menyatakan “sensor aktif pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “sensor aktif belum diperiksa”.",
       "D": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: sensor aktif belum diperiksa."
+      "E": "Opsi ini menyatakan “perangkat terpantau tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “sensor aktif belum diperiksa”."
     }
   },
   "SKD26-SET04-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian sensor aktif memenuhi kriteria alat ukur.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian sensor aktif memenuhi kriteria alat ukur.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian sensor aktif memenuhi kriteria alat ukur.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian sensor aktif memenuhi kriteria alat ukur.",
+      "A": "Opsi ini menyatakan “Tidak ada sensor aktif memenuhi kriteria alat ukur”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+      "B": "Opsi ini menyatakan “Semua sensor aktif memenuhi kriteria alat ukur”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+      "C": "Opsi ini menyatakan “Sebagian perangkat terpantau bukan alat ukur”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
+      "D": "Opsi ini menyatakan “Semua alat ukur adalah sensor aktif”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian sensor aktif memenuhi kriteria alat ukur”.",
       "E": "Tepat. Sebagian sensor aktif memiliki karakteristik perangkat terpantau, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C."
     }
   },
   "SKD26-SET04-TIU-023": {
     "option_explanations": {
       "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur tidak termasuk sensor aktif.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur tidak termasuk sensor aktif.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur tidak termasuk sensor aktif.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian alat ukur tidak termasuk sensor aktif."
+      "B": "Opsi ini menyatakan “Semua perangkat terpantau termasuk sensor aktif”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+      "C": "Opsi ini menyatakan “Semua alat ukur termasuk sensor aktif”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+      "D": "Opsi ini menyatakan “Sebagian sensor aktif termasuk alat ukur”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur tidak termasuk sensor aktif”.",
+      "E": "Opsi ini menyatakan “Tidak ada alat ukur yang termasuk perangkat terpantau”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian alat ukur tidak termasuk sensor aktif”."
     }
   },
   "SKD26-SET04-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis data pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis data pada posisi yang ditanyakan.",
+      "A": "Opsi “Penyusunan laporan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengumpulan data → Pembersihan data → Analisis data → Penyusunan laporan; posisi yang diminta ditempati oleh “Analisis data”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengumpulan data → Pembersihan data → Analisis data → Penyusunan laporan; posisi yang diminta ditempati oleh “Analisis data”.",
       "C": "Tepat. Ketentuan membentuk urutan tunggal: Pengumpulan data → Pembersihan data → Analisis data → Penyusunan laporan. Karena itu tahap ketiga adalah Analisis data.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis data pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis data pada posisi yang ditanyakan."
+      "D": "Opsi “Pengumpulan data” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengumpulan data → Pembersihan data → Analisis data → Penyusunan laporan; posisi yang diminta ditempati oleh “Analisis data”.",
+      "E": "Opsi “Pembersihan data” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengumpulan data → Pembersihan data → Analisis data → Penyusunan laporan; posisi yang diminta ditempati oleh “Analisis data”."
     }
   },
   "SKD26-SET04-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Dodi pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Dodi”.",
       "B": "Tepat. Urutan yang memenuhi semua syarat adalah Lina, Dodi, Fani, lalu Gita. Dengan demikian peserta pada giliran kedua adalah Dodi.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Dodi pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Dodi pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Dodi pada posisi yang ditanyakan."
+      "C": "Opsi “Lina” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Dodi”.",
+      "D": "Opsi “Fani” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Dodi”.",
+      "E": "Opsi “Gita” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Dodi”."
     }
   },
   "SKD26-SET04-TIU-026": {
     "option_explanations": {
       "A": "Tepat. Kombinasi audit data, validasi dokumen, dan pelatihan operator memenuhi seluruh syarat: audit data terpilih, ada validasi dokumen, tidak ada perbaikan aplikasi sehingga syarat tambahan pelatihan operator tidak terpicu, dan validasi dokumen tidak digabung dengan pengadaan alat. Opsi lain melanggar setidaknya satu ketentuan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan audit data, validasi dokumen, dan pelatihan operator pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan audit data, validasi dokumen, dan pelatihan operator pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan audit data, validasi dokumen, dan pelatihan operator pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan audit data, validasi dokumen, dan pelatihan operator pada posisi yang ditanyakan."
+      "B": "Opsi “audit data, validasi dokumen, dan perbaikan aplikasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “audit data, validasi dokumen, dan pelatihan operator”.",
+      "C": "Opsi “validasi dokumen, perbaikan aplikasi, dan pelatihan operator” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “audit data, validasi dokumen, dan pelatihan operator”.",
+      "D": "Opsi “audit data, pelatihan operator, dan pengadaan alat” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “audit data, validasi dokumen, dan pelatihan operator”.",
+      "E": "Opsi “audit data, validasi dokumen, dan pengadaan alat” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “audit data, validasi dokumen, dan pelatihan operator”."
     }
   },
   "SKD26-SET04-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "E": "Tepat. Karena meja 2 sudah ditempati Dina, pasangan Eko–Fani tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Gilang menempati meja 1."
     }
   },
   "SKD26-SET04-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 76.",
+      "A": "Opsi 78 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 76; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 56, nilai berikutnya adalah 76.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 76.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 76.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 76."
+      "C": "Opsi 83 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 76; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 71 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 76; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 88 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 76; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-029": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 96, nilai berikutnya adalah 192.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 192."
+      "B": "Opsi 199 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 187 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 204 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 194 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 192; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 191.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 191.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 191.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 191.",
+      "A": "Opsi 198 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 191; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 186 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 191; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 203 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 191; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 193 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 191; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 95, nilai berikutnya adalah 191."
     }
   },
   "SKD26-SET04-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 13.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 13.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 13.",
+      "A": "Opsi 8 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 13; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 13; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 15 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 13; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 30, nilai berikutnya adalah 13.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 13."
+      "E": "Opsi 20 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 13; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET04-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
+      "A": "Opsi ← menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↑ menjadi ↖). Terapkan rotasi yang sama pada ↙, hasilnya ↓. Hasil transformasi yang konsisten adalah ↓, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi → menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↑ menjadi ↖). Terapkan rotasi yang sama pada ↙, hasilnya ↓. Hasil transformasi yang konsisten adalah ↓, sehingga arah pada opsi ini tidak tepat.",
       "C": "Tepat. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↑ menjadi ↖). Terapkan rotasi yang sama pada ↙, hasilnya ↓.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓."
+      "D": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↑ menjadi ↖). Terapkan rotasi yang sama pada ↙, hasilnya ↓. Hasil transformasi yang konsisten adalah ↓, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↘ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↑ menjadi ↖). Terapkan rotasi yang sama pada ↙, hasilnya ↓. Hasil transformasi yang konsisten adalah ↓, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET04-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◇◇◇◇◇◇.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◇◇◇◇◇◇.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◇◇◇◇◇◇.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◇◇◇◇◇◇.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ◇◇◇◇◇◇.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok berikutnya harus sama dengan ◇◇◇◇◇◇.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok berikutnya harus sama dengan ◇◇◇◇◇◇.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇. Kelompok berikutnya harus sama dengan ◇◇◇◇◇◇.",
       "E": "Tepat. Bentuk bergantian antara ◆ dan ◇, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ◆, berikutnya enam ◇."
     }
   },
   "SKD26-SET04-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◆◇◇◇.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◆◇◇◇.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◆◇◇◇.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ◆◇◇◇.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ◆ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ◆◇◇◇.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ◆ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ◆◇◇◇.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ◆ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ◆◇◇◇.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ◆ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ◆◇◇◇.",
       "E": "Tepat. Simbol ◆ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan."
     }
   },
   "SKD26-SET04-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △.",
+      "A": "Opsi ini memakai simbol lingkaran kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga kosong. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ○ tidak sesuai.",
+      "B": "Opsi ini memakai simbol persegi kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga kosong. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan □ tidak sesuai.",
       "C": "Tepat. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan △."
+      "D": "Opsi ini memakai simbol ◇, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga kosong. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ◇ tidak sesuai.",
+      "E": "Opsi ini memakai simbol lingkaran hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol segitiga kosong. Setiap baris menggeser urutan bentuk satu posisi ke kiri: ○, △, □ lalu △, □, ○ lalu □, ○, △. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ● tidak sesuai."
     }
   },
   "SKD26-SET05-TWK-001": {
@@ -2570,317 +2570,317 @@
   },
   "SKD26-SET05-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
+      "A": "Opsi 56 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 8. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 8. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 62 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 8. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 37 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 8. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Setiap suku bertambah 8. Setelah 41, suku berikutnya adalah 41 + 8 = 49."
     }
   },
   "SKD26-SET05-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96.",
+      "A": "Opsi 109 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 91 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 84 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Setiap suku dikalikan 2. Suku berikutnya adalah 48 × 2 = 96.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 96."
+      "E": "Opsi 103 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 96; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET05-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 34.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 34.",
+      "A": "Opsi 41 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 34; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 47 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 34; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 34.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 34."
+      "D": "Opsi 22 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 34; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 29 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 34. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 34; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET05-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 66. Nilai 54 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 66. Nilai 79 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 54 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 440 = 66 berkas. Hasil yang benar adalah 66.",
+      "B": "Nilai 79 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 440 = 66 berkas. Hasil yang benar adalah 66.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 440 = 66 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 66. Nilai 73 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 66. Nilai 61 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 73 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 440 = 66 berkas. Hasil yang benar adalah 66.",
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 440 = 66 berkas. Hasil yang benar adalah 66."
     }
   },
   "SKD26-SET05-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 280. Nilai 275 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 275 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 280. Nilai 268 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 280. Nilai 287 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 280. Nilai 293 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
+      "D": "Nilai 287 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280.",
+      "E": "Nilai 293 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 350 × 80% = 280 permohonan. Hasil yang benar adalah 280."
     }
   },
   "SKD26-SET05-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 93. Nilai 100 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 93. Nilai 81 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 93. Nilai 106 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 93. Nilai 88 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 100 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+      "B": "Nilai 81 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+      "C": "Nilai 106 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
+      "D": "Nilai 88 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas. Hasil yang benar adalah 93.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 372 = 93 berkas."
     }
   },
   "SKD26-SET05-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 286 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 286 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 261 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 268 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 280 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
+      "D": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273.",
+      "E": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 390 × 70% = 273 permohonan. Hasil yang benar adalah 273."
     }
   },
   "SKD26-SET05-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 147. Nilai 135 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 147. Nilai 160 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 135 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
+      "B": "Nilai 160 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 147. Nilai 142 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 147. Nilai 154 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 142 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147.",
+      "E": "Nilai 154 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 420 = 147 berkas. Hasil yang benar adalah 147."
     }
   },
   "SKD26-SET05-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 259 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 259 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 252 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 277 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 264. Nilai 271 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 252 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
+      "D": "Nilai 277 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264.",
+      "E": "Nilai 271 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 440 × 60% = 264 permohonan. Hasil yang benar adalah 264."
     }
   },
   "SKD26-SET05-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 arsip. Hasil yang benar adalah 8.",
+      "B": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 arsip. Hasil yang benar adalah 8.",
       "C": "Tepat. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 arsip.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8."
+      "D": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 arsip. Hasil yang benar adalah 8.",
+      "E": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 arsip. Hasil yang benar adalah 8."
     }
   },
   "SKD26-SET05-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 55/11 = 5; kelompok A = 3 × 5 = 15 arsip. Hasil yang benar adalah 15.",
+      "B": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 55/11 = 5; kelompok A = 3 × 5 = 15 arsip. Hasil yang benar adalah 15.",
+      "C": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 55/11 = 5; kelompok A = 3 × 5 = 15 arsip. Hasil yang benar adalah 15.",
+      "D": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 55/11 = 5; kelompok A = 3 × 5 = 15 arsip. Hasil yang benar adalah 15.",
       "E": "Tepat. Total bagian = 11. Satu bagian = 55/11 = 5; kelompok A = 3 × 5 = 15 arsip."
     }
   },
   "SKD26-SET05-TIU-012": {
     "option_explanations": {
       "A": "Tepat. Total bagian = 7. Satu bagian = 42/7 = 6; kelompok A = 4 × 6 = 24 arsip.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "B": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 42/7 = 6; kelompok A = 4 × 6 = 24 arsip. Hasil yang benar adalah 24.",
+      "C": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 42/7 = 6; kelompok A = 4 × 6 = 24 arsip. Hasil yang benar adalah 24.",
+      "D": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 42/7 = 6; kelompok A = 4 × 6 = 24 arsip. Hasil yang benar adalah 24.",
+      "E": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 42/7 = 6; kelompok A = 4 × 6 = 24 arsip. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET05-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 63/9 = 7; kelompok A = 5 × 7 = 35 arsip. Hasil yang benar adalah 35.",
+      "B": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 63/9 = 7; kelompok A = 5 × 7 = 35 arsip. Hasil yang benar adalah 35.",
       "C": "Tepat. Total bagian = 9. Satu bagian = 63/9 = 7; kelompok A = 5 × 7 = 35 arsip.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "D": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 63/9 = 7; kelompok A = 5 × 7 = 35 arsip. Hasil yang benar adalah 35.",
+      "E": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 63/9 = 7; kelompok A = 5 × 7 = 35 arsip. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET05-TIU-014": {
     "option_explanations": {
       "A": "Tepat. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 arsip.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "B": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 arsip. Hasil yang benar adalah 48.",
+      "C": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 arsip. Hasil yang benar adalah 48.",
+      "D": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 arsip. Hasil yang benar adalah 48.",
+      "E": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 88/11 = 8; kelompok A = 6 × 8 = 48 arsip. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET05-TIU-015": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari."
+      "B": "Waktu pada opsi 1.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 1.20 hari.",
+      "C": "Waktu pada opsi 2.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.60 hari.",
+      "D": "Waktu pada opsi 2.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.10 hari.",
+      "E": "Waktu pada opsi 3.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 3.10 hari."
     }
   },
   "SKD26-SET05-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
+      "A": "Waktu pada opsi 2.71 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.71 hari.",
       "B": "Tepat. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari."
+      "C": "Waktu pada opsi 2.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.21 hari.",
+      "D": "Waktu pada opsi 3.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 3.21 hari.",
+      "E": "Waktu pada opsi 1.31 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 1.31 hari."
     }
   },
   "SKD26-SET05-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
+      "A": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
+      "B": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari.",
+      "C": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari.",
       "D": "Tepat. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari."
+      "E": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari."
     }
   },
   "SKD26-SET05-TIU-018": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.08 hari hari."
+      "B": "Waktu pada opsi 4.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.58 hari.",
+      "C": "Waktu pada opsi 4.08 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 4.08 hari.",
+      "D": "Waktu pada opsi 2.68 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 2.68 hari.",
+      "E": "Waktu pada opsi 3.58 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/8 = (13)/40 pekerjaan per hari. Waktu = 40/13 = 3.08 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.08 hari, bukan 3.58 hari."
     }
   },
   "SKD26-SET05-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
+      "A": "Opsi ini menyatakan “Semua pegawai memenuhi kriteria pelatihan lanjutan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
       "B": "Tepat. Sebagian pegawai termasuk peserta tersertifikasi, dan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan; maka sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai memenuhi kriteria pelatihan lanjutan."
+      "C": "Opsi ini menyatakan “Semua pelatihan lanjutan termasuk pegawai”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
+      "D": "Opsi ini menyatakan “Tidak ada pegawai yang memenuhi kriteria pelatihan lanjutan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
+      "E": "Opsi ini menyatakan “Sebagian peserta tersertifikasi bukan pelatihan lanjutan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”."
     }
   },
   "SKD26-SET05-TIU-020": {
     "option_explanations": {
       "A": "Tepat. Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai yang termasuk pelatihan lanjutan.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai yang termasuk pelatihan lanjutan.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai yang termasuk pelatihan lanjutan.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pegawai yang termasuk pelatihan lanjutan."
+      "B": "Opsi ini menyatakan “Semua pelatihan lanjutan termasuk pegawai”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+      "C": "Opsi ini menyatakan “Sebagian pegawai termasuk pelatihan lanjutan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+      "D": "Opsi ini menyatakan “Semua pegawai termasuk pelatihan lanjutan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+      "E": "Opsi ini menyatakan “Tidak dapat diketahui hubungan peserta tersertifikasi dan pegawai”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”."
     }
   },
   "SKD26-SET05-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peserta tersertifikasi belum diperiksa.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peserta tersertifikasi belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peserta tersertifikasi belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peserta tersertifikasi belum diperiksa.",
+      "A": "Opsi ini menyatakan “peserta tersertifikasi pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peserta tersertifikasi belum diperiksa”.",
+      "B": "Opsi ini menyatakan “pelatihan lanjutan tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peserta tersertifikasi belum diperiksa”.",
+      "C": "Opsi ini menyatakan “peserta tersertifikasi pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peserta tersertifikasi belum diperiksa”.",
+      "D": "Opsi ini menyatakan “Semua peserta tersertifikasi tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peserta tersertifikasi belum diperiksa”.",
       "E": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten."
     }
   },
   "SKD26-SET05-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peserta tersertifikasi memenuhi kriteria pegawai.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peserta tersertifikasi memenuhi kriteria pegawai.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peserta tersertifikasi memenuhi kriteria pegawai.",
+      "A": "Opsi ini menyatakan “Semua pegawai adalah peserta tersertifikasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
+      "B": "Opsi ini menyatakan “Semua peserta tersertifikasi memenuhi kriteria pegawai”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
+      "C": "Opsi ini menyatakan “Sebagian pelatihan lanjutan bukan pegawai”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”.",
       "D": "Tepat. Sebagian peserta tersertifikasi memiliki karakteristik pelatihan lanjutan, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peserta tersertifikasi memenuhi kriteria pegawai."
+      "E": "Opsi ini menyatakan “Tidak ada peserta tersertifikasi memenuhi kriteria pegawai”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peserta tersertifikasi memenuhi kriteria pegawai”."
     }
   },
   "SKD26-SET05-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai tidak termasuk peserta tersertifikasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai tidak termasuk peserta tersertifikasi.",
+      "A": "Opsi ini menyatakan “Sebagian peserta tersertifikasi termasuk pegawai”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
+      "B": "Opsi ini menyatakan “Semua pegawai termasuk peserta tersertifikasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
       "C": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai tidak termasuk peserta tersertifikasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pegawai tidak termasuk peserta tersertifikasi."
+      "D": "Opsi ini menyatakan “Semua pelatihan lanjutan termasuk peserta tersertifikasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”.",
+      "E": "Opsi ini menyatakan “Tidak ada pegawai yang termasuk pelatihan lanjutan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pegawai tidak termasuk peserta tersertifikasi”."
     }
   },
   "SKD26-SET05-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Pengesahan pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pendaftaran → Pemeriksaan syarat → Pengesahan → Pengumuman; posisi yang diminta ditempati oleh “Pengesahan”.",
       "B": "Tepat. Ketentuan membentuk urutan tunggal: Pendaftaran → Pemeriksaan syarat → Pengesahan → Pengumuman. Karena itu tahap ketiga adalah Pengesahan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Pengesahan pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Pengesahan pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Pengesahan pada posisi yang ditanyakan."
+      "C": "Opsi “Pendaftaran” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pendaftaran → Pemeriksaan syarat → Pengesahan → Pengumuman; posisi yang diminta ditempati oleh “Pengesahan”.",
+      "D": "Opsi “Pemeriksaan syarat” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pendaftaran → Pemeriksaan syarat → Pengesahan → Pengumuman; posisi yang diminta ditempati oleh “Pengesahan”.",
+      "E": "Opsi “Pengumuman” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pendaftaran → Pemeriksaan syarat → Pengesahan → Pengumuman; posisi yang diminta ditempati oleh “Pengesahan”."
     }
   },
   "SKD26-SET05-TIU-025": {
     "option_explanations": {
       "A": "Tepat. Urutan yang memenuhi semua syarat adalah Raka, Sari, Tono, lalu Vina. Dengan demikian peserta pada giliran kedua adalah Sari.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Sari pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Sari pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Sari pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Sari pada posisi yang ditanyakan."
+      "B": "Opsi “Raka” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Sari”.",
+      "C": "Opsi “Tono” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Sari”.",
+      "D": "Opsi “Vina” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Sari”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Sari”."
     }
   },
   "SKD26-SET05-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan penguatan arsip, verifikasi data, dan penyusunan panduan pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan penguatan arsip, verifikasi data, dan penyusunan panduan pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan penguatan arsip, verifikasi data, dan penyusunan panduan pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan penguatan arsip, verifikasi data, dan penyusunan panduan pada posisi yang ditanyakan.",
+      "A": "Opsi “penguatan arsip, verifikasi data, dan pelayanan keliling” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “penguatan arsip, verifikasi data, dan penyusunan panduan”.",
+      "B": "Opsi “verifikasi data, pelayanan keliling, dan penyusunan panduan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “penguatan arsip, verifikasi data, dan penyusunan panduan”.",
+      "C": "Opsi “penguatan arsip, penyusunan panduan, dan kampanye publik” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “penguatan arsip, verifikasi data, dan penyusunan panduan”.",
+      "D": "Opsi “penguatan arsip, verifikasi data, dan kampanye publik” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “penguatan arsip, verifikasi data, dan penyusunan panduan”.",
       "E": "Tepat. Kombinasi penguatan arsip, verifikasi data, dan penyusunan panduan memenuhi seluruh syarat: penguatan arsip terpilih, ada verifikasi data, tidak ada pelayanan keliling sehingga syarat tambahan penyusunan panduan tidak terpicu, dan verifikasi data tidak digabung dengan kampanye publik. Opsi lain melanggar setidaknya satu ketentuan."
     }
   },
   "SKD26-SET05-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "D": "Tepat. Karena meja 2 sudah ditempati Hadi, pasangan Intan–Joko tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Kirana menempati meja 1.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "E": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET05-TIU-028": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 57, nilai berikutnya adalah 77.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 77.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 77.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 77.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 77."
+      "B": "Opsi 84 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 77; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 72 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 77; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 89 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 77; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 79 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 77; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET05-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 224.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 224.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 224.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 224.",
+      "A": "Opsi 231 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 224; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 219 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 224; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 236 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 224; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 226 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 224; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 112, nilai berikutnya adalah 224."
     }
   },
   "SKD26-SET05-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 223.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 223.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 223.",
+      "A": "Opsi 218 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 223; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 235 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 223; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 225 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 223; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 111, nilai berikutnya adalah 223.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 223."
+      "E": "Opsi 230 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 223; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET05-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 14.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 14.",
+      "A": "Opsi 26 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 14; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 16 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 14; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 31, nilai berikutnya adalah 14.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 14.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 14."
+      "D": "Opsi 21 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 14; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 9 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 14; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET05-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
+      "A": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° berlawanan arah jarum jam (→ menjadi ↑). Terapkan rotasi yang sama pada ↑, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
       "B": "Tepat. Pasangan pertama menunjukkan rotasi 90° berlawanan arah jarum jam (→ menjadi ↑). Terapkan rotasi yang sama pada ↑, hasilnya ←.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←."
+      "C": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° berlawanan arah jarum jam (→ menjadi ↑). Terapkan rotasi yang sama pada ↑, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "D": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° berlawanan arah jarum jam (→ menjadi ↑). Terapkan rotasi yang sama pada ↑, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° berlawanan arah jarum jam (→ menjadi ↑). Terapkan rotasi yang sama pada ↑, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET05-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☆☆☆☆☆☆.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok berikutnya harus sama dengan ☆☆☆☆☆☆.",
       "B": "Tepat. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☆☆☆☆☆☆.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☆☆☆☆☆☆.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☆☆☆☆☆☆."
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok berikutnya harus sama dengan ☆☆☆☆☆☆.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ☆☆☆☆☆☆.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ★ dan ☆, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ★, berikutnya enam ☆. Kelompok berikutnya harus sama dengan ☆☆☆☆☆☆."
     }
   },
   "SKD26-SET05-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ★☆☆☆.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ★☆☆☆.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ★ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ★☆☆☆.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ★ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ★☆☆☆.",
       "C": "Tepat. Simbol ★ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ★☆☆☆.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ★☆☆☆."
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ★ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ★☆☆☆.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ★ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ★☆☆☆."
     }
   },
   "SKD26-SET05-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
+      "A": "Opsi ini memakai simbol ↙, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↓. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↙ tidak sesuai.",
       "B": "Tepat. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↓."
+      "C": "Opsi ini memakai simbol →, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↓. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan → tidak sesuai.",
+      "D": "Opsi ini memakai simbol ↘, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↓. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↘ tidak sesuai.",
+      "E": "Opsi ini memakai simbol ←, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↓. Arah panah bertambah 45° searah jarum jam pada setiap langkah. Setelah → dan ↘, arah berikutnya adalah ↓. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ← tidak sesuai."
     }
   },
   "SKD26-SET06-TWK-001": {
@@ -3155,317 +3155,317 @@
   },
   "SKD26-SET06-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25.",
+      "A": "Opsi 13 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 20 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Setiap suku bertambah 3. Setelah 22, suku berikutnya adalah 22 + 3 = 25.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 25."
+      "E": "Opsi 32 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 25; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-002": {
     "option_explanations": {
       "A": "Tepat. Setiap suku dikalikan 3. Suku berikutnya adalah 324 × 3 = 972.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 972.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 972.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 972.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 972."
+      "B": "Opsi 979 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 972; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 985 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 972; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 960 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 972; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 967 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 972; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 29.",
+      "A": "Opsi 24 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 29; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 29.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 29.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 29."
+      "C": "Opsi 17 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 29; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 36 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 29; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 42 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 29. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 29; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 51. Nilai 64 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 51. Nilai 58 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 51. Nilai 46 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 51. Nilai 39 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+      "B": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+      "C": "Nilai 46 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
+      "D": "Nilai 39 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas. Hasil yang benar adalah 51.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 340 = 51 berkas."
     }
   },
   "SKD26-SET06-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 292. Nilai 299 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 292. Nilai 287 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 292. Nilai 305 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 292. Nilai 280 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 299 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+      "B": "Nilai 287 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+      "C": "Nilai 305 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
+      "D": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan. Hasil yang benar adalah 292.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 365 × 80% = 292 permohonan."
     }
   },
   "SKD26-SET06-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 97. Nilai 110 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 97. Nilai 104 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 97. Nilai 92 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 97. Nilai 85 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 110 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+      "B": "Nilai 104 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+      "C": "Nilai 92 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
+      "D": "Nilai 85 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas. Hasil yang benar adalah 97.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 388 = 97 berkas."
     }
   },
   "SKD26-SET06-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 287. Nilai 282 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 282 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 287. Nilai 294 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 287. Nilai 300 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 287. Nilai 275 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 294 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
+      "D": "Nilai 300 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287.",
+      "E": "Nilai 275 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 410 × 70% = 287 permohonan. Hasil yang benar adalah 287."
     }
   },
   "SKD26-SET06-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 154. Nilai 167 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 167 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 154. Nilai 161 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 154. Nilai 149 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 154. Nilai 142 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 161 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+      "D": "Nilai 149 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154.",
+      "E": "Nilai 142 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 440 = 154 berkas. Hasil yang benar adalah 154."
     }
   },
   "SKD26-SET06-TIU-009": {
     "option_explanations": {
       "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 261 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 280 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 268 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 273. Nilai 286 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 261 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+      "C": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+      "D": "Nilai 268 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273.",
+      "E": "Nilai 286 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 455 × 60% = 273 permohonan. Hasil yang benar adalah 273."
     }
   },
   "SKD26-SET06-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 tiket. Hasil yang benar adalah 15.",
+      "B": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 tiket. Hasil yang benar adalah 15.",
+      "C": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 tiket. Hasil yang benar adalah 15.",
+      "D": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 tiket. Hasil yang benar adalah 15.",
       "E": "Tepat. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 tiket."
     }
   },
   "SKD26-SET06-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 48/8 = 6; kelompok A = 4 × 6 = 24 tiket. Hasil yang benar adalah 24.",
       "B": "Tepat. Total bagian = 8. Satu bagian = 48/8 = 6; kelompok A = 4 × 6 = 24 tiket.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "C": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 48/8 = 6; kelompok A = 4 × 6 = 24 tiket. Hasil yang benar adalah 24.",
+      "D": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 48/8 = 6; kelompok A = 4 × 6 = 24 tiket. Hasil yang benar adalah 24.",
+      "E": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 48/8 = 6; kelompok A = 4 × 6 = 24 tiket. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET06-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 70/10 = 7; kelompok A = 5 × 7 = 35 tiket. Hasil yang benar adalah 35.",
       "B": "Tepat. Total bagian = 10. Satu bagian = 70/10 = 7; kelompok A = 5 × 7 = 35 tiket.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "C": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 70/10 = 7; kelompok A = 5 × 7 = 35 tiket. Hasil yang benar adalah 35.",
+      "D": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 70/10 = 7; kelompok A = 5 × 7 = 35 tiket. Hasil yang benar adalah 35.",
+      "E": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 70/10 = 7; kelompok A = 5 × 7 = 35 tiket. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET06-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 96/12 = 8; kelompok A = 6 × 8 = 48 tiket. Hasil yang benar adalah 48.",
+      "B": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 96/12 = 8; kelompok A = 6 × 8 = 48 tiket. Hasil yang benar adalah 48.",
+      "C": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 96/12 = 8; kelompok A = 6 × 8 = 48 tiket. Hasil yang benar adalah 48.",
       "D": "Tepat. Total bagian = 12. Satu bagian = 96/12 = 8; kelompok A = 6 × 8 = 48 tiket.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 96/12 = 8; kelompok A = 6 × 8 = 48 tiket. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET06-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 tiket. Hasil yang benar adalah 8.",
+      "B": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 tiket. Hasil yang benar adalah 8.",
+      "C": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 tiket. Hasil yang benar adalah 8.",
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 tiket. Hasil yang benar adalah 8.",
       "E": "Tepat. Total bagian = 9. Satu bagian = 36/9 = 4; kelompok A = 2 × 4 = 8 tiket."
     }
   },
   "SKD26-SET06-TIU-015": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari."
+      "B": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.50 hari.",
+      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 3.00 hari.",
+      "D": "Waktu pada opsi 1.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 1.10 hari.",
+      "E": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.00 hari."
     }
   },
   "SKD26-SET06-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
+      "A": "Waktu pada opsi 1.82 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 1.82 hari.",
+      "B": "Waktu pada opsi 2.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 2.72 hari.",
       "C": "Tepat. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari."
+      "D": "Waktu pada opsi 3.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.72 hari.",
+      "E": "Waktu pada opsi 3.22 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.22 hari."
     }
   },
   "SKD26-SET06-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
+      "A": "Waktu pada opsi 3.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.42 hari.",
+      "B": "Waktu pada opsi 2.52 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 2.52 hari.",
       "C": "Tepat. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari."
+      "D": "Waktu pada opsi 4.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 4.42 hari.",
+      "E": "Waktu pada opsi 3.92 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.92 hari."
     }
   },
   "SKD26-SET06-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
+      "A": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari.",
+      "B": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari.",
+      "C": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
       "D": "Tepat. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari."
+      "E": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/3 = (9)/18 pekerjaan per hari. Waktu = 18/9 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari."
     }
   },
   "SKD26-SET06-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas memenuhi kriteria barang berstandar.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas memenuhi kriteria barang berstandar.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas memenuhi kriteria barang berstandar.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas memenuhi kriteria barang berstandar.",
+      "A": "Opsi ini menyatakan “Tidak ada komoditas yang memenuhi kriteria barang berstandar”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+      "B": "Opsi ini menyatakan “Semua komoditas memenuhi kriteria barang berstandar”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+      "C": "Opsi ini menyatakan “Semua barang berstandar termasuk komoditas”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
+      "D": "Opsi ini menyatakan “Sebagian produk lokal bukan barang berstandar”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
       "E": "Tepat. Sebagian komoditas termasuk produk lokal, dan semua produk lokal memenuhi kriteria barang berstandar; maka sebagian komoditas memenuhi kriteria barang berstandar."
     }
   },
   "SKD26-SET06-TIU-020": {
     "option_explanations": {
       "A": "Tepat. Karena semua komoditas termasuk produk lokal dan tidak ada produk lokal yang termasuk barang berstandar, maka tidak ada komoditas yang termasuk barang berstandar.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada komoditas yang termasuk barang berstandar.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada komoditas yang termasuk barang berstandar.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada komoditas yang termasuk barang berstandar.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada komoditas yang termasuk barang berstandar."
+      "B": "Opsi ini menyatakan “Sebagian komoditas termasuk barang berstandar”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+      "C": "Opsi ini menyatakan “Semua barang berstandar termasuk komoditas”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+      "D": "Opsi ini menyatakan “Tidak dapat diketahui hubungan produk lokal dan komoditas”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+      "E": "Opsi ini menyatakan “Semua komoditas termasuk barang berstandar”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada komoditas yang termasuk barang berstandar”."
     }
   },
   "SKD26-SET06-TIU-021": {
     "option_explanations": {
       "A": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: produk lokal belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: produk lokal belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: produk lokal belum diperiksa.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: produk lokal belum diperiksa."
+      "B": "Opsi ini menyatakan “produk lokal pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “produk lokal belum diperiksa”.",
+      "C": "Opsi ini menyatakan “produk lokal pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “produk lokal belum diperiksa”.",
+      "D": "Opsi ini menyatakan “Semua produk lokal tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “produk lokal belum diperiksa”.",
+      "E": "Opsi ini menyatakan “barang berstandar tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “produk lokal belum diperiksa”."
     }
   },
   "SKD26-SET06-TIU-022": {
     "option_explanations": {
       "A": "Tepat. Sebagian produk lokal memiliki karakteristik barang berstandar, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian produk lokal memenuhi kriteria komoditas.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian produk lokal memenuhi kriteria komoditas.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian produk lokal memenuhi kriteria komoditas.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian produk lokal memenuhi kriteria komoditas."
+      "B": "Opsi ini menyatakan “Tidak ada produk lokal memenuhi kriteria komoditas”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”.",
+      "C": "Opsi ini menyatakan “Sebagian barang berstandar bukan komoditas”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”.",
+      "D": "Opsi ini menyatakan “Semua komoditas adalah produk lokal”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”.",
+      "E": "Opsi ini menyatakan “Semua produk lokal memenuhi kriteria komoditas”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian produk lokal memenuhi kriteria komoditas”."
     }
   },
   "SKD26-SET06-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas tidak termasuk produk lokal.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas tidak termasuk produk lokal.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas tidak termasuk produk lokal.",
+      "A": "Opsi ini menyatakan “Tidak ada komoditas yang termasuk barang berstandar”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas tidak termasuk produk lokal”.",
+      "B": "Opsi ini menyatakan “Semua barang berstandar termasuk produk lokal”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas tidak termasuk produk lokal”.",
+      "C": "Opsi ini menyatakan “Sebagian produk lokal termasuk komoditas”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas tidak termasuk produk lokal”.",
       "D": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian komoditas tidak termasuk produk lokal."
+      "E": "Opsi ini menyatakan “Semua komoditas termasuk produk lokal”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian komoditas tidak termasuk produk lokal”."
     }
   },
   "SKD26-SET06-TIU-024": {
     "option_explanations": {
       "A": "Tepat. Ketentuan membentuk urutan tunggal: Penerimaan usulan → Telaah teknis → Persetujuan → Pelaksanaan. Karena itu tahap ketiga adalah Persetujuan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Persetujuan pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Persetujuan pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Persetujuan pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Persetujuan pada posisi yang ditanyakan."
+      "B": "Opsi “Penerimaan usulan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan usulan → Telaah teknis → Persetujuan → Pelaksanaan; posisi yang diminta ditempati oleh “Persetujuan”.",
+      "C": "Opsi “Telaah teknis” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan usulan → Telaah teknis → Persetujuan → Pelaksanaan; posisi yang diminta ditempati oleh “Persetujuan”.",
+      "D": "Opsi “Pelaksanaan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan usulan → Telaah teknis → Persetujuan → Pelaksanaan; posisi yang diminta ditempati oleh “Persetujuan”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan usulan → Telaah teknis → Persetujuan → Pelaksanaan; posisi yang diminta ditempati oleh “Persetujuan”."
     }
   },
   "SKD26-SET06-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Caca pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Caca pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Caca pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Caca pada posisi yang ditanyakan.",
+      "A": "Opsi “Beni” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Caca”.",
+      "B": "Opsi “Dira” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Caca”.",
+      "C": "Opsi “Eko” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Caca”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Caca”.",
       "E": "Tepat. Urutan yang memenuhi semua syarat adalah Beni, Caca, Dira, lalu Eko. Dengan demikian peserta pada giliran kedua adalah Caca."
     }
   },
   "SKD26-SET06-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan pada posisi yang ditanyakan.",
+      "A": "Opsi “konsultasi warga, perbaikan fasilitas, dan sosialisasi kebijakan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan”.",
+      "B": "Opsi “pemetaan kebutuhan, sosialisasi kebijakan, dan pengadaan kendaraan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan”.",
+      "C": "Opsi “pemetaan kebutuhan, konsultasi warga, dan pengadaan kendaraan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan”.",
       "D": "Tepat. Kombinasi pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan memenuhi seluruh syarat: pemetaan kebutuhan terpilih, ada konsultasi warga, tidak ada perbaikan fasilitas sehingga syarat tambahan sosialisasi kebijakan tidak terpicu, dan konsultasi warga tidak digabung dengan pengadaan kendaraan. Opsi lain melanggar setidaknya satu ketentuan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan pada posisi yang ditanyakan."
+      "E": "Opsi “pemetaan kebutuhan, konsultasi warga, dan perbaikan fasilitas” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemetaan kebutuhan, konsultasi warga, dan sosialisasi kebijakan”."
     }
   },
   "SKD26-SET06-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "C": "Tepat. Karena meja 2 sudah ditempati Lukman, pasangan Maya–Nanda tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Oki menempati meja 1.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "D": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET06-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 78.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 78.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 78.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 78.",
+      "A": "Opsi 85 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 78; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 73 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 78; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 90 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 78; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 80 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 78; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 58, nilai berikutnya adalah 78."
     }
   },
   "SKD26-SET06-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 256.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 256.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 256.",
+      "A": "Opsi 251 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 256; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 268 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 256; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 258 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 256; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 128, nilai berikutnya adalah 256.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 256."
+      "E": "Opsi 263 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 256; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 255.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 255.",
+      "A": "Opsi 267 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 255; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 257 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 255; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 127, nilai berikutnya adalah 255.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 255.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 255."
+      "D": "Opsi 262 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 255; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 250 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 255; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 15.",
+      "A": "Opsi 17 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 15; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 32, nilai berikutnya adalah 15.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 15.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 15.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 15."
+      "C": "Opsi 22 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 15; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 10 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 15; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 27 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 15; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET06-TIU-032": {
     "option_explanations": {
       "A": "Tepat. Pasangan pertama menunjukkan rotasi 180° searah jarum jam (↓ menjadi ↑). Terapkan rotasi yang sama pada ↘, hasilnya ↖.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↖.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↖.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↖.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↖."
+      "B": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 180° searah jarum jam (↓ menjadi ↑). Terapkan rotasi yang sama pada ↘, hasilnya ↖. Hasil transformasi yang konsisten adalah ↖, sehingga arah pada opsi ini tidak tepat.",
+      "C": "Opsi ← menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 180° searah jarum jam (↓ menjadi ↑). Terapkan rotasi yang sama pada ↘, hasilnya ↖. Hasil transformasi yang konsisten adalah ↖, sehingga arah pada opsi ini tidak tepat.",
+      "D": "Opsi ↗ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 180° searah jarum jam (↓ menjadi ↑). Terapkan rotasi yang sama pada ↘, hasilnya ↖. Hasil transformasi yang konsisten adalah ↖, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 180° searah jarum jam (↓ menjadi ↑). Terapkan rotasi yang sama pada ↘, hasilnya ↖. Hasil transformasi yang konsisten adalah ↖, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET06-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬡⬡⬡⬡⬡⬡.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬡⬡⬡⬡⬡⬡.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬡⬡⬡⬡⬡⬡.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬡⬡⬡⬡⬡⬡.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok berikutnya harus sama dengan ⬡⬡⬡⬡⬡⬡.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok berikutnya harus sama dengan ⬡⬡⬡⬡⬡⬡.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ⬡⬡⬡⬡⬡⬡.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡. Kelompok berikutnya harus sama dengan ⬡⬡⬡⬡⬡⬡.",
       "E": "Tepat. Bentuk bergantian antara ⬟ dan ⬡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ⬟, berikutnya enam ⬡."
     }
   },
   "SKD26-SET06-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬟⬡⬡⬡.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬟⬡⬡⬡.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬟⬡⬡⬡.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ⬟ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ⬟⬡⬡⬡.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ⬟ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ⬟⬡⬡⬡.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ⬟ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ⬟⬡⬡⬡.",
       "D": "Tepat. Simbol ⬟ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ⬟⬡⬡⬡."
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ⬟ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ⬟⬡⬡⬡."
     }
   },
   "SKD26-SET06-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●.",
+      "A": "Opsi ini memakai simbol persegi hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran hitam. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■ tidak sesuai.",
       "B": "Tepat. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●."
+      "C": "Opsi ini memakai simbol segitiga hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran hitam. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ▲ tidak sesuai.",
+      "D": "Opsi ini memakai simbol lingkaran kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran hitam. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ○ tidak sesuai.",
+      "E": "Opsi ini memakai simbol segitiga kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran hitam. Ketiga bentuk berputar dengan urutan yang sama pada setiap baris. Baris ketiga berisi ▲, ■, sehingga sel terakhir harus ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan △ tidak sesuai."
     }
   },
   "SKD26-SET07-TWK-001": {
@@ -3740,317 +3740,317 @@
   },
   "SKD26-SET07-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31.",
+      "A": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 19 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 26 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Setiap suku bertambah 4. Setelah 27, suku berikutnya adalah 27 + 4 = 31.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 31."
+      "E": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 4. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 31; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
+      "A": "Opsi 155 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 167 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Setiap suku dikalikan 2. Suku berikutnya adalah 80 × 2 = 160.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 160."
+      "D": "Opsi 173 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 148 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 160; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 33.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 33.",
+      "A": "Opsi 46 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 33; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 28 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 33; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 33.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 33."
+      "D": "Opsi 40 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 33; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 21 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 33. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 33; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 54. Nilai 49 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 49 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 54. Nilai 42 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 54. Nilai 61 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 54. Nilai 67 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+      "D": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54.",
+      "E": "Nilai 67 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 360 = 54 berkas. Hasil yang benar adalah 54."
     }
   },
   "SKD26-SET07-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 304. Nilai 292 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 304. Nilai 311 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 292 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
+      "B": "Nilai 311 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
       "C": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 304. Nilai 317 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 304. Nilai 299 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 317 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304.",
+      "E": "Nilai 299 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 380 × 80% = 304 permohonan. Hasil yang benar adalah 304."
     }
   },
   "SKD26-SET07-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 101. Nilai 96 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 101. Nilai 89 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 96 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+      "B": "Nilai 89 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 101. Nilai 114 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 101. Nilai 108 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 114 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101.",
+      "E": "Nilai 108 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 404 = 101 berkas. Hasil yang benar adalah 101."
     }
   },
   "SKD26-SET07-TIU-007": {
     "option_explanations": {
       "A": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 301. Nilai 289 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 301. Nilai 296 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 301. Nilai 314 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 301. Nilai 308 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 289 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+      "C": "Nilai 296 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+      "D": "Nilai 314 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301.",
+      "E": "Nilai 308 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 430 × 70% = 301 permohonan. Hasil yang benar adalah 301."
     }
   },
   "SKD26-SET07-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 161. Nilai 168 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 161. Nilai 156 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 161. Nilai 149 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 168 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
+      "B": "Nilai 156 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
+      "C": "Nilai 149 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161.",
       "D": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 161. Nilai 174 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 174 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 460 = 161 berkas. Hasil yang benar adalah 161."
     }
   },
   "SKD26-SET07-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 285. Nilai 298 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 298 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
       "B": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 285. Nilai 273 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 285. Nilai 292 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 285. Nilai 280 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 273 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
+      "D": "Nilai 292 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285.",
+      "E": "Nilai 280 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 475 × 60% = 285 permohonan. Hasil yang benar adalah 285."
     }
   },
   "SKD26-SET07-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 paket. Hasil yang benar adalah 24.",
+      "B": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 paket. Hasil yang benar adalah 24.",
+      "C": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 paket. Hasil yang benar adalah 24.",
+      "D": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 paket. Hasil yang benar adalah 24.",
       "E": "Tepat. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 paket."
     }
   },
   "SKD26-SET07-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 77/11 = 7; kelompok A = 5 × 7 = 35 paket. Hasil yang benar adalah 35.",
       "B": "Tepat. Total bagian = 11. Satu bagian = 77/11 = 7; kelompok A = 5 × 7 = 35 paket.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 77/11 = 7; kelompok A = 5 × 7 = 35 paket. Hasil yang benar adalah 35.",
+      "D": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 77/11 = 7; kelompok A = 5 × 7 = 35 paket. Hasil yang benar adalah 35.",
+      "E": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 77/11 = 7; kelompok A = 5 × 7 = 35 paket. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET07-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 104/13 = 8; kelompok A = 6 × 8 = 48 paket. Hasil yang benar adalah 48.",
       "B": "Tepat. Total bagian = 13. Satu bagian = 104/13 = 8; kelompok A = 6 × 8 = 48 paket.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "C": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 104/13 = 8; kelompok A = 6 × 8 = 48 paket. Hasil yang benar adalah 48.",
+      "D": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 104/13 = 8; kelompok A = 6 × 8 = 48 paket. Hasil yang benar adalah 48.",
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 104/13 = 8; kelompok A = 6 × 8 = 48 paket. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET07-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 40/10 = 4; kelompok A = 2 × 4 = 8 paket. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 40/10 = 4; kelompok A = 2 × 4 = 8 paket. Hasil yang benar adalah 8.",
+      "C": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 40/10 = 4; kelompok A = 2 × 4 = 8 paket. Hasil yang benar adalah 8.",
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 40/10 = 4; kelompok A = 2 × 4 = 8 paket. Hasil yang benar adalah 8.",
       "E": "Tepat. Total bagian = 10. Satu bagian = 40/10 = 4; kelompok A = 2 × 4 = 8 paket."
     }
   },
   "SKD26-SET07-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 paket. Hasil yang benar adalah 15.",
       "B": "Tepat. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 paket.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "C": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 paket. Hasil yang benar adalah 15.",
+      "D": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 paket. Hasil yang benar adalah 15.",
+      "E": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 30/6 = 5; kelompok A = 3 × 5 = 15 paket. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET07-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari.",
+      "A": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/4 = (8)/16 pekerjaan per hari. Waktu = 16/8 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.50 hari.",
+      "B": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/4 = (8)/16 pekerjaan per hari. Waktu = 16/8 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 3.00 hari.",
+      "C": "Waktu pada opsi 1.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/4 = (8)/16 pekerjaan per hari. Waktu = 16/8 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 1.60 hari.",
       "D": "Tepat. Laju gabungan = 1/4 + 1/4 = (8)/16 pekerjaan per hari. Waktu = 16/8 = 2.00 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.00 hari hari."
+      "E": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/4 = (8)/16 pekerjaan per hari. Waktu = 16/8 = 2.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.00 hari, bukan 2.50 hari."
     }
   },
   "SKD26-SET07-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
+      "A": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 4.23 hari.",
+      "B": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.73 hari.",
       "C": "Tepat. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.73 hari hari."
+      "D": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 2.33 hari.",
+      "E": "Waktu pada opsi 3.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/6 = (11)/30 pekerjaan per hari. Waktu = 30/11 = 2.73 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.73 hari, bukan 3.23 hari."
     }
   },
   "SKD26-SET07-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari.",
+      "A": "Waktu pada opsi 3.03 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.03 hari.",
+      "B": "Waktu pada opsi 4.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.93 hari.",
+      "C": "Waktu pada opsi 3.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 3.93 hari.",
       "D": "Tepat. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.43 hari hari."
+      "E": "Waktu pada opsi 4.43 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/8 = (14)/48 pekerjaan per hari. Waktu = 48/14 = 3.43 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.43 hari, bukan 4.43 hari."
     }
   },
   "SKD26-SET07-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
+      "A": "Waktu pada opsi 2.33 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.33 hari.",
+      "B": "Waktu pada opsi 1.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 1.83 hari.",
       "C": "Tepat. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.33 hari hari."
+      "D": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 2.83 hari.",
+      "E": "Waktu pada opsi 0.93 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/4 = (6)/8 pekerjaan per hari. Waktu = 8/6 = 1.33 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.33 hari, bukan 0.93 hari."
     }
   },
   "SKD26-SET07-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
+      "A": "Opsi ini menyatakan “Tidak ada hasil pemeriksaan yang memenuhi kriteria temuan terdokumentasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
+      "B": "Opsi ini menyatakan “Semua temuan terdokumentasi termasuk hasil pemeriksaan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
+      "C": "Opsi ini menyatakan “Semua hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
       "D": "Tepat. Sebagian hasil pemeriksaan termasuk laporan audit, dan semua laporan audit memenuhi kriteria temuan terdokumentasi; maka sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi."
+      "E": "Opsi ini menyatakan “Sebagian laporan audit bukan temuan terdokumentasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”."
     }
   },
   "SKD26-SET07-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
+      "A": "Opsi ini menyatakan “Tidak dapat diketahui hubungan laporan audit dan hasil pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
       "B": "Tepat. Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi."
+      "C": "Opsi ini menyatakan “Semua temuan terdokumentasi termasuk hasil pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+      "D": "Opsi ini menyatakan “Semua hasil pemeriksaan termasuk temuan terdokumentasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+      "E": "Opsi ini menyatakan “Sebagian hasil pemeriksaan termasuk temuan terdokumentasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”."
     }
   },
   "SKD26-SET07-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: laporan audit belum diperiksa.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: laporan audit belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: laporan audit belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: laporan audit belum diperiksa.",
+      "A": "Opsi ini menyatakan “laporan audit pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “laporan audit belum diperiksa”.",
+      "B": "Opsi ini menyatakan “Semua laporan audit tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “laporan audit belum diperiksa”.",
+      "C": "Opsi ini menyatakan “laporan audit pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “laporan audit belum diperiksa”.",
+      "D": "Opsi ini menyatakan “temuan terdokumentasi tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “laporan audit belum diperiksa”.",
       "E": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten."
     }
   },
   "SKD26-SET07-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
+      "A": "Opsi ini menyatakan “Sebagian temuan terdokumentasi bukan hasil pemeriksaan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
+      "B": "Opsi ini menyatakan “Semua hasil pemeriksaan adalah laporan audit”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
       "C": "Tepat. Sebagian laporan audit memiliki karakteristik temuan terdokumentasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian laporan audit memenuhi kriteria hasil pemeriksaan.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian laporan audit memenuhi kriteria hasil pemeriksaan."
+      "D": "Opsi ini menyatakan “Semua laporan audit memenuhi kriteria hasil pemeriksaan”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”.",
+      "E": "Opsi ini menyatakan “Tidak ada laporan audit memenuhi kriteria hasil pemeriksaan”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian laporan audit memenuhi kriteria hasil pemeriksaan”."
     }
   },
   "SKD26-SET07-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan tidak termasuk laporan audit.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan tidak termasuk laporan audit.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan tidak termasuk laporan audit.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian hasil pemeriksaan tidak termasuk laporan audit.",
+      "A": "Opsi ini menyatakan “Semua hasil pemeriksaan termasuk laporan audit”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+      "B": "Opsi ini menyatakan “Sebagian laporan audit termasuk hasil pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+      "C": "Opsi ini menyatakan “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
+      "D": "Opsi ini menyatakan “Semua temuan terdokumentasi termasuk laporan audit”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian hasil pemeriksaan tidak termasuk laporan audit”.",
       "E": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A."
     }
   },
   "SKD26-SET07-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Konfirmasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Konfirmasi pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Konfirmasi pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Konfirmasi pada posisi yang ditanyakan.",
+      "A": "Opsi “Perekaman” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Perekaman → Pencocokan → Konfirmasi → Penyimpanan; posisi yang diminta ditempati oleh “Konfirmasi”.",
+      "B": "Opsi “Pencocokan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Perekaman → Pencocokan → Konfirmasi → Penyimpanan; posisi yang diminta ditempati oleh “Konfirmasi”.",
+      "C": "Opsi “Penyimpanan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Perekaman → Pencocokan → Konfirmasi → Penyimpanan; posisi yang diminta ditempati oleh “Konfirmasi”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Perekaman → Pencocokan → Konfirmasi → Penyimpanan; posisi yang diminta ditempati oleh “Konfirmasi”.",
       "E": "Tepat. Ketentuan membentuk urutan tunggal: Perekaman → Pencocokan → Konfirmasi → Penyimpanan. Karena itu tahap ketiga adalah Konfirmasi."
     }
   },
   "SKD26-SET07-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Gani pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Gani pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Gani pada posisi yang ditanyakan.",
+      "A": "Opsi “Hana” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Gani”.",
+      "B": "Opsi “Iwan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Gani”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Gani”.",
       "D": "Tepat. Urutan yang memenuhi semua syarat adalah Fira, Gani, Hana, lalu Iwan. Dengan demikian peserta pada giliran kedua adalah Gani.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Gani pada posisi yang ditanyakan."
+      "E": "Opsi “Fira” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Gani”."
     }
   },
   "SKD26-SET07-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan aset, penataan gudang, dan pelatihan staf pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan aset, penataan gudang, dan pelatihan staf pada posisi yang ditanyakan.",
+      "A": "Opsi “pemeriksaan aset, pelatihan staf, dan pengadaan label” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan aset, penataan gudang, dan pelatihan staf”.",
+      "B": "Opsi “pemeriksaan aset, penataan gudang, dan pengadaan label” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan aset, penataan gudang, dan pelatihan staf”.",
       "C": "Tepat. Kombinasi pemeriksaan aset, penataan gudang, dan pelatihan staf memenuhi seluruh syarat: pemeriksaan aset terpilih, ada penataan gudang, tidak ada pembaruan inventaris sehingga syarat tambahan pelatihan staf tidak terpicu, dan penataan gudang tidak digabung dengan pengadaan label. Opsi lain melanggar setidaknya satu ketentuan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan aset, penataan gudang, dan pelatihan staf pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan aset, penataan gudang, dan pelatihan staf pada posisi yang ditanyakan."
+      "D": "Opsi “pemeriksaan aset, penataan gudang, dan pembaruan inventaris” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan aset, penataan gudang, dan pelatihan staf”.",
+      "E": "Opsi “penataan gudang, pembaruan inventaris, dan pelatihan staf” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan aset, penataan gudang, dan pelatihan staf”."
     }
   },
   "SKD26-SET07-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "B": "Tepat. Karena meja 2 sudah ditempati Putra, pasangan Qori–Rina tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Seno menempati meja 1.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "C": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET07-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 79.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 79.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 79.",
+      "A": "Opsi 74 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 79; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 91 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 79; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 81 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 79; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 59, nilai berikutnya adalah 79.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 79."
+      "E": "Opsi 86 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 79; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 288.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 288.",
+      "A": "Opsi 300 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 288; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 290 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 288; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 144, nilai berikutnya adalah 288.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 288.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 288."
+      "D": "Opsi 295 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 288; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 283 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 288; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 287.",
+      "A": "Opsi 289 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 287; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 143, nilai berikutnya adalah 287.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 287.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 287.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 287."
+      "C": "Opsi 294 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 287; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 282 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 287; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 299 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 287; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-031": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 33, nilai berikutnya adalah 16.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 16.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 16.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 16.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 16."
+      "B": "Opsi 23 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 16; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 11 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 16; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 28 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 16; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 18 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 16; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET07-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
+      "A": "Opsi → menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada ↑, hasilnya ↘. Hasil transformasi yang konsisten adalah ↘, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada ↑, hasilnya ↘. Hasil transformasi yang konsisten adalah ↘, sehingga arah pada opsi ini tidak tepat.",
       "C": "Tepat. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada ↑, hasilnya ↘.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘."
+      "D": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada ↑, hasilnya ↘. Hasil transformasi yang konsisten adalah ↘, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↗ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° searah jarum jam (← menjadi ↗). Terapkan rotasi yang sama pada ↑, hasilnya ↘. Hasil transformasi yang konsisten adalah ↘, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET07-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♡♡♡♡♡♡.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♡♡♡♡♡♡.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♡♡♡♡♡♡.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok berikutnya harus sama dengan ♡♡♡♡♡♡.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok berikutnya harus sama dengan ♡♡♡♡♡♡.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Kelompok berikutnya harus sama dengan ♡♡♡♡♡♡.",
       "D": "Tepat. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♡♡♡♡♡♡."
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ♥ dan ♡, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ♥, berikutnya enam ♡. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ♡♡♡♡♡♡."
     }
   },
   "SKD26-SET07-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♥♡♡♡.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♥♡♡♡.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ♥ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ♥♡♡♡.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ♥ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ♥♡♡♡.",
       "C": "Tepat. Simbol ♥ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♥♡♡♡.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ♥♡♡♡."
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ♥ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ♥♡♡♡.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ♥ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ♥♡♡♡."
     }
   },
   "SKD26-SET07-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■■■■.",
+      "A": "Opsi ini memakai simbol ■■■■■, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■■■■. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■■■■■ tidak sesuai.",
       "B": "Tepat. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■■■■.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■■■■.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ■■■■■■."
+      "C": "Opsi ini memakai simbol ■■■■■■■, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■■■■. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ■■■■■■■ tidak sesuai.",
+      "D": "Opsi ini memakai simbol ▲▲▲▲▲▲, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■■■■. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ▲▲▲▲▲▲ tidak sesuai.",
+      "E": "Opsi ini memakai simbol ●●●●●●, padahal hubungan baris/kolom pada matriks mengharuskan simbol ■■■■■■. Jumlah simbol bertambah satu dari kiri ke kanan dan dari baris pertama ke baris berikutnya. Baris ketiga berisi empat, lima, lalu enam persegi. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ●●●●●● tidak sesuai."
     }
   },
   "SKD26-SET08-TWK-001": {
@@ -4326,316 +4326,316 @@
   "SKD26-SET08-TIU-001": {
     "option_explanations": {
       "A": "Tepat. Setiap suku bertambah 5. Setelah 32, suku berikutnya adalah 32 + 5 = 37.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37."
+      "B": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 32 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 50 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 5. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1458.",
+      "A": "Opsi 1453 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1458; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Setiap suku dikalikan 3. Suku berikutnya adalah 486 × 3 = 1458.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1458.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1458.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 1458."
+      "C": "Opsi 1465 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1458; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 1446 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1458; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 1471 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 1458; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37.",
+      "A": "Opsi 32 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 50 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 37."
+      "E": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 4, 6, 4, 6; berikutnya ditambah 4, sehingga hasilnya 37. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 37; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 57. Nilai 45 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 57. Nilai 64 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 57. Nilai 70 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 45 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
+      "B": "Nilai 64 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
+      "C": "Nilai 70 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57.",
       "D": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 57. Nilai 52 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 52 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 380 = 57 berkas. Hasil yang benar adalah 57."
     }
   },
   "SKD26-SET08-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 320. Nilai 327 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 320. Nilai 308 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 320. Nilai 315 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 320. Nilai 333 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 327 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+      "B": "Nilai 308 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+      "C": "Nilai 315 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
+      "D": "Nilai 333 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan. Hasil yang benar adalah 320.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 400 × 80% = 320 permohonan."
     }
   },
   "SKD26-SET08-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 106. Nilai 101 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 106. Nilai 94 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 106. Nilai 113 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 106. Nilai 119 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 101 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+      "B": "Nilai 94 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+      "C": "Nilai 113 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
+      "D": "Nilai 119 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas. Hasil yang benar adalah 106.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 424 = 106 berkas."
     }
   },
   "SKD26-SET08-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 328 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 322 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 303 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 310 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 328 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 450 × 70% = 315 permohonan. Hasil yang benar adalah 315.",
+      "B": "Nilai 322 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 450 × 70% = 315 permohonan. Hasil yang benar adalah 315.",
+      "C": "Nilai 303 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 450 × 70% = 315 permohonan. Hasil yang benar adalah 315.",
+      "D": "Nilai 310 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 450 × 70% = 315 permohonan. Hasil yang benar adalah 315.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 450 × 70% = 315 permohonan."
     }
   },
   "SKD26-SET08-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 182. Nilai 175 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 182. Nilai 188 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 182. Nilai 170 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 175 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 520 = 182 berkas. Hasil yang benar adalah 182.",
+      "B": "Nilai 188 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 520 = 182 berkas. Hasil yang benar adalah 182.",
+      "C": "Nilai 170 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 520 = 182 berkas. Hasil yang benar adalah 182.",
       "D": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 520 = 182 berkas.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 182. Nilai 163 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 163 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 520 = 182 berkas. Hasil yang benar adalah 182."
     }
   },
   "SKD26-SET08-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 294. Nilai 289 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 294. Nilai 307 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 294. Nilai 282 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 294. Nilai 301 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 289 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+      "B": "Nilai 307 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+      "C": "Nilai 282 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
+      "D": "Nilai 301 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan. Hasil yang benar adalah 294.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 490 × 60% = 294 permohonan."
     }
   },
   "SKD26-SET08-TIU-010": {
     "option_explanations": {
       "A": "Tepat. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 produk.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "B": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 produk. Hasil yang benar adalah 35.",
+      "C": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 produk. Hasil yang benar adalah 35.",
+      "D": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 produk. Hasil yang benar adalah 35.",
+      "E": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 produk. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET08-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 produk. Hasil yang benar adalah 48.",
+      "B": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 produk. Hasil yang benar adalah 48.",
+      "C": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 produk. Hasil yang benar adalah 48.",
+      "D": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 produk. Hasil yang benar adalah 48.",
       "E": "Tepat. Total bagian = 14. Satu bagian = 112/14 = 8; kelompok A = 6 × 8 = 48 produk."
     }
   },
   "SKD26-SET08-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 produk. Hasil yang benar adalah 8.",
+      "B": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 produk. Hasil yang benar adalah 8.",
+      "C": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 produk. Hasil yang benar adalah 8.",
+      "D": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 produk. Hasil yang benar adalah 8.",
       "E": "Tepat. Total bagian = 5. Satu bagian = 20/5 = 4; kelompok A = 2 × 4 = 8 produk."
     }
   },
   "SKD26-SET08-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 35/7 = 5; kelompok A = 3 × 5 = 15 produk. Hasil yang benar adalah 15.",
+      "B": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 35/7 = 5; kelompok A = 3 × 5 = 15 produk. Hasil yang benar adalah 15.",
       "C": "Tepat. Total bagian = 7. Satu bagian = 35/7 = 5; kelompok A = 3 × 5 = 15 produk.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "D": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 35/7 = 5; kelompok A = 3 × 5 = 15 produk. Hasil yang benar adalah 15.",
+      "E": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 35/7 = 5; kelompok A = 3 × 5 = 15 produk. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET08-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 produk. Hasil yang benar adalah 24.",
+      "B": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 produk. Hasil yang benar adalah 24.",
+      "C": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 produk. Hasil yang benar adalah 24.",
       "D": "Tepat. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 produk.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "E": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 54/9 = 6; kelompok A = 4 × 6 = 24 produk. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET08-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.50 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.50 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.50 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.50 hari hari.",
+      "A": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/5 = (10)/25 pekerjaan per hari. Waktu = 25/10 = 2.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.50 hari, bukan 3.50 hari.",
+      "B": "Waktu pada opsi 4.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/5 = (10)/25 pekerjaan per hari. Waktu = 25/10 = 2.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.50 hari, bukan 4.00 hari.",
+      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/5 = (10)/25 pekerjaan per hari. Waktu = 25/10 = 2.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.50 hari, bukan 3.00 hari.",
+      "D": "Waktu pada opsi 2.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/5 = (10)/25 pekerjaan per hari. Waktu = 25/10 = 2.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.50 hari, bukan 2.10 hari.",
       "E": "Tepat. Laju gabungan = 1/5 + 1/5 = (10)/25 pekerjaan per hari. Waktu = 25/10 = 2.50 hari."
     }
   },
   "SKD26-SET08-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
+      "A": "Waktu pada opsi 2.83 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 2.83 hari.",
+      "B": "Waktu pada opsi 3.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 3.73 hari.",
       "C": "Tepat. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.23 hari hari."
+      "D": "Waktu pada opsi 4.73 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.73 hari.",
+      "E": "Waktu pada opsi 4.23 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/7 = (13)/42 pekerjaan per hari. Waktu = 42/13 = 3.23 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.23 hari, bukan 4.23 hari."
     }
   },
   "SKD26-SET08-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari.",
+      "A": "Waktu pada opsi 2.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.70 hari.",
+      "B": "Waktu pada opsi 0.80 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 0.80 hari.",
+      "C": "Waktu pada opsi 1.70 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 1.70 hari.",
       "D": "Tepat. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.20 hari hari."
+      "E": "Waktu pada opsi 2.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/3 = (5)/6 pekerjaan per hari. Waktu = 6/5 = 1.20 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.20 hari, bukan 2.20 hari."
     }
   },
   "SKD26-SET08-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.88 hari hari.",
+      "A": "Waktu pada opsi 1.48 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 1.48 hari.",
+      "B": "Waktu pada opsi 2.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.38 hari.",
+      "C": "Waktu pada opsi 3.38 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 3.38 hari.",
+      "D": "Waktu pada opsi 2.88 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.88 hari, bukan 2.88 hari.",
       "E": "Tepat. Laju gabungan = 1/3 + 1/5 = (8)/15 pekerjaan per hari. Waktu = 15/8 = 1.88 hari."
     }
   },
   "SKD26-SET08-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna memenuhi kriteria akses terotorisasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna memenuhi kriteria akses terotorisasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna memenuhi kriteria akses terotorisasi.",
+      "A": "Opsi ini menyatakan “Semua akses terotorisasi termasuk pengguna”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
+      "B": "Opsi ini menyatakan “Tidak ada pengguna yang memenuhi kriteria akses terotorisasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
+      "C": "Opsi ini menyatakan “Semua pengguna memenuhi kriteria akses terotorisasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
       "D": "Tepat. Sebagian pengguna termasuk akun resmi, dan semua akun resmi memenuhi kriteria akses terotorisasi; maka sebagian pengguna memenuhi kriteria akses terotorisasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna memenuhi kriteria akses terotorisasi."
+      "E": "Opsi ini menyatakan “Sebagian akun resmi bukan akses terotorisasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”."
     }
   },
   "SKD26-SET08-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengguna yang termasuk akses terotorisasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengguna yang termasuk akses terotorisasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengguna yang termasuk akses terotorisasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada pengguna yang termasuk akses terotorisasi.",
+      "A": "Opsi ini menyatakan “Semua akses terotorisasi termasuk pengguna”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+      "B": "Opsi ini menyatakan “Tidak dapat diketahui hubungan akun resmi dan pengguna”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+      "C": "Opsi ini menyatakan “Semua pengguna termasuk akses terotorisasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+      "D": "Opsi ini menyatakan “Sebagian pengguna termasuk akses terotorisasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
       "E": "Tepat. Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi."
     }
   },
   "SKD26-SET08-TIU-021": {
     "option_explanations": {
       "A": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: akun resmi belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: akun resmi belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: akun resmi belum diperiksa.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: akun resmi belum diperiksa."
+      "B": "Opsi ini menyatakan “Semua akun resmi tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “akun resmi belum diperiksa”.",
+      "C": "Opsi ini menyatakan “akun resmi pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “akun resmi belum diperiksa”.",
+      "D": "Opsi ini menyatakan “akun resmi pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “akun resmi belum diperiksa”.",
+      "E": "Opsi ini menyatakan “akses terotorisasi tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “akun resmi belum diperiksa”."
     }
   },
   "SKD26-SET08-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian akun resmi memenuhi kriteria pengguna.",
+      "A": "Opsi ini menyatakan “Semua akun resmi memenuhi kriteria pengguna”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”.",
       "B": "Tepat. Sebagian akun resmi memiliki karakteristik akses terotorisasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian akun resmi memenuhi kriteria pengguna.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian akun resmi memenuhi kriteria pengguna.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian akun resmi memenuhi kriteria pengguna."
+      "C": "Opsi ini menyatakan “Tidak ada akun resmi memenuhi kriteria pengguna”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”.",
+      "D": "Opsi ini menyatakan “Sebagian akses terotorisasi bukan pengguna”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”.",
+      "E": "Opsi ini menyatakan “Semua pengguna adalah akun resmi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian akun resmi memenuhi kriteria pengguna”."
     }
   },
   "SKD26-SET08-TIU-023": {
     "option_explanations": {
       "A": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna tidak termasuk akun resmi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna tidak termasuk akun resmi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna tidak termasuk akun resmi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian pengguna tidak termasuk akun resmi."
+      "B": "Opsi ini menyatakan “Tidak ada pengguna yang termasuk akses terotorisasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna tidak termasuk akun resmi”.",
+      "C": "Opsi ini menyatakan “Semua pengguna termasuk akun resmi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna tidak termasuk akun resmi”.",
+      "D": "Opsi ini menyatakan “Sebagian akun resmi termasuk pengguna”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna tidak termasuk akun resmi”.",
+      "E": "Opsi ini menyatakan “Semua akses terotorisasi termasuk akun resmi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian pengguna tidak termasuk akun resmi”."
     }
   },
   "SKD26-SET08-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Rekomendasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Rekomendasi pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Rekomendasi pada posisi yang ditanyakan.",
+      "A": "Opsi “Pemeriksaan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengajuan → Pemeriksaan → Rekomendasi → Keputusan; posisi yang diminta ditempati oleh “Rekomendasi”.",
+      "B": "Opsi “Keputusan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengajuan → Pemeriksaan → Rekomendasi → Keputusan; posisi yang diminta ditempati oleh “Rekomendasi”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengajuan → Pemeriksaan → Rekomendasi → Keputusan; posisi yang diminta ditempati oleh “Rekomendasi”.",
       "D": "Tepat. Ketentuan membentuk urutan tunggal: Pengajuan → Pemeriksaan → Rekomendasi → Keputusan. Karena itu tahap ketiga adalah Rekomendasi.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Rekomendasi pada posisi yang ditanyakan."
+      "E": "Opsi “Pengajuan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Pengajuan → Pemeriksaan → Rekomendasi → Keputusan; posisi yang diminta ditempati oleh “Rekomendasi”."
     }
   },
   "SKD26-SET08-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Kiki pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Kiki pada posisi yang ditanyakan.",
+      "A": "Opsi “Miko” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Kiki”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Kiki”.",
       "C": "Tepat. Urutan yang memenuhi semua syarat adalah Joko, Kiki, Lala, lalu Miko. Dengan demikian peserta pada giliran kedua adalah Kiki.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Kiki pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Kiki pada posisi yang ditanyakan."
+      "D": "Opsi “Joko” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Kiki”.",
+      "E": "Opsi “Lala” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Kiki”."
     }
   },
   "SKD26-SET08-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil pada posisi yang ditanyakan.",
+      "A": "Opsi “pendataan penerima, pemeriksaan kelayakan, dan sosialisasi program” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil”.",
       "B": "Tepat. Kombinasi pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil memenuhi seluruh syarat: pendataan penerima terpilih, ada pemeriksaan kelayakan, tidak ada penyaluran bantuan sehingga syarat tambahan evaluasi hasil tidak terpicu, dan pemeriksaan kelayakan tidak digabung dengan sosialisasi program. Opsi lain melanggar setidaknya satu ketentuan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil pada posisi yang ditanyakan."
+      "C": "Opsi “pendataan penerima, pemeriksaan kelayakan, dan penyaluran bantuan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil”.",
+      "D": "Opsi “pemeriksaan kelayakan, penyaluran bantuan, dan evaluasi hasil” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil”.",
+      "E": "Opsi “pendataan penerima, evaluasi hasil, dan sosialisasi program” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan penerima, pemeriksaan kelayakan, dan evaluasi hasil”."
     }
   },
   "SKD26-SET08-TIU-027": {
     "option_explanations": {
       "A": "Tepat. Karena meja 2 sudah ditempati Tari, pasangan Umar–Vina tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Wahyu menempati meja 1.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "B": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET08-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 80.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 80.",
+      "A": "Opsi 92 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 80; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 82 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 80; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 60, nilai berikutnya adalah 80.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 80.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 80."
+      "D": "Opsi 87 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 80; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 75 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 80; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 320.",
+      "A": "Opsi 322 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 320; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 160, nilai berikutnya adalah 320.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 320.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 320.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 320."
+      "C": "Opsi 327 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 320; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 315 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 320; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 332 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 320; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-030": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 159, nilai berikutnya adalah 319.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 319.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 319.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 319.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 319."
+      "B": "Opsi 326 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 319; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 314 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 319; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 331 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 319; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 321 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 319; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET08-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 17.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 17.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 17.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 17.",
+      "A": "Opsi 24 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 17; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 12 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 17; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 29 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 17; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 19 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 17; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 34, nilai berikutnya adalah 17."
     }
   },
   "SKD26-SET08-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
+      "A": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° berlawanan arah jarum jam (↑ menjadi ↙). Terapkan rotasi yang sama pada ↗, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° berlawanan arah jarum jam (↑ menjadi ↙). Terapkan rotasi yang sama pada ↗, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "C": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° berlawanan arah jarum jam (↑ menjadi ↙). Terapkan rotasi yang sama pada ↗, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
       "D": "Tepat. Pasangan pertama menunjukkan rotasi 135° berlawanan arah jarum jam (↑ menjadi ↙). Terapkan rotasi yang sama pada ↗, hasilnya ←.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←."
+      "E": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 135° berlawanan arah jarum jam (↑ menjadi ↙). Terapkan rotasi yang sama pada ↗, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET08-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✖✖✖✖✖✖.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✖✖✖✖✖✖.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✖✖✖✖✖✖.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✖✖✖✖✖✖.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ✖✖✖✖✖✖.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok berikutnya harus sama dengan ✖✖✖✖✖✖.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok berikutnya harus sama dengan ✖✖✖✖✖✖.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖. Kelompok berikutnya harus sama dengan ✖✖✖✖✖✖.",
       "E": "Tepat. Bentuk bergantian antara ✚ dan ✖, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ✚, berikutnya enam ✖."
     }
   },
   "SKD26-SET08-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✚✖✖✖.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✚✖✖✖.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ✚ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ✚✖✖✖.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ✚ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ✚✖✖✖.",
       "C": "Tepat. Simbol ✚ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✚✖✖✖.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ✚✖✖✖."
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ✚ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ✚✖✖✖.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ✚ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ✚✖✖✖."
     }
   },
   "SKD26-SET08-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
+      "A": "Opsi ini memakai simbol ↙, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↘. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↙ tidak sesuai.",
       "B": "Tepat. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ↘."
+      "C": "Opsi ini memakai simbol ↓, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↘. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↓ tidak sesuai.",
+      "D": "Opsi ini memakai simbol ←, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↘. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ← tidak sesuai.",
+      "E": "Opsi ini memakai simbol ↗, padahal hubungan baris/kolom pada matriks mengharuskan simbol ↘. Arah panah maju satu langkah 45° searah jarum jam ke kanan dan ke bawah. Setelah ↗ dan →, simbol selanjutnya ↘. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ↗ tidak sesuai."
     }
   },
   "SKD26-SET09-TWK-001": {
@@ -4910,317 +4910,317 @@
   },
   "SKD26-SET09-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 43.",
+      "A": "Opsi 50 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 56 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 31 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 38 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 6. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 43; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Setiap suku bertambah 6. Setelah 37, suku berikutnya adalah 37 + 6 = 43."
     }
   },
   "SKD26-SET09-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 64.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 64.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 64.",
+      "A": "Opsi 77 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 64; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 71 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 64; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 59 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 64; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Setiap suku dikalikan 2. Suku berikutnya adalah 32 × 2 = 64.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 64."
+      "E": "Opsi 52 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 2. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 64; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET09-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 32.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 32.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 32.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 32.",
+      "A": "Opsi 20 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 32; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 39 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 32; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 45 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 32; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 27 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 32; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Selisih bergantian adalah 2, 6, 2, 6; berikutnya ditambah 2, sehingga hasilnya 32."
     }
   },
   "SKD26-SET09-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 60. Nilai 55 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 60. Nilai 48 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 60. Nilai 67 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
+      "B": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
+      "C": "Nilai 67 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60.",
       "D": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 60. Nilai 73 tidak sama dengan hasil perhitungan tersebut."
+      "E": "Nilai 73 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 400 = 60 berkas. Hasil yang benar adalah 60."
     }
   },
   "SKD26-SET09-TIU-005": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 332. Nilai 320 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 332. Nilai 345 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 332. Nilai 339 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 332. Nilai 327 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 320 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+      "B": "Nilai 345 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+      "C": "Nilai 339 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
+      "D": "Nilai 327 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan. Hasil yang benar adalah 332.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 415 × 80% = 332 permohonan."
     }
   },
   "SKD26-SET09-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 110. Nilai 117 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 110. Nilai 98 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 110. Nilai 105 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 110. Nilai 123 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 117 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+      "B": "Nilai 98 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+      "C": "Nilai 105 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
+      "D": "Nilai 123 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas. Hasil yang benar adalah 110.",
       "E": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 440 = 110 berkas."
     }
   },
   "SKD26-SET09-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 322. Nilai 317 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 322. Nilai 329 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 322. Nilai 310 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 322. Nilai 335 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 317 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+      "B": "Nilai 329 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+      "C": "Nilai 310 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
+      "D": "Nilai 335 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan. Hasil yang benar adalah 322.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 460 × 70% = 322 permohonan."
     }
   },
   "SKD26-SET09-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 189. Nilai 196 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 189. Nilai 177 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 196 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 540 = 189 berkas. Hasil yang benar adalah 189.",
+      "B": "Nilai 177 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 540 = 189 berkas. Hasil yang benar adalah 189.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 540 = 189 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 189. Nilai 202 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 189. Nilai 184 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 202 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 540 = 189 berkas. Hasil yang benar adalah 189.",
+      "E": "Nilai 184 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 540 = 189 berkas. Hasil yang benar adalah 189."
     }
   },
   "SKD26-SET09-TIU-009": {
     "option_explanations": {
       "A": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 306. Nilai 319 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 306. Nilai 301 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 306. Nilai 294 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 306. Nilai 313 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 319 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+      "C": "Nilai 301 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+      "D": "Nilai 294 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306.",
+      "E": "Nilai 313 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 510 × 60% = 306 permohonan. Hasil yang benar adalah 306."
     }
   },
   "SKD26-SET09-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 formulir. Hasil yang benar adalah 48.",
+      "B": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 formulir. Hasil yang benar adalah 48.",
+      "C": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 formulir. Hasil yang benar adalah 48.",
       "D": "Tepat. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 formulir.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 formulir. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET09-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 formulir. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 formulir. Hasil yang benar adalah 8.",
       "C": "Tepat. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 formulir.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8."
+      "D": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 formulir. Hasil yang benar adalah 8.",
+      "E": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 6. Satu bagian = 24/6 = 4; kelompok A = 2 × 4 = 8 formulir. Hasil yang benar adalah 8."
     }
   },
   "SKD26-SET09-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 formulir. Hasil yang benar adalah 15.",
+      "B": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 formulir. Hasil yang benar adalah 15.",
+      "C": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 formulir. Hasil yang benar adalah 15.",
+      "D": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 formulir. Hasil yang benar adalah 15.",
       "E": "Tepat. Total bagian = 8. Satu bagian = 40/8 = 5; kelompok A = 3 × 5 = 15 formulir."
     }
   },
   "SKD26-SET09-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 formulir. Hasil yang benar adalah 24.",
+      "B": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 formulir. Hasil yang benar adalah 24.",
+      "C": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 formulir. Hasil yang benar adalah 24.",
       "D": "Tepat. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 formulir.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24."
+      "E": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 10. Satu bagian = 60/10 = 6; kelompok A = 4 × 6 = 24 formulir. Hasil yang benar adalah 24."
     }
   },
   "SKD26-SET09-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 formulir. Hasil yang benar adalah 35.",
+      "B": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 formulir. Hasil yang benar adalah 35.",
+      "C": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 formulir. Hasil yang benar adalah 35.",
       "D": "Tepat. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 formulir.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35."
+      "E": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 12. Satu bagian = 84/12 = 7; kelompok A = 5 × 7 = 35 formulir. Hasil yang benar adalah 35."
     }
   },
   "SKD26-SET09-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.00 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.00 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.00 hari hari.",
+      "A": "Waktu pada opsi 4.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/6 = (12)/36 pekerjaan per hari. Waktu = 36/12 = 3.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.00 hari, bukan 4.50 hari.",
+      "B": "Waktu pada opsi 2.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/6 = (12)/36 pekerjaan per hari. Waktu = 36/12 = 3.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.00 hari, bukan 2.60 hari.",
+      "C": "Waktu pada opsi 3.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/6 = (12)/36 pekerjaan per hari. Waktu = 36/12 = 3.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.00 hari, bukan 3.50 hari.",
       "D": "Tepat. Laju gabungan = 1/6 + 1/6 = (12)/36 pekerjaan per hari. Waktu = 36/12 = 3.00 hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 3.00 hari hari."
+      "E": "Waktu pada opsi 4.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/6 + 1/6 = (12)/36 pekerjaan per hari. Waktu = 36/12 = 3.00 hari. Jadi waktu penyelesaian yang diperoleh adalah 3.00 hari, bukan 4.00 hari."
     }
   },
   "SKD26-SET09-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
+      "A": "Waktu pada opsi 1.20 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 1.20 hari.",
       "B": "Tepat. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.60 hari hari."
+      "C": "Waktu pada opsi 2.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.10 hari.",
+      "D": "Waktu pada opsi 2.60 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 2.60 hari.",
+      "E": "Waktu pada opsi 3.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/8 = (10)/16 pekerjaan per hari. Waktu = 16/10 = 1.60 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.60 hari, bukan 3.10 hari."
     }
   },
   "SKD26-SET09-TIU-017": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.71 hari hari."
+      "B": "Waktu pada opsi 2.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.21 hari.",
+      "C": "Waktu pada opsi 1.31 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 1.31 hari.",
+      "D": "Waktu pada opsi 3.21 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 3.21 hari.",
+      "E": "Waktu pada opsi 2.71 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/4 = (7)/12 pekerjaan per hari. Waktu = 12/7 = 1.71 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.71 hari, bukan 2.71 hari."
     }
   },
   "SKD26-SET09-TIU-018": {
     "option_explanations": {
       "A": "Tepat. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.40 hari hari."
+      "B": "Waktu pada opsi 3.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.90 hari.",
+      "C": "Waktu pada opsi 2.90 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.90 hari.",
+      "D": "Waktu pada opsi 3.40 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 3.40 hari.",
+      "E": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/6 = (10)/24 pekerjaan per hari. Waktu = 24/10 = 2.40 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.40 hari, bukan 2.00 hari."
     }
   },
   "SKD26-SET09-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
+      "A": "Opsi ini menyatakan “Semua rencana kerja memenuhi kriteria kegiatan terukur”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
+      "B": "Opsi ini menyatakan “Tidak ada rencana kerja yang memenuhi kriteria kegiatan terukur”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
+      "C": "Opsi ini menyatakan “Sebagian program prioritas bukan kegiatan terukur”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
       "D": "Tepat. Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja memenuhi kriteria kegiatan terukur."
+      "E": "Opsi ini menyatakan “Semua kegiatan terukur termasuk rencana kerja”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”."
     }
   },
   "SKD26-SET09-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada rencana kerja yang termasuk kegiatan terukur.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada rencana kerja yang termasuk kegiatan terukur.",
+      "A": "Opsi ini menyatakan “Sebagian rencana kerja termasuk kegiatan terukur”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+      "B": "Opsi ini menyatakan “Semua kegiatan terukur termasuk rencana kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
       "C": "Tepat. Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada rencana kerja yang termasuk kegiatan terukur.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada rencana kerja yang termasuk kegiatan terukur."
+      "D": "Opsi ini menyatakan “Tidak dapat diketahui hubungan program prioritas dan rencana kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+      "E": "Opsi ini menyatakan “Semua rencana kerja termasuk kegiatan terukur”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”."
     }
   },
   "SKD26-SET09-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: program prioritas belum diperiksa.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: program prioritas belum diperiksa.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: program prioritas belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: program prioritas belum diperiksa.",
+      "A": "Opsi ini menyatakan “Semua program prioritas tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “program prioritas belum diperiksa”.",
+      "B": "Opsi ini menyatakan “program prioritas pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “program prioritas belum diperiksa”.",
+      "C": "Opsi ini menyatakan “kegiatan terukur tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “program prioritas belum diperiksa”.",
+      "D": "Opsi ini menyatakan “program prioritas pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “program prioritas belum diperiksa”.",
       "E": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten."
     }
   },
   "SKD26-SET09-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian program prioritas memenuhi kriteria rencana kerja.",
+      "A": "Opsi ini menyatakan “Sebagian kegiatan terukur bukan rencana kerja”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
       "B": "Tepat. Sebagian program prioritas memiliki karakteristik kegiatan terukur, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian program prioritas memenuhi kriteria rencana kerja.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian program prioritas memenuhi kriteria rencana kerja.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian program prioritas memenuhi kriteria rencana kerja."
+      "C": "Opsi ini menyatakan “Semua program prioritas memenuhi kriteria rencana kerja”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
+      "D": "Opsi ini menyatakan “Tidak ada program prioritas memenuhi kriteria rencana kerja”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”.",
+      "E": "Opsi ini menyatakan “Semua rencana kerja adalah program prioritas”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian program prioritas memenuhi kriteria rencana kerja”."
     }
   },
   "SKD26-SET09-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja tidak termasuk program prioritas.",
+      "A": "Opsi ini menyatakan “Semua rencana kerja termasuk program prioritas”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja tidak termasuk program prioritas”.",
       "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja tidak termasuk program prioritas.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja tidak termasuk program prioritas.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian rencana kerja tidak termasuk program prioritas."
+      "C": "Opsi ini menyatakan “Tidak ada rencana kerja yang termasuk kegiatan terukur”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja tidak termasuk program prioritas”.",
+      "D": "Opsi ini menyatakan “Sebagian program prioritas termasuk rencana kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja tidak termasuk program prioritas”.",
+      "E": "Opsi ini menyatakan “Semua kegiatan terukur termasuk program prioritas”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian rencana kerja tidak termasuk program prioritas”."
     }
   },
   "SKD26-SET09-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Perbaikan pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Perbaikan pada posisi yang ditanyakan.",
+      "A": "Opsi “Pengesahan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penyusunan rancangan → Konsultasi → Perbaikan → Pengesahan; posisi yang diminta ditempati oleh “Perbaikan”.",
+      "B": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penyusunan rancangan → Konsultasi → Perbaikan → Pengesahan; posisi yang diminta ditempati oleh “Perbaikan”.",
       "C": "Tepat. Ketentuan membentuk urutan tunggal: Penyusunan rancangan → Konsultasi → Perbaikan → Pengesahan. Karena itu tahap ketiga adalah Perbaikan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Perbaikan pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Perbaikan pada posisi yang ditanyakan."
+      "D": "Opsi “Penyusunan rancangan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penyusunan rancangan → Konsultasi → Perbaikan → Pengesahan; posisi yang diminta ditempati oleh “Perbaikan”.",
+      "E": "Opsi “Konsultasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penyusunan rancangan → Konsultasi → Perbaikan → Pengesahan; posisi yang diminta ditempati oleh “Perbaikan”."
     }
   },
   "SKD26-SET09-TIU-025": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Omar pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Omar”.",
       "B": "Tepat. Urutan yang memenuhi semua syarat adalah Nina, Omar, Putri, lalu Rudi. Dengan demikian peserta pada giliran kedua adalah Omar.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Omar pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Omar pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Omar pada posisi yang ditanyakan."
+      "C": "Opsi “Nina” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Omar”.",
+      "D": "Opsi “Putri” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Omar”.",
+      "E": "Opsi “Rudi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Omar”."
     }
   },
   "SKD26-SET09-TIU-026": {
     "option_explanations": {
       "A": "Tepat. Kombinasi pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna memenuhi seluruh syarat: pemeriksaan jaringan terpilih, ada pemulihan akses, tidak ada pengujian sistem sehingga syarat tambahan pelatihan pengguna tidak terpicu, dan pemulihan akses tidak digabung dengan pengadaan server. Opsi lain melanggar setidaknya satu ketentuan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna pada posisi yang ditanyakan."
+      "B": "Opsi “pemeriksaan jaringan, pemulihan akses, dan pengujian sistem” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna”.",
+      "C": "Opsi “pemulihan akses, pengujian sistem, dan pelatihan pengguna” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna”.",
+      "D": "Opsi “pemeriksaan jaringan, pelatihan pengguna, dan pengadaan server” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna”.",
+      "E": "Opsi “pemeriksaan jaringan, pemulihan akses, dan pengadaan server” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pemeriksaan jaringan, pemulihan akses, dan pelatihan pengguna”."
     }
   },
   "SKD26-SET09-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "D": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "E": "Tepat. Karena meja 2 sudah ditempati Yani, pasangan Zaki–Alya tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Bram menempati meja 1."
     }
   },
   "SKD26-SET09-TIU-028": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 81.",
+      "A": "Opsi 83 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 81; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 61, nilai berikutnya adalah 81.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 81.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 81.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 81."
+      "C": "Opsi 88 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 81; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 76 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 81; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 93 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 81; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET09-TIU-029": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 176, nilai berikutnya adalah 352.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 352.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 352.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 352.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 352."
+      "B": "Opsi 359 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 352; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 347 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 352; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 364 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 352; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 354 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 352; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET09-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 351.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 351.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 351.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 351.",
+      "A": "Opsi 358 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 351; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 346 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 351; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 363 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 351; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 353 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 351; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 175, nilai berikutnya adalah 351."
     }
   },
   "SKD26-SET09-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 18.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 18.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 18.",
+      "A": "Opsi 13 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 18; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 30 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 18; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 20 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 18; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 35, nilai berikutnya adalah 18.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 18."
+      "E": "Opsi 25 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 18; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET09-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
+      "A": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (→ menjadi ↓). Terapkan rotasi yang sama pada ↓, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "B": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (→ menjadi ↓). Terapkan rotasi yang sama pada ↓, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
       "C": "Tepat. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (→ menjadi ↓). Terapkan rotasi yang sama pada ↓, hasilnya ←.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←."
+      "D": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (→ menjadi ↓). Terapkan rotasi yang sama pada ↓, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 90° searah jarum jam (→ menjadi ↓). Terapkan rotasi yang sama pada ↓, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET09-TIU-033": {
     "option_explanations": {
       "A": "Tepat. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▷▷▷▷▷▷.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▷▷▷▷▷▷.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▷▷▷▷▷▷.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▷▷▷▷▷▷."
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok berikutnya harus sama dengan ▷▷▷▷▷▷.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok berikutnya harus sama dengan ▷▷▷▷▷▷.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ▷▷▷▷▷▷.",
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ▶ dan ▷, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ▶, berikutnya enam ▷. Kelompok berikutnya harus sama dengan ▷▷▷▷▷▷."
     }
   },
   "SKD26-SET09-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▶▷▷▷.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▶▷▷▷.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▶▷▷▷.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▶ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ▶▷▷▷.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▶ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ▶▷▷▷.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▶ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ▶▷▷▷.",
       "D": "Tepat. Simbol ▶ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ▶▷▷▷."
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ▶ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ▶▷▷▷."
     }
   },
   "SKD26-SET09-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○.",
+      "A": "Opsi ini memakai simbol segitiga kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran kosong. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan △ tidak sesuai.",
+      "B": "Opsi ini memakai simbol ◇, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran kosong. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ◇ tidak sesuai.",
       "C": "Tepat. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ○."
+      "D": "Opsi ini memakai simbol persegi kosong, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran kosong. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan □ tidak sesuai.",
+      "E": "Opsi ini memakai simbol lingkaran hitam, padahal hubungan baris/kolom pada matriks mengharuskan simbol lingkaran kosong. Bentuk berulang dalam siklus tiga unsur: ◇, ○, △. Baris ketiga mengikuti siklus tersebut sehingga sel terakhir ○. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ● tidak sesuai."
     }
   },
   "SKD26-SET10-TWK-001": {
@@ -5495,317 +5495,317 @@
   },
   "SKD26-SET10-TIU-001": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 49.",
+      "A": "Opsi 37 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 56 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 44 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 62 tidak meneruskan pola yang ditunjukkan. Setiap suku bertambah 7. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 49; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Setiap suku bertambah 7. Setelah 42, suku berikutnya adalah 42 + 7 = 49."
     }
   },
   "SKD26-SET10-TIU-002": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 729.",
+      "A": "Opsi 724 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 729; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Setiap suku dikalikan 3. Suku berikutnya adalah 243 × 3 = 729.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 729.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 729.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 729."
+      "C": "Opsi 717 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 729; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 742 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 729; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 736 tidak meneruskan pola yang ditunjukkan. Setiap suku dikalikan 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 729; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET10-TIU-003": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 36.",
+      "A": "Opsi 31 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 36; opsi ini menyimpang dari nilai tersebut.",
       "B": "Tepat. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 36.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 36.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 36."
+      "C": "Opsi 24 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 36; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 49 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 36; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 43 tidak meneruskan pola yang ditunjukkan. Selisih bergantian adalah 3, 6, 3, 6; berikutnya ditambah 3, sehingga hasilnya 36. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 36; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET10-TIU-004": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 63. Nilai 76 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 63. Nilai 70 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 76 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 420 = 63 berkas. Hasil yang benar adalah 63.",
+      "B": "Nilai 70 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 420 = 63 berkas. Hasil yang benar adalah 63.",
       "C": "Tepat. Jumlah berkas yang diperiksa ulang = 15% × 420 = 63 berkas.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 63. Nilai 58 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 63. Nilai 51 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 58 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 420 = 63 berkas. Hasil yang benar adalah 63.",
+      "E": "Nilai 51 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 15% × 420 = 63 berkas. Hasil yang benar adalah 63."
     }
   },
   "SKD26-SET10-TIU-005": {
     "option_explanations": {
       "A": "Tepat. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 348. Nilai 355 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 348. Nilai 361 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 348. Nilai 343 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 348. Nilai 336 tidak sama dengan hasil perhitungan tersebut."
+      "B": "Nilai 355 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+      "C": "Nilai 361 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+      "D": "Nilai 343 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348.",
+      "E": "Nilai 336 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 20% = 80%; jumlahnya 435 × 80% = 348 permohonan. Hasil yang benar adalah 348."
     }
   },
   "SKD26-SET10-TIU-006": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 114. Nilai 102 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 102 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 114. Nilai 109 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 114. Nilai 127 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 114. Nilai 121 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 109 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
+      "D": "Nilai 127 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114.",
+      "E": "Nilai 121 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 25% × 456 = 114 berkas. Hasil yang benar adalah 114."
     }
   },
   "SKD26-SET10-TIU-007": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 336. Nilai 349 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 336. Nilai 343 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 349 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
+      "B": "Nilai 343 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
       "C": "Tepat. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 336. Nilai 324 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 336. Nilai 331 tidak sama dengan hasil perhitungan tersebut."
+      "D": "Nilai 324 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336.",
+      "E": "Nilai 331 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 30% = 70%; jumlahnya 480 × 70% = 336 permohonan. Hasil yang benar adalah 336."
     }
   },
   "SKD26-SET10-TIU-008": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 175. Nilai 163 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 163 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
       "B": "Tepat. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 175. Nilai 188 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 175. Nilai 182 tidak sama dengan hasil perhitungan tersebut.",
-      "E": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 175. Nilai 170 tidak sama dengan hasil perhitungan tersebut."
+      "C": "Nilai 188 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
+      "D": "Nilai 182 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175.",
+      "E": "Nilai 170 pada opsi ini tidak sama dengan hasil perhitungan. Jumlah berkas yang diperiksa ulang = 35% × 500 = 175 berkas. Hasil yang benar adalah 175."
     }
   },
   "SKD26-SET10-TIU-009": {
     "option_explanations": {
-      "A": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 310 tidak sama dengan hasil perhitungan tersebut.",
-      "B": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 303 tidak sama dengan hasil perhitungan tersebut.",
-      "C": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 322 tidak sama dengan hasil perhitungan tersebut.",
-      "D": "Opsi ini bukan hasil dari persentase yang diminta. Dasar hitungnya adalah persentase pada soal dikalikan jumlah keseluruhan; pembahasan menghasilkan 315. Nilai 328 tidak sama dengan hasil perhitungan tersebut.",
+      "A": "Nilai 310 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+      "B": "Nilai 303 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+      "C": "Nilai 322 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
+      "D": "Nilai 328 pada opsi ini tidak sama dengan hasil perhitungan. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan. Hasil yang benar adalah 315.",
       "E": "Tepat. Persentase permohonan yang lengkap = 100% − 40% = 60%; jumlahnya 525 × 60% = 315 permohonan."
     }
   },
   "SKD26-SET10-TIU-010": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 8.",
+      "A": "Nilai 11 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 data. Hasil yang benar adalah 8.",
+      "B": "Nilai 21 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 data. Hasil yang benar adalah 8.",
+      "C": "Nilai 15 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 data. Hasil yang benar adalah 8.",
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 data. Hasil yang benar adalah 8.",
       "E": "Tepat. Total bagian = 7. Satu bagian = 28/7 = 4; kelompok A = 2 × 4 = 8 data."
     }
   },
   "SKD26-SET10-TIU-011": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
+      "A": "Nilai 22 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 data. Hasil yang benar adalah 15.",
+      "B": "Nilai 10 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 data. Hasil yang benar adalah 15.",
       "C": "Tepat. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 data.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 15."
+      "D": "Nilai 3 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 data. Hasil yang benar adalah 15.",
+      "E": "Nilai 28 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 45/9 = 5; kelompok A = 3 × 5 = 15 data. Hasil yang benar adalah 15."
     }
   },
   "SKD26-SET10-TIU-012": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 24.",
+      "A": "Nilai 19 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 data. Hasil yang benar adalah 24.",
+      "B": "Nilai 31 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 data. Hasil yang benar adalah 24.",
+      "C": "Nilai 37 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 data. Hasil yang benar adalah 24.",
+      "D": "Nilai 12 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 data. Hasil yang benar adalah 24.",
       "E": "Tepat. Total bagian = 11. Satu bagian = 66/11 = 6; kelompok A = 4 × 6 = 24 data."
     }
   },
   "SKD26-SET10-TIU-013": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "C": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 35.",
+      "A": "Nilai 23 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 data. Hasil yang benar adalah 35.",
+      "B": "Nilai 30 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 data. Hasil yang benar adalah 35.",
+      "C": "Nilai 42 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 data. Hasil yang benar adalah 35.",
+      "D": "Nilai 48 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 data. Hasil yang benar adalah 35.",
       "E": "Tepat. Total bagian = 13. Satu bagian = 91/13 = 7; kelompok A = 5 × 7 = 35 data."
     }
   },
   "SKD26-SET10-TIU-014": {
     "option_explanations": {
-      "A": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "B": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
+      "A": "Nilai 55 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 data. Hasil yang benar adalah 48.",
+      "B": "Nilai 43 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 data. Hasil yang benar adalah 48.",
       "C": "Tepat. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 data.",
-      "D": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48.",
-      "E": "Opsi ini tidak sesuai dengan pembagian bagian perbandingan. Jumlahkan seluruh bagian, tentukan nilai satu bagian dari total, lalu kalikan dengan bagian kelompok yang ditanyakan; hasilnya 48."
+      "D": "Nilai 36 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 data. Hasil yang benar adalah 48.",
+      "E": "Nilai 61 pada opsi ini tidak sama dengan hasil perhitungan. Total bagian = 9. Satu bagian = 72/9 = 8; kelompok A = 6 × 8 = 48 data. Hasil yang benar adalah 48."
     }
   },
   "SKD26-SET10-TIU-015": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.56 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.56 hari hari.",
+      "A": "Waktu pada opsi 3.06 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/7 = (9)/14 pekerjaan per hari. Waktu = 14/9 = 1.56 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.56 hari, bukan 3.06 hari.",
+      "B": "Waktu pada opsi 2.56 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/7 = (9)/14 pekerjaan per hari. Waktu = 14/9 = 1.56 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.56 hari, bukan 2.56 hari.",
       "C": "Tepat. Laju gabungan = 1/2 + 1/7 = (9)/14 pekerjaan per hari. Waktu = 14/9 = 1.56 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.56 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.56 hari hari."
+      "D": "Waktu pada opsi 1.16 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/7 = (9)/14 pekerjaan per hari. Waktu = 14/9 = 1.56 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.56 hari, bukan 1.16 hari.",
+      "E": "Waktu pada opsi 2.06 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/2 + 1/7 = (9)/14 pekerjaan per hari. Waktu = 14/9 = 1.56 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.56 hari, bukan 2.06 hari."
     }
   },
   "SKD26-SET10-TIU-016": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 1.50 hari hari.",
+      "A": "Waktu pada opsi 2.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.00 hari.",
+      "B": "Waktu pada opsi 1.10 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 1.10 hari.",
+      "C": "Waktu pada opsi 3.00 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 3.00 hari.",
+      "D": "Waktu pada opsi 2.50 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari. Jadi waktu penyelesaian yang diperoleh adalah 1.50 hari, bukan 2.50 hari.",
       "E": "Tepat. Laju gabungan = 1/3 + 1/3 = (6)/9 pekerjaan per hari. Waktu = 9/6 = 1.50 hari."
     }
   },
   "SKD26-SET10-TIU-017": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "C": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.22 hari hari.",
+      "A": "Waktu pada opsi 2.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 2.72 hari.",
+      "B": "Waktu pada opsi 3.72 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.72 hari.",
+      "C": "Waktu pada opsi 1.82 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 1.82 hari.",
+      "D": "Waktu pada opsi 3.22 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.22 hari, bukan 3.22 hari.",
       "E": "Tepat. Laju gabungan = 1/4 + 1/5 = (9)/20 pekerjaan per hari. Waktu = 20/9 = 2.22 hari."
     }
   },
   "SKD26-SET10-TIU-018": {
     "option_explanations": {
-      "A": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "B": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
+      "A": "Waktu pada opsi 3.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.42 hari.",
+      "B": "Waktu pada opsi 3.92 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 3.92 hari.",
       "C": "Tepat. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari.",
-      "D": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari.",
-      "E": "Opsi ini tidak berasal dari laju kerja gabungan. Laju masing-masing tim harus dijumlahkan terlebih dahulu, kemudian waktu penyelesaian dihitung sebagai kebalikan laju gabungan; hasil pada soal ini 2.92 hari hari."
+      "D": "Waktu pada opsi 4.42 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 4.42 hari.",
+      "E": "Waktu pada opsi 2.52 hari tidak sesuai dengan laju kerja gabungan. Laju gabungan = 1/5 + 1/7 = (12)/35 pekerjaan per hari. Waktu = 35/12 = 2.92 hari. Jadi waktu penyelesaian yang diperoleh adalah 2.92 hari, bukan 2.52 hari."
     }
   },
   "SKD26-SET10-TIU-019": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
+      "A": "Opsi ini menyatakan “Semua bahaya teridentifikasi termasuk lokasi kerja”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
+      "B": "Opsi ini menyatakan “Semua lokasi kerja memenuhi kriteria bahaya teridentifikasi”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
       "C": "Tepat. Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi."
+      "D": "Opsi ini menyatakan “Tidak ada lokasi kerja yang memenuhi kriteria bahaya teridentifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
+      "E": "Opsi ini menyatakan “Sebagian peta risiko bukan bahaya teridentifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”."
     }
   },
   "SKD26-SET10-TIU-020": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
+      "A": "Opsi ini menyatakan “Tidak dapat diketahui hubungan peta risiko dan lokasi kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+      "B": "Opsi ini menyatakan “Semua bahaya teridentifikasi termasuk lokasi kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+      "C": "Opsi ini menyatakan “Sebagian lokasi kerja termasuk bahaya teridentifikasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
       "D": "Tepat. Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi."
+      "E": "Opsi ini menyatakan “Semua lokasi kerja termasuk bahaya teridentifikasi”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”."
     }
   },
   "SKD26-SET10-TIU-021": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peta risiko belum diperiksa.",
+      "A": "Opsi ini menyatakan “bahaya teridentifikasi tidak berkaitan dengan pemeriksaan”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peta risiko belum diperiksa”.",
       "B": "Tepat. Jika P maka Q; bukan Q; sehingga bukan P. Kesimpulan ini berlaku dengan asumsi aturan dinyatakan konsisten.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peta risiko belum diperiksa.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peta risiko belum diperiksa.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: peta risiko belum diperiksa."
+      "C": "Opsi ini menyatakan “Semua peta risiko tidak dapat diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peta risiko belum diperiksa”.",
+      "D": "Opsi ini menyatakan “peta risiko pasti telah diperiksa”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peta risiko belum diperiksa”.",
+      "E": "Opsi ini menyatakan “peta risiko pasti bermasalah”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “peta risiko belum diperiksa”."
     }
   },
   "SKD26-SET10-TIU-022": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peta risiko memenuhi kriteria lokasi kerja.",
-      "B": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peta risiko memenuhi kriteria lokasi kerja.",
+      "A": "Opsi ini menyatakan “Semua peta risiko memenuhi kriteria lokasi kerja”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
+      "B": "Opsi ini menyatakan “Sebagian bahaya teridentifikasi bukan lokasi kerja”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
       "C": "Tepat. Sebagian peta risiko memiliki karakteristik bahaya teridentifikasi, dan seluruh yang memiliki B memenuhi C; jadi sebagian A memenuhi C.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peta risiko memenuhi kriteria lokasi kerja.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian peta risiko memenuhi kriteria lokasi kerja."
+      "D": "Opsi ini menyatakan “Tidak ada peta risiko memenuhi kriteria lokasi kerja”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”.",
+      "E": "Opsi ini menyatakan “Semua lokasi kerja adalah peta risiko”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian peta risiko memenuhi kriteria lokasi kerja”."
     }
   },
   "SKD26-SET10-TIU-023": {
     "option_explanations": {
-      "A": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja tidak termasuk peta risiko.",
+      "A": "Opsi ini menyatakan “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”. Opsi ini menyangkal atau meniadakan hubungan yang justru masih dimungkinkan oleh premis. Tidak ada premis yang membuktikan bahwa tidak satu pun anggota memenuhi hubungan tersebut. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
       "B": "Tepat. Jika semua A termasuk B, maka sesuatu yang tidak termasuk B tidak mungkin termasuk A. Karena sebagian C tidak termasuk B, sebagian C tidak termasuk A.",
-      "C": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja tidak termasuk peta risiko.",
-      "D": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja tidak termasuk peta risiko.",
-      "E": "Kesimpulan pada opsi ini tidak dapat dipastikan dari seluruh premis. Pada silogisme, hubungan dan kuantor seperti semua, sebagian, atau tidak ada tidak boleh dibalik atau diperluas; pembahasan menunjukkan kesimpulan yang benar: Sebagian lokasi kerja tidak termasuk peta risiko."
+      "C": "Opsi ini menyatakan “Semua lokasi kerja termasuk peta risiko”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
+      "D": "Opsi ini menyatakan “Sebagian peta risiko termasuk lokasi kerja”. Opsi ini membalik hubungan antarkelompok atau menambahkan cakupan yang tidak disebutkan dalam premis. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja tidak termasuk peta risiko”.",
+      "E": "Opsi ini menyatakan “Semua bahaya teridentifikasi termasuk peta risiko”. Opsi ini memperluas informasi tentang sebagian anggota menjadi klaim untuk semua anggota. Premis hanya menjamin kelompok yang disebut sebagian, bukan seluruh kelompok. Kesimpulan yang benar-benar didukung oleh premis adalah “Sebagian lokasi kerja tidak termasuk peta risiko”."
     }
   },
   "SKD26-SET10-TIU-024": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis tindak lanjut pada posisi yang ditanyakan.",
+      "A": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan pengaduan → Verifikasi fakta → Analisis tindak lanjut → Penyampaian hasil; posisi yang diminta ditempati oleh “Analisis tindak lanjut”.",
       "B": "Tepat. Ketentuan membentuk urutan tunggal: Penerimaan pengaduan → Verifikasi fakta → Analisis tindak lanjut → Penyampaian hasil. Karena itu tahap ketiga adalah Analisis tindak lanjut.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis tindak lanjut pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis tindak lanjut pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Analisis tindak lanjut pada posisi yang ditanyakan."
+      "C": "Opsi “Penerimaan pengaduan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan pengaduan → Verifikasi fakta → Analisis tindak lanjut → Penyampaian hasil; posisi yang diminta ditempati oleh “Analisis tindak lanjut”.",
+      "D": "Opsi “Verifikasi fakta” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan pengaduan → Verifikasi fakta → Analisis tindak lanjut → Penyampaian hasil; posisi yang diminta ditempati oleh “Analisis tindak lanjut”.",
+      "E": "Opsi “Penyampaian hasil” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah Penerimaan pengaduan → Verifikasi fakta → Analisis tindak lanjut → Penyampaian hasil; posisi yang diminta ditempati oleh “Analisis tindak lanjut”."
     }
   },
   "SKD26-SET10-TIU-025": {
     "option_explanations": {
       "A": "Tepat. Urutan yang memenuhi semua syarat adalah Sinta, Tegar, Uli, lalu Vito. Dengan demikian peserta pada giliran kedua adalah Tegar.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Tegar pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Tegar pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Tegar pada posisi yang ditanyakan.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Tegar pada posisi yang ditanyakan."
+      "B": "Opsi “Sinta” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Tegar”.",
+      "C": "Opsi “Uli” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Tegar”.",
+      "D": "Opsi “Vito” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Tegar”.",
+      "E": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Tegar”."
     }
   },
   "SKD26-SET10-TIU-026": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi pada posisi yang ditanyakan.",
-      "D": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi pada posisi yang ditanyakan.",
+      "A": "Opsi “pendataan pengaduan, verifikasi laporan, dan penanganan kasus” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi”.",
+      "B": "Opsi “verifikasi laporan, penanganan kasus, dan penyusunan rekomendasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi”.",
+      "C": "Opsi “pendataan pengaduan, penyusunan rekomendasi, dan publikasi evaluasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi”.",
+      "D": "Opsi “pendataan pengaduan, verifikasi laporan, dan publikasi evaluasi” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi”.",
       "E": "Tepat. Kombinasi pendataan pengaduan, verifikasi laporan, dan penyusunan rekomendasi memenuhi seluruh syarat: pendataan pengaduan terpilih, ada verifikasi laporan, tidak ada penanganan kasus sehingga syarat tambahan penyusunan rekomendasi tidak terpicu, dan verifikasi laporan tidak digabung dengan publikasi evaluasi. Opsi lain melanggar setidaknya satu ketentuan."
     }
   },
   "SKD26-SET10-TIU-027": {
     "option_explanations": {
-      "A": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "B": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
-      "C": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan.",
+      "A": "Opsi “Meja 3” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "B": "Opsi “Meja 4” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
+      "C": "Opsi “Tidak dapat ditentukan” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”.",
       "D": "Tepat. Karena meja 2 sudah ditempati Caca, pasangan Dito–Ema tidak mungkin berada di meja 1–2 atau 2–3. Satu-satunya pasangan yang mungkin adalah meja 3–4, sehingga Fajar menempati meja 1.",
-      "E": "Opsi ini tidak memenuhi semua ketentuan urutan pada soal. Susun hubungan sebelum dan sesudah secara berantai; urutan yang konsisten menempatkan Meja 1 pada posisi yang ditanyakan."
+      "E": "Opsi “Meja 2” tidak menempati posisi yang ditanyakan setelah semua syarat sebelum/sesudah diterapkan. Rangkaian yang memenuhi ketentuan adalah urutan yang memenuhi seluruh ketentuan; posisi yang diminta ditempati oleh “Meja 1”."
     }
   },
   "SKD26-SET10-TIU-028": {
     "option_explanations": {
       "A": "Tepat. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama pada nilai terakhir 62, nilai berikutnya adalah 82.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 82.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 82.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 82.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 82."
+      "B": "Opsi 89 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 82; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 77 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 82; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 94 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 82; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 84 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah selisih bertambah 4 setiap langkah (4, 8, 12, 16, lalu 20). Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 82; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET10-TIU-029": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 384.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 384.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 384.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 384.",
+      "A": "Opsi 391 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 384; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 379 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 384; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 396 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 384; opsi ini menyimpang dari nilai tersebut.",
+      "D": "Opsi 386 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 384; opsi ini menyimpang dari nilai tersebut.",
       "E": "Tepat. Pola yang terlihat adalah setiap nilai merupakan dua kali nilai sebelumnya. Dengan menerapkan aturan yang sama pada nilai terakhir 192, nilai berikutnya adalah 384."
     }
   },
   "SKD26-SET10-TIU-030": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 383.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 383.",
-      "C": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 383.",
+      "A": "Opsi 378 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 383; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 395 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 383; opsi ini menyimpang dari nilai tersebut.",
+      "C": "Opsi 385 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 383; opsi ini menyimpang dari nilai tersebut.",
       "D": "Tepat. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama pada nilai terakhir 191, nilai berikutnya adalah 383.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 383."
+      "E": "Opsi 390 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah setiap nilai diperoleh dari nilai sebelumnya dikali dua lalu ditambah satu. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 383; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET10-TIU-031": {
     "option_explanations": {
-      "A": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 19.",
-      "B": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 19.",
+      "A": "Opsi 31 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 19; opsi ini menyimpang dari nilai tersebut.",
+      "B": "Opsi 21 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 19; opsi ini menyimpang dari nilai tersebut.",
       "C": "Tepat. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama pada nilai terakhir 36, nilai berikutnya adalah 19.",
-      "D": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 19.",
-      "E": "Opsi ini tidak mengikuti pola selisih atau hubungan antar-suku yang dijelaskan. Terapkan aturan yang sama pada suku terakhir; nilai berikutnya adalah 19."
+      "D": "Opsi 26 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 19; opsi ini menyimpang dari nilai tersebut.",
+      "E": "Opsi 14 tidak meneruskan pola yang ditunjukkan. Pola yang terlihat adalah dua pola berselang-seling: posisi ganjil bertambah 2 dan posisi genap bertambah 3. Dengan menerapkan aturan yang sama setelah suku/data terakhir, nilai yang konsisten adalah 19; opsi ini menyimpang dari nilai tersebut."
     }
   },
   "SKD26-SET10-TIU-032": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
+      "A": "Opsi ↓ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↓ menjadi ↘). Terapkan rotasi yang sama pada ↖, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
       "B": "Tepat. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↓ menjadi ↘). Terapkan rotasi yang sama pada ↖, hasilnya ←.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ←."
+      "C": "Opsi ↖ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↓ menjadi ↘). Terapkan rotasi yang sama pada ↖, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "D": "Opsi ↙ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↓ menjadi ↘). Terapkan rotasi yang sama pada ↖, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat.",
+      "E": "Opsi ↑ menunjukkan arah yang berbeda dari hasil transformasi. Pasangan pertama menunjukkan rotasi 45° berlawanan arah jarum jam (↓ menjadi ↘). Terapkan rotasi yang sama pada ↖, hasilnya ←. Hasil transformasi yang konsisten adalah ←, sehingga arah pada opsi ini tidak tepat."
     }
   },
   "SKD26-SET10-TIU-033": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☼☼☼☼☼☼.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☼☼☼☼☼☼.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☼☼☼☼☼☼.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Jumlah simbol pada opsi ini 6, sedangkan pola membutuhkan 0. Bentuknya tanda plus, sementara kelompok yang benar memakai . Kelompok berikutnya harus sama dengan ☼☼☼☼☼☼.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok berikutnya harus sama dengan ☼☼☼☼☼☼.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok berikutnya harus sama dengan ☼☼☼☼☼☼.",
       "D": "Tepat. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☼☼☼☼☼☼."
+      "E": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Bentuk bergantian antara ☀ dan ☼, sementara jumlah simbol bertambah satu pada setiap kelompok. Setelah lima ☀, berikutnya enam ☼. Kelompok berikutnya harus sama dengan ☼☼☼☼☼☼."
     }
   },
   "SKD26-SET10-TIU-034": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☀☼☼☼.",
-      "B": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☀☼☼☼.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☀☼☼☼.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ☀☼☼☼.",
+      "A": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ☀ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ☀☼☼☼.",
+      "B": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ☀ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ☀☼☼☼.",
+      "C": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ☀ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ☀☼☼☼.",
+      "D": "Opsi ini tidak melanjutkan pola jumlah dan pergiliran bentuk. Simbol ☀ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan. Kelompok berikutnya harus sama dengan ☀☼☼☼.",
       "E": "Tepat. Simbol ☀ bergeser satu posisi ke kanan pada setiap langkah dan kembali ke posisi paling kiri setelah mencapai ujung kanan."
     }
   },
   "SKD26-SET10-TIU-035": {
     "option_explanations": {
-      "A": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●●●●●.",
+      "A": "Opsi ini memakai simbol ○○○○○, padahal hubungan baris/kolom pada matriks mengharuskan simbol ●●●●●. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ○○○○○ tidak sesuai.",
       "B": "Tepat. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●.",
-      "C": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●●●●●.",
-      "D": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●●●●●.",
-      "E": "Opsi ini tidak cocok dengan aturan transformasi visual pada soal. Periksa kembali arah rotasi, perubahan bentuk, jumlah simbol, atau hubungan baris dan kolom; aturan tersebut menghasilkan ●●●●●."
+      "C": "Opsi ini memakai simbol ●●●●, padahal hubungan baris/kolom pada matriks mengharuskan simbol ●●●●●. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ●●●● tidak sesuai.",
+      "D": "Opsi ini memakai simbol ○○○○○○, padahal hubungan baris/kolom pada matriks mengharuskan simbol ●●●●●. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ○○○○○○ tidak sesuai.",
+      "E": "Opsi ini memakai simbol ▲▲▲▲▲, padahal hubungan baris/kolom pada matriks mengharuskan simbol ●●●●●. Jumlah simbol meningkat satu pada setiap langkah dan isian berganti ●, ○ seperti pola papan; baris ketiga menjadi tiga ●, empat ○, lalu lima ●. Karena urutan simbol pada pola tidak berulang pada posisi ini, pilihan ▲▲▲▲▲ tidak sesuai."
     }
   }
 };
