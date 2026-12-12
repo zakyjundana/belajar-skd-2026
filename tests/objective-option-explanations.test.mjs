@@ -54,3 +54,21 @@ test("the 450 TKP items remain outside the objective explanation sidecar", () =>
   assert.ok(tkp.every((q) => !q.option_explanations || q.score_rationales),
     "objective sidecar must not change TKP score data");
 });
+
+test("TIU option notes distinguish syllogism errors and avoid unit duplication", () => {
+  const syllogism = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-019");
+  const syllogismNotes = syllogism.option_explanations;
+  assert.match(syllogismNotes.A, /bertentangan langsung dengan premis universal/);
+  assert.match(syllogismNotes.C, /membalik arah hubungan/);
+  assert.match(syllogismNotes.E, /mengubah kuantor “sebagian” menjadi “semua”/);
+
+  const negativeSyllogism = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-020");
+  assert.match(negativeSyllogism.option_explanations.D, /dua premis telah membentuk rantai/);
+  assert.match(negativeSyllogism.option_explanations.E, /Membalik arah hubungan/);
+
+  const workRate = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-015");
+  assert.doesNotMatch(JSON.stringify(workRate.option_explanations), /hari hari/);
+
+  const matrix = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-035");
+  assert.match(matrix.option_explanations.B, /siklus simbolnya adalah/);
+});
