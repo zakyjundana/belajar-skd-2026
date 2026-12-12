@@ -393,7 +393,7 @@
   "SKD26-SET01-TIU-019": {
     "option_explanations": {
       "A": "Premis universal menyatakan semua arsip digital memenuhi kriteria dokumen terverifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok arsip digital bukan dokumen terverifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
-      "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "B": "Premis sudah menjamin keberadaan sebagian anggota berkas layanan yang dokumen terverifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
       "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan berkas layanan dengan dokumen terverifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen terverifikasi termasuk berkas layanan. Kesimpulan yang sah adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”.",
       "D": "Tepat. Sebagian berkas layanan termasuk arsip digital, dan semua arsip digital memenuhi kriteria dokumen terverifikasi; maka sebagian berkas layanan memenuhi kriteria dokumen terverifikasi.",
       "E": "Premis hanya menjamin hubungan itu pada sebagian anggota berkas layanan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian berkas layanan memenuhi kriteria dokumen terverifikasi”."
@@ -402,10 +402,10 @@
   "SKD26-SET01-TIU-020": {
     "option_explanations": {
       "A": "Tepat. Karena semua berkas layanan termasuk arsip digital dan tidak ada arsip digital yang termasuk dokumen terverifikasi, maka tidak ada berkas layanan yang termasuk dokumen terverifikasi.",
-      "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
+      "B": "Premis hanya menjamin hubungan itu pada sebagian anggota berkas layanan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
       "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
       "D": "Premis universal menyatakan semua berkas layanan termasuk arsip digital. Karena itu, pernyataan bahwa sebagian anggota kelompok berkas layanan bukan arsip digital bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”.",
-      "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”."
+      "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan berkas layanan dengan dokumen terverifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen terverifikasi termasuk berkas layanan. Kesimpulan yang sah adalah “Tidak ada berkas layanan yang termasuk dokumen terverifikasi”."
     }
   },
   "SKD26-SET01-TIU-021": {
@@ -981,15 +981,15 @@
       "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai unit dengan petugas evaluasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh petugas evaluasi termasuk pegawai unit. Kesimpulan yang sah adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
       "C": "Tepat. Sebagian pegawai unit termasuk analis data, dan semua analis data memenuhi kriteria petugas evaluasi; maka sebagian pegawai unit memenuhi kriteria petugas evaluasi.",
       "D": "Premis universal menyatakan semua analis data memenuhi kriteria petugas evaluasi. Karena itu, pernyataan bahwa sebagian anggota kelompok analis data bukan petugas evaluasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”.",
-      "E": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok."
+      "E": "Premis sudah menjamin keberadaan sebagian anggota pegawai unit yang petugas evaluasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pegawai unit memenuhi kriteria petugas evaluasi”."
     }
   },
   "SKD26-SET02-TIU-020": {
     "option_explanations": {
       "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
-      "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+      "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai unit. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
       "C": "Premis universal menyatakan semua pegawai unit termasuk analis data. Karena itu, pernyataan bahwa sebagian anggota kelompok pegawai unit bukan analis data bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
-      "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
+      "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai unit dengan petugas evaluasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh petugas evaluasi termasuk pegawai unit. Kesimpulan yang sah adalah “Tidak ada pegawai unit yang termasuk petugas evaluasi”.",
       "E": "Tepat. Karena semua pegawai unit termasuk analis data dan tidak ada analis data yang termasuk petugas evaluasi, maka tidak ada pegawai unit yang termasuk petugas evaluasi."
     }
   },
@@ -1564,7 +1564,7 @@
     "option_explanations": {
       "A": "Premis universal menyatakan semua proposal layak memenuhi kriteria dokumen lengkap. Karena itu, pernyataan bahwa sebagian anggota kelompok proposal layak bukan dokumen lengkap bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
       "B": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
-      "C": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "C": "Premis sudah menjamin keberadaan sebagian anggota pengajuan yang dokumen lengkap. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
       "D": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengajuan dengan dokumen lengkap tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen lengkap termasuk pengajuan. Kesimpulan yang sah adalah “Sebagian pengajuan memenuhi kriteria dokumen lengkap”.",
       "E": "Tepat. Sebagian pengajuan termasuk proposal layak, dan semua proposal layak memenuhi kriteria dokumen lengkap; maka sebagian pengajuan memenuhi kriteria dokumen lengkap."
     }
@@ -1574,8 +1574,8 @@
       "A": "Premis universal menyatakan semua pengajuan termasuk proposal layak. Karena itu, pernyataan bahwa sebagian anggota kelompok pengajuan bukan proposal layak bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
       "B": "Tepat. Karena semua pengajuan termasuk proposal layak dan tidak ada proposal layak yang termasuk dokumen lengkap, maka tidak ada pengajuan yang termasuk dokumen lengkap.",
       "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
-      "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
-      "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”."
+      "D": "Premis hanya menjamin hubungan itu pada sebagian anggota pengajuan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”.",
+      "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengajuan dengan dokumen lengkap tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh dokumen lengkap termasuk pengajuan. Kesimpulan yang sah adalah “Tidak ada pengajuan yang termasuk dokumen lengkap”."
     }
   },
   "SKD26-SET03-TIU-021": {
@@ -2147,7 +2147,7 @@
   },
   "SKD26-SET04-TIU-019": {
     "option_explanations": {
-      "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "A": "Premis sudah menjamin keberadaan sebagian anggota alat ukur yang perangkat terpantau. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
       "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan alat ukur dengan perangkat terpantau tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh perangkat terpantau termasuk alat ukur. Kesimpulan yang sah adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
       "C": "Premis hanya menjamin hubungan itu pada sebagian anggota alat ukur. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian alat ukur memenuhi kriteria perangkat terpantau”.",
       "D": "Tepat. Sebagian alat ukur termasuk sensor aktif, dan semua sensor aktif memenuhi kriteria perangkat terpantau; maka sebagian alat ukur memenuhi kriteria perangkat terpantau.",
@@ -2158,8 +2158,8 @@
     "option_explanations": {
       "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
       "B": "Premis universal menyatakan semua alat ukur termasuk sensor aktif. Karena itu, pernyataan bahwa sebagian anggota kelompok alat ukur bukan sensor aktif bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
-      "C": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
-      "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+      "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan alat ukur dengan perangkat terpantau tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh perangkat terpantau termasuk alat ukur. Kesimpulan yang sah adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
+      "D": "Premis hanya menjamin hubungan itu pada sebagian anggota alat ukur. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada alat ukur yang termasuk perangkat terpantau”.",
       "E": "Tepat. Karena semua alat ukur termasuk sensor aktif dan tidak ada sensor aktif yang termasuk perangkat terpantau, maka tidak ada alat ukur yang termasuk perangkat terpantau."
     }
   },
@@ -2735,16 +2735,16 @@
       "A": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
       "B": "Tepat. Sebagian pegawai termasuk peserta tersertifikasi, dan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan; maka sebagian pegawai memenuhi kriteria pelatihan lanjutan.",
       "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai dengan pelatihan lanjutan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pelatihan lanjutan termasuk pegawai. Kesimpulan yang sah adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
-      "D": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "D": "Premis sudah menjamin keberadaan sebagian anggota pegawai yang pelatihan lanjutan. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”.",
       "E": "Premis universal menyatakan semua peserta tersertifikasi memenuhi kriteria pelatihan lanjutan. Karena itu, pernyataan bahwa sebagian anggota kelompok peserta tersertifikasi bukan pelatihan lanjutan bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pegawai memenuhi kriteria pelatihan lanjutan”."
     }
   },
   "SKD26-SET05-TIU-020": {
     "option_explanations": {
       "A": "Tepat. Karena semua pegawai termasuk peserta tersertifikasi dan tidak ada peserta tersertifikasi yang termasuk pelatihan lanjutan, maka tidak ada pegawai yang termasuk pelatihan lanjutan.",
-      "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+      "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pegawai dengan pelatihan lanjutan tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh pelatihan lanjutan termasuk pegawai. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
       "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
-      "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
+      "D": "Premis hanya menjamin hubungan itu pada sebagian anggota pegawai. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”.",
       "E": "Premis universal menyatakan semua pegawai termasuk peserta tersertifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok pegawai bukan peserta tersertifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada pegawai yang termasuk pelatihan lanjutan”."
     }
   },
@@ -3317,7 +3317,7 @@
   },
   "SKD26-SET06-TIU-019": {
     "option_explanations": {
-      "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian komoditas memenuhi kriteria barang berstandar”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "A": "Premis sudah menjamin keberadaan sebagian anggota komoditas yang barang berstandar. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian komoditas memenuhi kriteria barang berstandar”.",
       "B": "Premis hanya menjamin hubungan itu pada sebagian anggota komoditas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
       "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan komoditas dengan barang berstandar tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh barang berstandar termasuk komoditas. Kesimpulan yang sah adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
       "D": "Premis universal menyatakan semua produk lokal memenuhi kriteria barang berstandar. Karena itu, pernyataan bahwa sebagian anggota kelompok produk lokal bukan barang berstandar bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian komoditas memenuhi kriteria barang berstandar”.",
@@ -3328,9 +3328,9 @@
     "option_explanations": {
       "A": "Tepat. Karena semua komoditas termasuk produk lokal dan tidak ada produk lokal yang termasuk barang berstandar, maka tidak ada komoditas yang termasuk barang berstandar.",
       "B": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
-      "C": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
+      "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan komoditas dengan barang berstandar tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh barang berstandar termasuk komoditas. Kesimpulan yang sah adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
       "D": "Premis universal menyatakan semua komoditas termasuk produk lokal. Karena itu, pernyataan bahwa sebagian anggota kelompok komoditas bukan produk lokal bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada komoditas yang termasuk barang berstandar”.",
-      "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada komoditas yang termasuk barang berstandar”."
+      "E": "Premis hanya menjamin hubungan itu pada sebagian anggota komoditas. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada komoditas yang termasuk barang berstandar”."
     }
   },
   "SKD26-SET06-TIU-021": {
@@ -3902,7 +3902,7 @@
   },
   "SKD26-SET07-TIU-019": {
     "option_explanations": {
-      "A": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "A": "Premis sudah menjamin keberadaan sebagian anggota hasil pemeriksaan yang temuan terdokumentasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
       "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan hasil pemeriksaan dengan temuan terdokumentasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh temuan terdokumentasi termasuk hasil pemeriksaan. Kesimpulan yang sah adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
       "C": "Premis hanya menjamin hubungan itu pada sebagian anggota hasil pemeriksaan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi”.",
       "D": "Tepat. Sebagian hasil pemeriksaan termasuk laporan audit, dan semua laporan audit memenuhi kriteria temuan terdokumentasi; maka sebagian hasil pemeriksaan memenuhi kriteria temuan terdokumentasi.",
@@ -3913,8 +3913,8 @@
     "option_explanations": {
       "A": "Premis universal menyatakan semua hasil pemeriksaan termasuk laporan audit. Karena itu, pernyataan bahwa sebagian anggota kelompok hasil pemeriksaan bukan laporan audit bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
       "B": "Tepat. Karena semua hasil pemeriksaan termasuk laporan audit dan tidak ada laporan audit yang termasuk temuan terdokumentasi, maka tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi.",
-      "C": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
-      "D": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+      "C": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan hasil pemeriksaan dengan temuan terdokumentasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh temuan terdokumentasi termasuk hasil pemeriksaan. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
+      "D": "Premis hanya menjamin hubungan itu pada sebagian anggota hasil pemeriksaan. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”.",
       "E": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada hasil pemeriksaan yang termasuk temuan terdokumentasi”."
     }
   },
@@ -4488,7 +4488,7 @@
   "SKD26-SET08-TIU-019": {
     "option_explanations": {
       "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengguna dengan akses terotorisasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh akses terotorisasi termasuk pengguna. Kesimpulan yang sah adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
-      "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "B": "Premis sudah menjamin keberadaan sebagian anggota pengguna yang akses terotorisasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
       "C": "Premis hanya menjamin hubungan itu pada sebagian anggota pengguna. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”.",
       "D": "Tepat. Sebagian pengguna termasuk akun resmi, dan semua akun resmi memenuhi kriteria akses terotorisasi; maka sebagian pengguna memenuhi kriteria akses terotorisasi.",
       "E": "Premis universal menyatakan semua akun resmi memenuhi kriteria akses terotorisasi. Karena itu, pernyataan bahwa sebagian anggota kelompok akun resmi bukan akses terotorisasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian pengguna memenuhi kriteria akses terotorisasi”."
@@ -4496,9 +4496,9 @@
   },
   "SKD26-SET08-TIU-020": {
     "option_explanations": {
-      "A": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+      "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan pengguna dengan akses terotorisasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh akses terotorisasi termasuk pengguna. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
       "B": "Premis universal menyatakan semua pengguna termasuk akun resmi. Karena itu, pernyataan bahwa sebagian anggota kelompok pengguna bukan akun resmi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
-      "C": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
+      "C": "Premis hanya menjamin hubungan itu pada sebagian anggota pengguna. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
       "D": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada pengguna yang termasuk akses terotorisasi”.",
       "E": "Tepat. Karena semua pengguna termasuk akun resmi dan tidak ada akun resmi yang termasuk akses terotorisasi, maka tidak ada pengguna yang termasuk akses terotorisasi."
     }
@@ -5073,7 +5073,7 @@
   "SKD26-SET09-TIU-019": {
     "option_explanations": {
       "A": "Premis hanya menjamin hubungan itu pada sebagian anggota rencana kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
-      "B": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "B": "Premis sudah menjamin keberadaan sebagian anggota rencana kerja yang kegiatan terukur. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
       "C": "Premis universal menyatakan semua program prioritas memenuhi kriteria kegiatan terukur. Karena itu, pernyataan bahwa sebagian anggota kelompok program prioritas bukan kegiatan terukur bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”.",
       "D": "Tepat. Sebagian rencana kerja termasuk program prioritas, dan semua program prioritas memenuhi kriteria kegiatan terukur; maka sebagian rencana kerja memenuhi kriteria kegiatan terukur.",
       "E": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Sebagian rencana kerja memenuhi kriteria kegiatan terukur”."
@@ -5082,10 +5082,10 @@
   "SKD26-SET09-TIU-020": {
     "option_explanations": {
       "A": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
-      "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
+      "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan rencana kerja dengan kegiatan terukur tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh kegiatan terukur termasuk rencana kerja. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
       "C": "Tepat. Karena semua rencana kerja termasuk program prioritas dan tidak ada program prioritas yang termasuk kegiatan terukur, maka tidak ada rencana kerja yang termasuk kegiatan terukur.",
       "D": "Premis universal menyatakan semua rencana kerja termasuk program prioritas. Karena itu, pernyataan bahwa sebagian anggota kelompok rencana kerja bukan program prioritas bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”.",
-      "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”."
+      "E": "Premis hanya menjamin hubungan itu pada sebagian anggota rencana kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada rencana kerja yang termasuk kegiatan terukur”."
     }
   },
   "SKD26-SET09-TIU-021": {
@@ -5660,17 +5660,17 @@
       "A": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
       "B": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
       "C": "Tepat. Sebagian lokasi kerja termasuk peta risiko, dan semua peta risiko memenuhi kriteria bahaya teridentifikasi; maka sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi.",
-      "D": "Opsi ini menyatakan bahwa tidak satu pun anggota memenuhi hubungan yang disebutkan. Premis tidak membuktikan penyangkalan seluas itu; yang dapat disimpulkan adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”. Jangan mengubah informasi tentang sebagian anggota atau satu relasi menjadi klaim negatif untuk seluruh kelompok.",
+      "D": "Premis sudah menjamin keberadaan sebagian anggota lokasi kerja yang bahaya teridentifikasi. Opsi “tidak ada” meniadakan keberadaan tersebut, sehingga bertentangan dengan kesimpulan yang didukung, yaitu “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”.",
       "E": "Premis universal menyatakan semua peta risiko memenuhi kriteria bahaya teridentifikasi. Karena itu, pernyataan bahwa sebagian anggota kelompok peta risiko bukan bahaya teridentifikasi bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Sebagian lokasi kerja memenuhi kriteria bahaya teridentifikasi”."
     }
   },
   "SKD26-SET10-TIU-020": {
     "option_explanations": {
       "A": "Premis universal menyatakan semua lokasi kerja termasuk peta risiko. Karena itu, pernyataan bahwa sebagian anggota kelompok lokasi kerja bukan peta risiko bertentangan langsung dengan premis. Kesimpulan yang didukung seluruh premis adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
-      "B": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
+      "B": "Opsi ini membalik arah hubungan antarkelompok. Premis yang menghubungkan lokasi kerja dengan bahaya teridentifikasi tidak otomatis membuktikan arah sebaliknya, yaitu bahwa seluruh bahaya teridentifikasi termasuk lokasi kerja. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
       "C": "Opsi ini tidak mengikuti hubungan dan kuantor yang dinyatakan dalam premis. Pada silogisme, jangan membalik relasi, memperluas “sebagian” menjadi “semua”, atau menambahkan negasi tanpa dasar. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”.",
       "D": "Tepat. Karena semua lokasi kerja termasuk peta risiko dan tidak ada peta risiko yang termasuk bahaya teridentifikasi, maka tidak ada lokasi kerja yang termasuk bahaya teridentifikasi.",
-      "E": "Opsi ini menyatakan hubungan universal yang tidak dijamin oleh premis. Informasi tentang sebagian anggota atau satu arah hubungan antarkelompok tidak otomatis berlaku bagi seluruh anggota dan tidak dapat dibalik. Kesimpulan yang sah adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”."
+      "E": "Premis hanya menjamin hubungan itu pada sebagian anggota lokasi kerja. Opsi ini mengubah kuantor “sebagian” menjadi “semua”, padahal tidak ada premis yang menyatakan seluruh anggota kelompok memiliki sifat tersebut. Kesimpulan yang didukung adalah “Tidak ada lokasi kerja yang termasuk bahaya teridentifikasi”."
     }
   },
   "SKD26-SET10-TIU-021": {
