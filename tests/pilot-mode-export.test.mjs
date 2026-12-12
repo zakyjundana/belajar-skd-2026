@@ -57,3 +57,15 @@ test("website offers a fixed-bank pilot and requires a deliberate CSV export cli
   assert.match(app, /Tidak meminta nama atau email dan tidak mengirim jawaban otomatis/);
   assert.match(app, /Ganti ID peserta anonim/);
 });
+
+test("pilot question selection deduplicates overlay records by stable ID", () => {
+  const selected = capture.selectUniqueItems([
+    { id: "Q1", version: "base" },
+    { id: "Q1", version: "overlay" },
+    { id: "Q2", version: "base" },
+    { id: null, version: "generator" }
+  ], 10);
+  assert.equal(selected.length, 2);
+  assert.deepEqual(selected.map((item) => item.id), ["Q1", "Q2"]);
+  assert.equal(selected[0].version, "overlay");
+});
