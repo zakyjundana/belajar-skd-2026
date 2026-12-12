@@ -1,0 +1,105 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import vm from "node:vm";
+
+const root = new URL("../", import.meta.url);
+const readText = (path) => readFile(new URL(path, root), "utf8");
+const readJson = async (path) => JSON.parse(await readText(path));
+const normalize = (value) => String(value ?? "")
+  .normalize("NFKC")
+  .trim()
+  .replace(/\\s+/g, " ")
+  .toLocaleLowerCase("id-ID");
+
+function uniquePrompts(items, getPrompt, label) {
+  const seen = new Map();
+  for (const item of items) {
+    const prompt = normalize(getPrompt(item));
+    assert.ok(prompt, `${label}: empty prompt ${item.id}`);
+    const firstId = seen.get(prompt);
+    assert.equal(firstId, undefined, `${label}: duplicate prompt in ${firstId} and ${item.id}`);
+    seen.set(prompt, item.id);
+  }
+}
+
+async function loadBatch02() {
+  const context = { window: {} };
+  vm.runInNewContext(await readText("question-bank/batch-02.js"), context);
+  return context.window.SKD_BATCH_02;
+}
+
+test("v3 source keeps all 1,100 prompts unique and remains a draft for SME review", async () => {
+  const source = await readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
+  const questions = source.sets.flatMap((set) => set.questions);
+
+  assert.equal(questions.length, 1100);
+  assert.equal(new Set(questions.map((q) => q.id)).size, 1100);
+  assert.equal(source.release_status, "draft_requires_SME_review");
+  uniquePrompts(questions, (q) => q.question, "v3 source");
+});
+
+test("compact bank contains 1,030 unique prompts and retains the SME-review status", async () => {
+  const bank = await readJson("data/bank.json");
+
+  assert.equal(bank.items.length, 1030);
+  assert.equal(new Set(bank.items.map((q) => q.id)).size, 1030);
+  assert.equal(bank.status, "draft_requires_SME_review");
+  uniquePrompts(bank.items, (q) => q.q, "compact bank");
+});
+
+test("revised percentage questions have correct recalculated answer keys", async () => {
+  const source = await readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
+  const questions = new Map(source.sets.flatMap((set) => set.questions).map((q) => [q.id, q]));
+  const expected = {
+    "SKD26-SET04-TIU-004": { total: 420, rate: 15, value: 63 },
+    "SKD26-SET08-TIU-008": { total: 520, rate: 35, value: 182 },
+    "SKD26-SET10-TIU-004": { total: 440, rate: 15, value: 66 }
+  };
+
+  for (const [id, spec] of Object.entries(expected)) {
+    const question = questions.get(id);
+    assert.ok(question, id);
+    const answer = question.options.find((option) => option.key === question.answer)?.text;
+    assert.equal(Number(answer), spec.total * spec.rate / 100, id);
+    assert.equal(Number(answer), spec.value, id);
+    assert.match(question.explanation, new RegExp(String(spec.total)));
+  }
+});
+
+test("all ten source figural matrices are synchronized to Batch 02 with valid keys", async () => {
+  const source = await readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
+  const batch = await loadBatch02();
+  const sourceMatrices = source.sets.flatMap((set) => set.questions)
+    .filter((q) => q.section === "TIU" && q.topic === "Figural – Matriks simbol");
+  const batchById = new Map(batch.questions.map((q) => [q.id, q]));
+
+  assert.equal(sourceMatrices.length, 10);
+
+  for (const question of sourceMatrices) {
+    const rows = question.question.split("\\n").slice(1, 4)
+      .map((line) => line.trim().split(/\\s+/));
+    assert.equal(rows.length, 3, question.id);
+    assert.ok(rows.every((row) => row.length === 3), question.id);
+
+    const symbols = [...new Set(rows.flat().filter((symbol) => symbol !== "?"))];
+    assert.equal(symbols.length, 3, question.id);
+    for (const row of rows) {
+      assert.equal(new Set(row.filter((symbol) => symbol !== "?")).size, 3, question.id);
+    }
+
+    const missingInLastRow = symbols.find((symbol) => !rows[2].includes(symbol));
+    const missingInLastColumn = symbols.find((symbol) => !rows.slice(0, 2).some((row) => row[2] === symbol));
+    assert.equal(missingInLastRow, missingInLastColumn, question.id);
+
+    const correctOption = question.options.find((option) => option.key === question.answer)?.text;
+    assert.equal(correctOption, missingInLastRow, question.id);
+
+    const batchItem = batchById.get(question.id);
+    assert.ok(batchItem, question.id);
+    assert.deepEqual(batchItem.o, question.options.map((option) => option.text), question.id);
+    assert.equal(batchItem.a, "ABCDE".indexOf(question.answer), question.id);
+    assert.equal(batchItem.p, question.explanation, question.id);
+    assert.match(batchItem.q, /<table><tbody>/, question.id);
+  }
+});
