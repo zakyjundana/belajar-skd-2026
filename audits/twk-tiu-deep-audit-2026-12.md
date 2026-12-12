@@ -63,7 +63,7 @@ Tidak ada kunci yang diubah pada butir-butir yang disentuh. Empat belas butir di
 4. [Perpres 46/2025](https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025) — perubahan kedua aturan pengadaan.
 5. [UU 7/2011 tentang Mata Uang](https://peraturan.bpk.go.id/Download/28597/UU%207%20Tahun%202011.pdf).
 6. [UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara](https://peraturan.bpk.go.id/Details/38661/uu-no-24-tahun-2009).
-7. [UU 23/2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara](https://peraturan.bpk.go.id/Download/??/UU%20Nomor%2023%20Tahun%202019.pdf) — periksa tautan dokumen resmi melalui JDIH BPK bila URL unduhan berubah.
+7. [UU 23/2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara](https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019) — periksa tautan dokumen resmi melalui JDIH BPK bila URL unduhan berubah.
 8. [UU 28/1999 tentang Penyelenggara Negara yang Bersih dan Bebas KKN](https://peraturan.bpk.go.id/Download/33845/UU%20Nomor%2028%20Tahun%201999.pdf).
 9. [UU 3/2025 tentang perubahan UU TNI](https://peraturan.bpk.go.id/Details/319166/uu-no-3-tahun-2025).
 10. [UU 14/2008 tentang Keterbukaan Informasi Publik](https://peraturan.bpk.go.id/Details/39047/uu-no-14-tahun-2008).
