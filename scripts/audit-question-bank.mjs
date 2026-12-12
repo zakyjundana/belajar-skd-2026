@@ -15,7 +15,7 @@ const SUBTEST_BY_CODE = {
 
 const REQUIRED_OPTIONS = ["A", "B", "C", "D", "E"];
 
-function loadBank(path) {
+export function loadBank(path) {
   const context = { window: {} };
   const source = readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
   vm.runInNewContext(source, context, { filename: path });
