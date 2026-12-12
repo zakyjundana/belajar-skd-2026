@@ -64,7 +64,7 @@ test("TIU option notes distinguish syllogism errors and avoid unit duplication",
 
   const negativeSyllogism = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-020");
   assert.match(negativeSyllogism.option_explanations.D, /hubungan tidak diketahui, padahal dua premis telah membentuk rantai/);
-  assert.match(negativeSyllogism.option_explanations.E, /Membalik arah hubungan/);
+  assert.match(negativeSyllogism.option_explanations.E, /membalik arah hubungan/i);
 
   const workRate = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-015");
   assert.doesNotMatch(JSON.stringify(workRate.option_explanations), /hari hari/);
