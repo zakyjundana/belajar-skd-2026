@@ -37,3 +37,10 @@ Tes memeriksa 650 soal objektif, cakupan A–E, jumlah 645 × 5 penjelasan baru,
 Setelah pass pertama, audit teks menemukan 595 penjelasan TWK masih memakai kalimat fallback yang terlalu generik walaupun telah menyebut teks opsi. Kelima ratus sembilan puluh lima catatan itu kemudian diganti dengan alasan konseptual yang lebih spesifik berdasarkan opsi dan kompetensi, termasuk keseimbangan hak/kewajiban, pembagian kewenangan, anti-diskriminasi, konflik kepentingan/gratifikasi, akuntabilitas, bahasa resmi, partisipasi publik, kebebasan berpendapat, wawasan nusantara, akses layanan, pembatasan hak, keterbukaan informasi, lingkungan, kebijakan berbasis bukti, serta netralitas ASN.
 
 Tes regresi kini menolak placeholder generik tersebut. Perubahan ini meningkatkan kekhususan editorial, namun tetap belum menggantikan review manusia atas seluruh opsi, konteks skenario, dan dasar hukum.
+
+
+## Pass lanjutan — kekhususan penjelasan TIU
+
+Seluruh 350 soal TIU kini memiliki penjelasan benar/salah yang dirangkai menurut tipe penalarannya. Penjelasan distraktor diperinci untuk deret, perhitungan persentase, perbandingan, laju kerja, silogisme, analitis, penalaran induktif, analogi arah, serial simbol, dan matriks. Pemeriksaan contoh khusus memperbaiki pembedaan kesalahan silogisme (kontradiksi terhadap premis, pembalikan arah relasi, dan generalisasi kuantor) serta menghindari duplikasi satuan pada soal laju kerja. Tes regresi ditambahkan untuk melindungi contoh-contoh tersebut.
+
+Ini memperbaiki kejelasan editorial, tetapi belum menggantikan pengecekan manual setiap soal dan semua distraktor oleh reviewer TIU independen. Untuk pola figural dan soal dengan beberapa kemungkinan aturan, reviewer tetap perlu memeriksa apakah satu aturan yang dimaksud memang cukup tegas dari stimulus.
