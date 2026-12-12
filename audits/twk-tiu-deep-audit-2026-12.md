@@ -27,7 +27,7 @@ Soal verbal/silogisme, kecukupan data, penalaran analitis, pola arah, pergeseran
 
 ## Hasil TWK dan koreksi yang diterapkan
 
-Tidak ada kunci yang diubah pada butir-butir yang disentuh. Empat belas butir diperbaiki pada fakta, redaksi, atau ketepatan dasar hukum/pembahasan:
+Tidak ada kunci yang diubah pada butir-butir yang disentuh. Lima belas butir diperbaiki pada fakta, redaksi, atau ketepatan dasar hukum/pembahasan:
 
 | ID | Koreksi |
 |---|---|
