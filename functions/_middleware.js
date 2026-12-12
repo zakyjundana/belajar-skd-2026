@@ -45,10 +45,14 @@ const PUBLIC_API_PATHS = new Set([
   "/api/auth/me"
 ]);
 
+const PUBLIC_CONTENT_PATHS = new Set(["/blog", "/sitemap.xml"]);
+
 function isPublicRequest(pathname) {
   return PUBLIC_PAGE_PATHS.has(pathname) ||
     PUBLIC_ASSET_PATHS.has(pathname) ||
-    PUBLIC_API_PATHS.has(pathname);
+    PUBLIC_API_PATHS.has(pathname) ||
+    PUBLIC_CONTENT_PATHS.has(pathname) ||
+    pathname.startsWith("/blog/");
 }
 
 function unauthorizedApiResponse() {
