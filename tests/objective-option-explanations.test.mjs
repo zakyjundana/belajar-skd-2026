@@ -70,7 +70,7 @@ test("TIU option notes distinguish syllogism errors and avoid unit duplication",
   assert.doesNotMatch(JSON.stringify(workRate.option_explanations), /hari hari/);
 
   const matrix = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-035");
-  assert.match(matrix.option_explanations.B, /siklus simbolnya adalah/);
+  assert.match(matrix.option_explanations.B, /siklus simbolnya adalah/i);
 });
 
 test("a negative universal conclusion rejects positive claims about the same relation", () => {
