@@ -41,6 +41,20 @@ Untuk TKP:
 - TKP tidak mempunyai kunci resmi A–E yang dipublikasikan untuk soal orisinal. Statistik pilihan dapat menunjukkan pola respons, tetapi tidak membuktikan bahwa urutan skor editorial benar.
 - Jangan mengumpulkan identitas sensitif. Gunakan ID anonim dan minimalkan data peserta.
 
-## Batasan implementasi saat ini
+## Cara mengumpulkan respons pilot melalui website
 
-Script menghitung analisis jika file respons tersedia. Ia tidak membuat respons peserta dan tidak mengklaim bank telah diuji. Integrasi ekspor respons kanonis dari browser perlu dilakukan sebelum pengumpulan pilot berskala besar.
+Pada halaman Tryout kini tersedia dua pilihan: tryout biasa dan **Mode pilot anonim**.
+
+Mode pilot:
+- memilih 110 item yang memiliki ID sumber stabil (TWK 30, TIU 35, TKP 45); soal generator tanpa ID tetap tidak dimasukkan;
+- mengacak posisi opsi seperti tryout biasa, lalu merekam indeks opsi asli (0–4) saat diekspor;
+- setelah peserta menyelesaikan sesi, peserta dapat secara sukarela menekan tombol **Unduh CSV respons**;
+- menghasilkan file lokal dengan ID peserta acak, ID sesi, ID soal, dan indeks opsi. Tidak memuat nama, email, isi jawaban, atau identitas akun;
+- tidak mengirim respons ke server dan tidak merekam jawaban secara otomatis. Peserta harus secara sadar mengunduh dan menyerahkan file tersebut kepada pengelola pilot;
+- menyertakan baris dengan `option_index` kosong untuk butir yang dilewati. Omission dihitung sebagai skor 0 dan tetap masuk denominator analisis.
+
+ID pseudonim peserta disimpan di local storage agar sesi berulang pada browser yang sama dapat dihubungkan. Pada perangkat bersama, gunakan tombol **Ganti ID peserta anonim** sebelum peserta berikutnya. Jangan menggabungkan file yang berasal dari satu perangkat bersama tanpa mengecek ID peserta.
+
+## Batasan implementasi dan interpretasi
+
+Mode pilot menyediakan jalur ekspor respons kanonis, tetapi **tidak membuat respons peserta**. Sampai file pilot nyata dikumpulkan dan dianalisis, tidak ada angka empiris untuk tingkat kesulitan, fungsi distraktor, atau daya pembeda. Analisis bersifat eksploratif; hasil tidak mengesahkan kunci objektif, skor editorial TKP, atau bank sebagai materi resmi pemerintah.
