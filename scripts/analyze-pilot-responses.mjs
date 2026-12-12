@@ -207,6 +207,15 @@ export function analyzePilot(questions, rawRows, options = {}) {
   }
 
   const sessions = new Set(responses.map((response) => response.participantId + "::" + response.sessionId));
+  const participants = new Set(responses.map((response) => response.participantId));
+  const sessionsPerParticipant = new Map();
+  for (const response of responses) {
+    sessionsPerParticipant.set(
+      response.participantId,
+      (sessionsPerParticipant.get(response.participantId) || 0) + 1
+    );
+  }
+  const repeatedParticipants = [...sessionsPerParticipant.values()].filter((count) => count > 1).length;
   const summary = {};
   for (const subtest of ["TWK", "TIU", "TKP"]) {
     const itemList = itemReports.filter((item) => item.subtest === subtest);
@@ -216,6 +225,8 @@ export function analyzePilot(questions, rawRows, options = {}) {
     summary[subtest] = {
       itemsWithResponses: itemList.length,
       responses: itemList.reduce((sum, item) => sum + item.responseCount, 0),
+      answeredResponses: itemList.reduce((sum, item) => sum + item.answeredCount, 0),
+      omissions: itemList.reduce((sum, item) => sum + item.omittedCount, 0),
       meanObjectiveProportionCorrect: subtest === "TKP" ? null : (itemList.length
         ? Number(mean(itemList.map((item) => item.proportionCorrect)).toFixed(4)) : null),
       meanTkpEditorialScore: subtest === "TKP" && itemList.length
@@ -227,7 +238,8 @@ export function analyzePilot(questions, rawRows, options = {}) {
   }
 
   if (!responses.length) errors.push("No valid response rows were found.");
-  if (responses.length && sessions.size < 30) warnings.push("Fewer than 30 participant-sessions are available; discrimination statistics are unstable.");
+  if (responses.length && participants.size < 30) warnings.push("Fewer than 30 unique participants are available; discrimination statistics are unstable.");
+  if (repeatedParticipants > 0) warnings.push(`${repeatedParticipants} participant ID(s) have multiple sessions; treat these observations as clustered rather than independent participants.`);
   return {
     generatedAt: new Date().toISOString(),
     method: {
@@ -238,7 +250,13 @@ export function analyzePilot(questions, rawRows, options = {}) {
       optionMapping: "option_index is the canonical, pre-shuffle bank index (0–4), not the displayed A–E letter; blank option_index means omitted and contributes 0 to the subtest score",
       omissionHandling: "each exported question row represents an administered item; a blank option_index is an omission, retained in the denominator and scored as 0"
     },
-    sample: { participantSessions: sessions.size, validResponses: responses.length, invalidRows, unknownIds, duplicateRows },
+    sample: {
+      participants: participants.size,
+      participantSessions: sessions.size,
+      repeatedParticipants,
+      validResponses: responses.length,
+      invalidRows, unknownIds, duplicateRows
+    },
     summary, itemReports, warnings, errors
   };
 }
