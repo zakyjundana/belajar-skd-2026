@@ -19,7 +19,7 @@ test("pilot CSV exports canonical source option indexes and preserves omissions"
     ],
     answers: { 0: 3 }
   });
-  const rows = parseCsv(result.csv.replace(/^\uFEFF/, ""));
+  const rows = parseCsv(result.csv);
   assert.equal(result.rowCount, 2);
   assert.equal(rows.length, 2);
   assert.equal(rows[0].question_id, "SKD26-SET01-TWK-001");
@@ -66,6 +66,6 @@ test("pilot question selection deduplicates overlay records by stable ID", () =>
     { id: null, version: "generator" }
   ], 10);
   assert.equal(selected.length, 2);
-  assert.deepEqual(selected.map((item) => item.id), ["Q1", "Q2"]);
+  assert.equal(JSON.stringify(selected.map((item) => item.id)), JSON.stringify(["Q1", "Q2"]));
   assert.equal(selected[0].version, "overlay");
 });
