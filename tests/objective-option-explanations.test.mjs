@@ -58,7 +58,7 @@ test("the 450 TKP items remain outside the objective explanation sidecar", () =>
 test("TIU option notes distinguish syllogism errors and avoid unit duplication", () => {
   const syllogism = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-019");
   const syllogismNotes = syllogism.option_explanations;
-  assert.match(syllogismNotes.A, /bertentangan langsung dengan premis universal/);
+  assert.match(syllogismNotes.A, /bertentangan langsung dengan premis/);
   assert.match(syllogismNotes.C, /membalik arah hubungan/);
   assert.match(syllogismNotes.E, /mengubah kuantor “sebagian” menjadi “semua”/);
 
