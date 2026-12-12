@@ -24,8 +24,8 @@ The government source establishes the competency framework and scoring range. It
 | Exact duplicate prompts | 0 |
 | Missing topic or difficulty labels | 0 |
 | Structural errors in automated audit | 0 |
-| Full A–E option explanations | 455 / 1,100 (41%) |
-| Questions still missing five item-specific option explanations | 645 / 1,100 (59%) |
+| Full A–E option explanations at app load order | 1,100 / 1,100 (100%; includes the 645-item first-pass sidecar) |
+| Objective explanations pending human content review | 645 questions / 3,225 option notes |
 | Reused rationale texts | 91 rationale groups across 802 records |
 
 The duplicate-prompt issue in TIU percentage items was corrected by changing the underlying data and rechecking the keyed answer, not by weakening the duplicate detector.
@@ -83,10 +83,10 @@ The latest completed run on the audit branch passed. The audit reports 1,100 uni
 
 ## 5. Open review requirements — do not mark final
 
-1. **645 objective questions still need option-by-option explanations.** The current question-specific rationale field is not equivalent to five justified explanations for each option.
+1. **The 645 previously missing objective questions now have A–E explanation fields.** The explanations are first-pass editorial text attached by immutable question ID; human reviewers must still confirm each distractor-specific explanation is accurate, sufficiently contextual, and not templated or overgeneralised.
 2. **91 repeated rationale groups across 802 records need an editorial pass.** Confirm that each scenario variation is actually addressed and not merely receiving a copied generic explanation.
 3. **Independent subject-matter review remains outstanding** for TWK legal/constitutional references, TIU reasoning and edge cases, and TKP option ordering.
-4. **Psychometric review has not been done.** There are no pilot-response statistics, item-discrimination metrics, or evidence that difficulty labels are empirically calibrated.
+4. **Psychometric review has not yet been performed.** A CSV template and analysis script are now present (`data/pilot-response-template.csv`, `scripts/analyze-pilot-responses.mjs`), but no real participant-response file has been supplied; therefore no empirical difficulty, distractor functioning, or discrimination results can yet be reported.
 5. **Authenticated browser testing of the learning/tryout flows remains a separate release gate.**
 
 Keep `content_review_status: "review_required"`. Do not describe Batch 02 as final, official, government-endorsed or expert-validated.
@@ -160,15 +160,16 @@ Priority cases that should remain on the independent-review list include teamwor
 
 The official TKP framework includes six domains: public service, work networking, socio-cultural relations, ICT adaptation, professionalism and anti-radicalism.
 
-- Batch 02 has 0 questions explicitly mapped to anti-radicalism.
-- Batch 01 has 2 questions explicitly mapped to that domain.
-- The current combined app pool therefore has only 2 explicitly mapped anti-radicalism questions.
+- The 1,100-question Batch 02 core remains at 0 items mapped to anti-radicalism.
+- Batch 01 contains 2 explicitly mapped anti-radicalism items.
+- A separate supplementary module `question-bank/anti-radicalism-practice.js` now adds 20 original TKP practice items across 20 scenario formats.
+- The current application pool therefore has 22 explicit anti-radicalism practice items (2 in Batch 01 + 20 in the separate supplementary module); the core Batch 02 distribution remains unchanged.
 
-The decree does not establish a required quota for each subdomain, so this is recorded as a coverage and variety gap, not a formal claim of regulatory non-compliance. A dedicated anti-radicalism practice set should be authored and reviewed before describing domain coverage as balanced.
+The decree does not establish a required quota for each subdomain, so this is recorded as a coverage and variety gap, not a formal claim of regulatory non-compliance. The supplementary 20-item set improves variety but is an editorial draft. Independent subject-matter review is still required before describing coverage or score ordering as validated.
 
 ### 7.6 Explanation coverage
 
-At application load order, five TWK items have A–E option explanations and all 450 TKP items have A–E score rationales: 455 of 1,100 items (41%). The remaining 645 objective items (295 TWK and 350 TIU) have a main explanation, but not five item-specific option explanations.
+At application load order, all 650 objective items (300 TWK and 350 TIU) now have five A–E explanation fields: five were already covered by the earlier editorial sidecar and the remaining 645 (295 TWK + 350 TIU) are supplied by `batch-02-objective-option-explanations.js`. Together with the 450 TKP A–E score-rationale records, the structural option-explanation coverage is 1,100/1,100 (100%). The new 645-item sidecar is explicitly a first-pass editorial draft and remains pending item-by-item human review.
 
 The main explanation field contains 389 distinct texts. 91 texts are reused across 802 records, generally across contextual variants of a shared archetype. This may be acceptable for a shared concept only where the explanation still addresses the facts of the particular scenario. A contextualisation pass remains required.
 
@@ -190,6 +191,23 @@ Batch 02 remains review_required.
 
 **Suitable to continue internal Preview testing:** structural checks, the reviewed TIU calculations and logic families, TWK distractor-bias correction, and internal TKP score-array consistency.
 
-**Not ready to describe as final:** independent legal/factual verification of all TWK claims, item-specific explanations for the remaining 645 objective items, stronger contextual variation and distractor plausibility, anti-radicalism coverage, independent TKP scoring review, and psychometric validation.
+**Not ready to describe as final:** independent legal/factual review of all TWK claims, human acceptance of the 645 first-pass A–E explanation sets, a plausibility/context pass on distractors, independent TKP score-rubric review, and real-participant psychometric validation. A supplementary 20-item anti-radicalism module is available in Preview but still requires independent review.
 
 No government body has endorsed this bank. The questions and editorial score ladders are independently authored learning material mapped to the official framework.
+
+
+## 9. Addendum — Preview updates on 12 December 2026
+
+This section records changes made after the original audit. It supersedes any earlier count in this report where the original count described the pre-sidecar state.
+
+- Added `question-bank/batch-02-objective-option-explanations.js` with five option explanations for each of the 645 previously uncovered objective records (3,225 A–E notes). It does not alter stems, options, answer-key indices or main explanations.
+- Updated `index.html` to load the sidecar before `assets/app.js` and updated `scripts/audit-question-bank.mjs` to load the same sidecar. The audit must measure the app load order, not only the source base file.
+- Added a structural regression test for explanation coverage and source integrity. The test asserts 650 objective records are covered by the pre-existing and new sidecars, 645 new records receive five notes each, and the original question fields remain unchanged.
+- Added a separate 20-item anti-radicalism TKP practice module. It is not part of the 1,100 core Batch 02 records and does not change the 300/350/450 core distribution.
+- Added `question-bank/TWK_PRIMARY_SOURCE_AUDIT.md` to link current government primary sources and reconcile stale question-ID mappings from earlier review notes.
+- Added `question-bank/TKP_INDEPENDENT_REVIEW_BRIEF.md` and `question-bank/tkp-independent-review-matrix.csv` for the 45-archetype independent review request. No reviewer has completed or signed off the matrix yet.
+- Added a pilot-response template, analysis script and protocol. No empirical pilot statistics are available until anonymised participant responses exist.
+
+### CI run for the Preview branch
+
+The GitHub Actions run on the current Preview head completed successfully: 111 tests passed, 0 failed; question-bank audit reported 0 structural errors; TKP score consistency reported 45 archetypes, 450 records, 19 high-priority and 26 medium-priority flags calibrated, and 450 aligned A–E score rationales. Editorial observations remain non-blocking and do not amount to subject-matter or psychometric validation.
