@@ -33,6 +33,7 @@ test("645 previously missing objective questions receive five A-E explanations",
       const note = q.option_explanations?.[letter];
       assert.equal(typeof note, "string", q.id + " missing " + letter);
       assert.ok(note.trim().length >= 60, q.id + " explanation too short for " + letter);
+      assert.doesNotMatch(note, /Opsi ini mengusulkan tindakan:/, q.id + " retains generic TWK placeholder for " + letter);
     }
   }
 });
