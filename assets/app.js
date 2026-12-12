@@ -107,19 +107,8 @@ q('ind','Logam besi, tembaga, aluminium, dan perak yang diuji semuanya memuai ke
 q('ind','Kota P dan kota Q memiliki jumlah penduduk, iklim, dan pola transportasi yang mirip. Setelah membangun jalur sepeda terproteksi, polusi udara di kota P turun. Simpulan analogi induktif yang paling wajar adalah ...',['Kota Q kemungkinan juga mengalami penurunan polusi jika membangun jalur serupa','Kota Q pasti bebas polusi','Kota Q tidak perlu membangun jalur sepeda','Polusi kota P turun karena iklimnya','Semua kota di dunia akan bebas polusi'],0,'Analogi induktif menghasilkan kesimpulan berupa kemungkinan, berdasarkan kesamaan yang relevan.');
 q('ind','Data lima tahun menunjukkan pengajuan izin usaha selalu meningkat pada bulan setelah sosialisasi daring dilakukan. Pernyataan yang paling tepat adalah ...',['Sosialisasi daring kemungkinan berkaitan dengan kenaikan pengajuan izin','Sosialisasi daring adalah satu-satunya penyebab kenaikan','Pengajuan izin tidak akan naik tanpa sosialisasi','Sosialisasi tatap muka tidak ada gunanya','Kenaikan pengajuan terjadi secara kebetulan setiap tahun'],0,'Pola berulang menunjukkan hubungan, tetapi tidak membuktikan penyebab tunggal.');
 
-// TIU numerik: kecukupan data
-const KD=['Pernyataan (1) SAJA cukup, pernyataan (2) SAJA tidak cukup','Pernyataan (2) SAJA cukup, pernyataan (1) SAJA tidak cukup','DUA pernyataan BERSAMA-SAMA cukup, satu pernyataan saja tidak cukup','Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA juga cukup','Pernyataan (1) dan (2) TIDAK cukup'];
-const kd=(text,a,p)=>q('kec',text+'<br><br>Data manakah yang cukup untuk menjawab?',KD,a,p,1);
-kd('Berapakah nilai x?<br>(1) 2x + y = 10<br>(2) x − y = 2',2,'Dua persamaan dengan dua variabel: x = 4. Masing-masing saja tidak cukup.');
-kd('Berapakah nilai x?<br>(1) 3x − 7 = 11<br>(2) x > 2',0,'(1) memberi x = 6. (2) hanya batas.');
-kd('Apakah n (bilangan bulat) genap?<br>(1) n² genap<br>(2) n + 3 ganjil',3,'(1) kuadrat genap hanya dari bilangan genap; (2) n + 3 ganjil → n genap. Masing-masing cukup.');
-kd('Berapakah umur ayah sekarang?<br>(1) Umur ayah 3 kali umur anaknya.<br>(2) Lima tahun lalu umur ayah 4 kali umur anaknya.',2,'3a − 5 = 4(a − 5) → a = 15, ayah 45 tahun. Perlu keduanya.');
-kd('Berapakah harga satu buku?<br>(1) Harga 3 buku dan 2 pena adalah Rp24.000.<br>(2) Harga satu pena Rp3.000.',2,'3b + 6.000 = 24.000 → b = Rp6.000.');
-kd('Berapakah nilai p?<br>(1) p² = 16<br>(2) p > 0',2,'(1) p = 4 atau −4; dengan (2), p = 4.');
-kd('Apakah y > 5?<br>(1) y > 3<br>(2) y² = 49 dan y positif',1,'(2) y = 7, pasti > 5. (1) belum pasti.');
-kd('Berapa kecepatan rata-rata mobil itu?<br>(1) Mobil menempuh jarak 120 km.<br>(2) Mobil berangkat pukul 08.00.',4,'Tidak ada informasi waktu tempuh, sehingga data tidak cukup.');
-kd('Berapakah jumlah pegawai perempuan di kantor itu?<br>(1) Jumlah seluruh pegawai 120 orang.<br>(2) Perbandingan pegawai laki-laki dan perempuan 3 : 5.',2,'120 × 5/8 = 75 orang.');
-kd('Berapakah luas persegi panjang itu?<br>(1) Kelilingnya 30 cm.<br>(2) Panjangnya 2 kali lebarnya.',2,'2(2l + l) = 30 → l = 5, p = 10, luas 50 cm².');
+// TIU numerik: perbandingan kuantitatif mengikuti deskripsi KepmenPANRB 674/2026.
+// Soal kuantitatif editorial berada pada bank latihan; tidak memakai format kecukupan data.
 
 // TIU numerik: soal cerita tabel pernyataan
 const tb=(h,rows)=>'<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>';
@@ -640,7 +629,7 @@ function home(){if(accessState.checking||accessState.error){setProgressSyncStatu
  $('#prog').innerHTML=Object.keys(TOP).map(s=>`<div><h3>${s}</h3>${TOP[s].map(t=>{const a=acc(t.k),pc=a==null?0:Math.round(a*100);return `<div class="prow"><span>${t.n} ${t.b?NEW:''}</span><div class="bar"><i style="width:${pc}%"></i></div><span class="pc">${a==null?'–':pc+'%'}</span></div>`}).join('')}</div>`).join('');
  const practiceHist=LS.get('skd26.practiceHist',[]);
  $('#practice-hist').innerHTML=practiceHist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th>Topik</th><th class="n">Hasil</th><th class="n">Capaian</th></tr>${practiceHist.slice(0,8).map(h=>`<tr><td>${esc(h.d)}</td><td>${esc(h.subtest+' · '+h.title)}</td><td class="n">${h.tkp?h.bestScores+' skor 5':h.correct+' benar / '+h.total}</td><td class="n">${h.pct}%</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada sesi latihan. Pilih topik dan mulai latihan untuk membangun progres di sini.</p>';
- $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Lolos ambang':'Belum lolos'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
+ $('#hist').innerHTML=hist.length?`<div style="overflow-x:auto"><table><tr><th>Tanggal</th><th class="n">TWK</th><th class="n">TIU</th><th class="n">TKP</th><th class="n">Total</th><th>Status</th></tr>${hist.map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${h.TWK}</td><td class="n">${h.TIU}</td><td class="n">${h.TKP}</td><td class="n">${h.TWK+h.TIU+h.TKP}</td><td class="${h.ok?'pass':'fail'}">${h.ok?'Memenuhi ambang umum':'Belum memenuhi ambang umum'}</td></tr>`).join('')}</table></div>`:'<p class="sec">Belum ada tryout. Hasil tryout pertamamu akan tercatat di sini dan ditampilkan per nomor di papan soal.</p>'}
 $('#reco').onclick=e=>{const b=e.target.closest('[data-go]');if(b){lk=b.dataset.go;LSess=null;location.hash='latihan'}};
 
 /* ---------- materi ---------- */
