@@ -38,8 +38,8 @@ test("blind packet option text matches source exactly but shuffles the prior ord
     const original = sourceById.get(q.question_id);
     assert.ok(original, q.question_id);
     const reviewed = q.options.map((o) => o.text).slice().sort();
-    const expected = original.o.slice().sort();
-    assert.deepEqual(reviewed, expected, q.question_id);
+    const expected = [...original.o].sort();
+    assert.equal(JSON.stringify(reviewed), JSON.stringify(expected), q.question_id);
     if (!q.options.every((o, index) => o.text === original.o[index])) changedOrderCount += 1;
   }
   assert.ok(changedOrderCount >= 400, "most items must conceal the original score order");
