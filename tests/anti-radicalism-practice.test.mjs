@@ -47,3 +47,11 @@ test("website loads the supplemental set before the application adds it to the T
   assert.match(app, /window\.SKD_ANTI_RAD_PRACTICE\?\.questions/);
   assert.match(app, /window\.SKD_ANTI_RAD_PRACTICE\.questions\.forEach\(item=>Q\.push/);
 });
+
+test("in-app Anti-Radicalism learning notes distinguish violent conduct from peaceful dissent", () => {
+  const app = read("assets/app.js");
+  assert.match(app, /Kemampuan berpikir dan bertindak bijak/);
+  assert.match(app, /Kritik terhadap kebijakan, perbedaan pendapat, aksi damai/);
+  assert.match(app, /Hindari profiling/);
+  assert.match(app, /rubrik editorial internal, bukan kunci skor resmi/);
+});
