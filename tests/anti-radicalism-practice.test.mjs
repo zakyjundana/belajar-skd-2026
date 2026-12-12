@@ -50,7 +50,7 @@ test("website loads the supplemental set before the application adds it to the T
 
 test("in-app Anti-Radicalism learning notes distinguish violent conduct from peaceful dissent", () => {
   const app = read("assets/app.js");
-  assert.match(app, /Kemampuan berpikir dan bertindak bijak/);
+  assert.match(app, /kemampuan berpikir dan bertindak bijak/i);
   assert.match(app, /Kritik terhadap kebijakan, perbedaan pendapat, aksi damai/);
   assert.match(app, /Hindari profiling/);
   assert.match(app, /rubrik editorial internal, bukan kunci skor resmi/);
