@@ -53,9 +53,9 @@ test("all 40 TIU Penalaran Induktif items present an explicit, reproducible patt
     const match = question.q.match(/urutan ([0-9, ]+)\. Jika pola hubungan/);
     assert.ok(match, question.id + " must state an observable numeric pattern");
     const values = match[1].split(",").map(value => Number(value.trim()));
-    assert.equal(values.length, 5);
-    let expected;
     const suffix = question.id.slice(-3);
+    assert.equal(values.length, suffix === "031" ? 6 : 5);
+    let expected;
     if (suffix === "028") {
       const diffs = values.slice(1).map((v,i)=>v-values[i]);
       assert.deepEqual(diffs, [diffs[0],diffs[0]*2,diffs[0]*3,diffs[0]*4]);
@@ -71,6 +71,7 @@ test("all 40 TIU Penalaran Induktif items present an explicit, reproducible patt
       assert.equal(values[2]-values[0],2);
       assert.equal(values[4]-values[2],2);
       assert.equal(values[3]-values[1],3);
+      assert.equal(values[5]-values[3],3);
       expected = values[4]+2;
     }
     assert.equal(Number(question.o[question.a]), expected, question.id);
