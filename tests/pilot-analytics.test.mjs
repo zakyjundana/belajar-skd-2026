@@ -57,3 +57,21 @@ test("invalid and duplicate response rows are reported", () => {
   assert.equal(report.sample.invalidRows, 1);
   assert.equal(report.sample.unknownIds, 1);
 });
+
+test("omitted answers remain in the administered denominator and score zero", () => {
+  const questions = new Map([
+    ["TWK-1", { id: "TWK-1", subtest: "TWK", keyIndex: 0, options: ["key", "d1", "d2", "d3", "d4"] }]
+  ]);
+  const report = analyzePilot(questions, [
+    { participant_id: "P1", session_id: "S1", question_id: "TWK-1", option_index: "0" },
+    { participant_id: "P2", session_id: "S1", question_id: "TWK-1", option_index: "1" },
+    { participant_id: "P3", session_id: "S1", question_id: "TWK-1", option_index: "" }
+  ], { minSample: 3 });
+  const item = report.itemReports[0];
+  assert.equal(item.responseCount, 3);
+  assert.equal(item.answeredCount, 2);
+  assert.equal(item.omittedCount, 1);
+  assert.equal(item.omissionPercent, 33.3);
+  assert.equal(item.proportionCorrect, 0.3333);
+  assert.equal(item.options[0].selectedPercentOfAnswered, 50);
+});
