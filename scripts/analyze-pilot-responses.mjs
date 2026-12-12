@@ -200,6 +200,9 @@ export function analyzePilot(questions, rawRows, options = {}) {
   const summary = {};
   for (const subtest of ["TWK", "TIU", "TKP"]) {
     const itemList = itemReports.filter((item) => item.subtest === subtest);
+    const discriminationValues = itemList
+      .map((item) => item.upperLowerDiscrimination)
+      .filter((value) => value !== null);
     summary[subtest] = {
       itemsWithResponses: itemList.length,
       responses: itemList.reduce((sum, item) => sum + item.responseCount, 0),
@@ -207,8 +210,8 @@ export function analyzePilot(questions, rawRows, options = {}) {
         ? Number(mean(itemList.map((item) => item.proportionCorrect)).toFixed(4)) : null),
       meanTkpEditorialScore: subtest === "TKP" && itemList.length
         ? Number(mean(itemList.map((item) => item.meanEditorialScore)).toFixed(3)) : null,
-      meanDiscrimination: itemList.length
-        ? Number(mean(itemList.map((item) => item.upperLowerDiscrimination).filter((v) => v !== null)).toFixed(4)) || null
+      meanDiscrimination: discriminationValues.length
+        ? Number(mean(discriminationValues).toFixed(4))
         : null
     };
   }
