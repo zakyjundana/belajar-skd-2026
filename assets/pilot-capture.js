@@ -29,6 +29,14 @@
     return participantId();
   }
 
+  function selectUniqueItems(items, limit) {
+    const unique = new Map();
+    for (const item of Array.isArray(items) ? items : []) {
+      if (item && typeof item.id === "string" && item.id.trim()) unique.set(item.id, item);
+    }
+    return [...unique.values()].slice(0, Math.max(0, Number(limit) || 0));
+  }
+
   function csvCell(value) {
     const text = String(value ?? "");
     return /[",\r\n]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
@@ -79,5 +87,5 @@
     return { rowCount: payload.rowCount, filename: payload.filename };
   }
 
-  window.SKD_PILOT_CAPTURE = { createCsv, download, resetParticipantId };
+  window.SKD_PILOT_CAPTURE = { createCsv, download, resetParticipantId, selectUniqueItems };
 })();
