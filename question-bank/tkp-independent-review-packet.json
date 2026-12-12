@@ -3,7 +3,7 @@
   "created_at": "2026-12-12",
   "status": "blind_external_review_material",
   "official_score_key": false,
-  "scoring_note": "Option order is deterministically shuffled per question to conceal the prior internal option ordering. No internal scores, existing score rationales, or suggested rankings are included. Assign each randomized option an independent score from 1 to 5, then justify it.",
+  "scoring_note": "Option order is deterministically shuffled per question. The packet intentionally excludes prior internal scores, score rationales, answer rankings, difficulty labels, priority flags, and review-focus notes. Assign each option an independent score from 1 to 5 and justify it.",
   "question_count": 450,
   "archetype_count": 45,
   "questions": [
@@ -11,8 +11,6 @@
       "question_id": "SKD26-SET01-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -41,8 +39,6 @@
       "question_id": "SKD26-SET01-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -71,8 +67,6 @@
       "question_id": "SKD26-SET01-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -101,8 +95,6 @@
       "question_id": "SKD26-SET01-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -131,8 +123,6 @@
       "question_id": "SKD26-SET01-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -161,8 +151,6 @@
       "question_id": "SKD26-SET01-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -191,8 +179,6 @@
       "question_id": "SKD26-SET01-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -221,8 +207,6 @@
       "question_id": "SKD26-SET01-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -251,8 +235,6 @@
       "question_id": "SKD26-SET01-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -281,8 +263,6 @@
       "question_id": "SKD26-SET01-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -311,8 +291,6 @@
       "question_id": "SKD26-SET01-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -341,8 +319,6 @@
       "question_id": "SKD26-SET01-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -371,8 +347,6 @@
       "question_id": "SKD26-SET01-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -401,8 +375,6 @@
       "question_id": "SKD26-SET01-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -431,8 +403,6 @@
       "question_id": "SKD26-SET01-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -461,8 +431,6 @@
       "question_id": "SKD26-SET01-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -491,8 +459,6 @@
       "question_id": "SKD26-SET01-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -521,8 +487,6 @@
       "question_id": "SKD26-SET01-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -551,8 +515,6 @@
       "question_id": "SKD26-SET01-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -581,8 +543,6 @@
       "question_id": "SKD26-SET01-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -611,8 +571,6 @@
       "question_id": "SKD26-SET01-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -641,8 +599,6 @@
       "question_id": "SKD26-SET01-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -671,8 +627,6 @@
       "question_id": "SKD26-SET01-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -701,8 +655,6 @@
       "question_id": "SKD26-SET01-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -731,8 +683,6 @@
       "question_id": "SKD26-SET01-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -761,8 +711,6 @@
       "question_id": "SKD26-SET01-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -791,8 +739,6 @@
       "question_id": "SKD26-SET01-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -821,8 +767,6 @@
       "question_id": "SKD26-SET01-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -851,8 +795,6 @@
       "question_id": "SKD26-SET01-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -881,8 +823,6 @@
       "question_id": "SKD26-SET01-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -911,8 +851,6 @@
       "question_id": "SKD26-SET01-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -941,8 +879,6 @@
       "question_id": "SKD26-SET01-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -971,8 +907,6 @@
       "question_id": "SKD26-SET01-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1001,8 +935,6 @@
       "question_id": "SKD26-SET01-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1031,8 +963,6 @@
       "question_id": "SKD26-SET01-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1061,8 +991,6 @@
       "question_id": "SKD26-SET01-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1091,8 +1019,6 @@
       "question_id": "SKD26-SET01-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1121,8 +1047,6 @@
       "question_id": "SKD26-SET01-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1151,8 +1075,6 @@
       "question_id": "SKD26-SET01-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1181,8 +1103,6 @@
       "question_id": "SKD26-SET01-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1211,8 +1131,6 @@
       "question_id": "SKD26-SET01-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1241,8 +1159,6 @@
       "question_id": "SKD26-SET01-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1271,8 +1187,6 @@
       "question_id": "SKD26-SET01-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1301,8 +1215,6 @@
       "question_id": "SKD26-SET01-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1331,8 +1243,6 @@
       "question_id": "SKD26-SET01-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1361,8 +1271,6 @@
       "question_id": "SKD26-SET02-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1391,8 +1299,6 @@
       "question_id": "SKD26-SET02-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1421,8 +1327,6 @@
       "question_id": "SKD26-SET02-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1451,8 +1355,6 @@
       "question_id": "SKD26-SET02-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1481,8 +1383,6 @@
       "question_id": "SKD26-SET02-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1511,8 +1411,6 @@
       "question_id": "SKD26-SET02-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1541,8 +1439,6 @@
       "question_id": "SKD26-SET02-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1571,8 +1467,6 @@
       "question_id": "SKD26-SET02-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1601,8 +1495,6 @@
       "question_id": "SKD26-SET02-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1631,8 +1523,6 @@
       "question_id": "SKD26-SET02-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1661,8 +1551,6 @@
       "question_id": "SKD26-SET02-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1691,8 +1579,6 @@
       "question_id": "SKD26-SET02-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1721,8 +1607,6 @@
       "question_id": "SKD26-SET02-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1751,8 +1635,6 @@
       "question_id": "SKD26-SET02-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1781,8 +1663,6 @@
       "question_id": "SKD26-SET02-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1811,8 +1691,6 @@
       "question_id": "SKD26-SET02-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1841,8 +1719,6 @@
       "question_id": "SKD26-SET02-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1871,8 +1747,6 @@
       "question_id": "SKD26-SET02-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1901,8 +1775,6 @@
       "question_id": "SKD26-SET02-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1931,8 +1803,6 @@
       "question_id": "SKD26-SET02-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1961,8 +1831,6 @@
       "question_id": "SKD26-SET02-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -1991,8 +1859,6 @@
       "question_id": "SKD26-SET02-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2021,8 +1887,6 @@
       "question_id": "SKD26-SET02-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2051,8 +1915,6 @@
       "question_id": "SKD26-SET02-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2081,8 +1943,6 @@
       "question_id": "SKD26-SET02-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2111,8 +1971,6 @@
       "question_id": "SKD26-SET02-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2141,8 +1999,6 @@
       "question_id": "SKD26-SET02-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2171,8 +2027,6 @@
       "question_id": "SKD26-SET02-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2201,8 +2055,6 @@
       "question_id": "SKD26-SET02-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2231,8 +2083,6 @@
       "question_id": "SKD26-SET02-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2261,8 +2111,6 @@
       "question_id": "SKD26-SET02-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2291,8 +2139,6 @@
       "question_id": "SKD26-SET02-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2321,8 +2167,6 @@
       "question_id": "SKD26-SET02-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2351,8 +2195,6 @@
       "question_id": "SKD26-SET02-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2381,8 +2223,6 @@
       "question_id": "SKD26-SET02-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2411,8 +2251,6 @@
       "question_id": "SKD26-SET02-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2441,8 +2279,6 @@
       "question_id": "SKD26-SET02-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2471,8 +2307,6 @@
       "question_id": "SKD26-SET02-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2501,8 +2335,6 @@
       "question_id": "SKD26-SET02-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2531,8 +2363,6 @@
       "question_id": "SKD26-SET02-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2561,8 +2391,6 @@
       "question_id": "SKD26-SET02-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2591,8 +2419,6 @@
       "question_id": "SKD26-SET02-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2621,8 +2447,6 @@
       "question_id": "SKD26-SET02-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2651,8 +2475,6 @@
       "question_id": "SKD26-SET02-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2681,8 +2503,6 @@
       "question_id": "SKD26-SET02-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2711,8 +2531,6 @@
       "question_id": "SKD26-SET03-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2741,8 +2559,6 @@
       "question_id": "SKD26-SET03-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2771,8 +2587,6 @@
       "question_id": "SKD26-SET03-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2801,8 +2615,6 @@
       "question_id": "SKD26-SET03-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2831,8 +2643,6 @@
       "question_id": "SKD26-SET03-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2861,8 +2671,6 @@
       "question_id": "SKD26-SET03-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2891,8 +2699,6 @@
       "question_id": "SKD26-SET03-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2921,8 +2727,6 @@
       "question_id": "SKD26-SET03-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2951,8 +2755,6 @@
       "question_id": "SKD26-SET03-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -2981,8 +2783,6 @@
       "question_id": "SKD26-SET03-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3011,8 +2811,6 @@
       "question_id": "SKD26-SET03-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3041,8 +2839,6 @@
       "question_id": "SKD26-SET03-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3071,8 +2867,6 @@
       "question_id": "SKD26-SET03-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3101,8 +2895,6 @@
       "question_id": "SKD26-SET03-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3131,8 +2923,6 @@
       "question_id": "SKD26-SET03-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3161,8 +2951,6 @@
       "question_id": "SKD26-SET03-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3191,8 +2979,6 @@
       "question_id": "SKD26-SET03-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3221,8 +3007,6 @@
       "question_id": "SKD26-SET03-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3251,8 +3035,6 @@
       "question_id": "SKD26-SET03-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3281,8 +3063,6 @@
       "question_id": "SKD26-SET03-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3311,8 +3091,6 @@
       "question_id": "SKD26-SET03-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3341,8 +3119,6 @@
       "question_id": "SKD26-SET03-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3371,8 +3147,6 @@
       "question_id": "SKD26-SET03-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3401,8 +3175,6 @@
       "question_id": "SKD26-SET03-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3431,8 +3203,6 @@
       "question_id": "SKD26-SET03-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3461,8 +3231,6 @@
       "question_id": "SKD26-SET03-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3491,8 +3259,6 @@
       "question_id": "SKD26-SET03-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3521,8 +3287,6 @@
       "question_id": "SKD26-SET03-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3551,8 +3315,6 @@
       "question_id": "SKD26-SET03-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3581,8 +3343,6 @@
       "question_id": "SKD26-SET03-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3611,8 +3371,6 @@
       "question_id": "SKD26-SET03-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3641,8 +3399,6 @@
       "question_id": "SKD26-SET03-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3671,8 +3427,6 @@
       "question_id": "SKD26-SET03-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3701,8 +3455,6 @@
       "question_id": "SKD26-SET03-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3731,8 +3483,6 @@
       "question_id": "SKD26-SET03-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3761,8 +3511,6 @@
       "question_id": "SKD26-SET03-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3791,8 +3539,6 @@
       "question_id": "SKD26-SET03-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3821,8 +3567,6 @@
       "question_id": "SKD26-SET03-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3851,8 +3595,6 @@
       "question_id": "SKD26-SET03-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3881,8 +3623,6 @@
       "question_id": "SKD26-SET03-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3911,8 +3651,6 @@
       "question_id": "SKD26-SET03-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3941,8 +3679,6 @@
       "question_id": "SKD26-SET03-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -3971,8 +3707,6 @@
       "question_id": "SKD26-SET03-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4001,8 +3735,6 @@
       "question_id": "SKD26-SET03-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4031,8 +3763,6 @@
       "question_id": "SKD26-SET03-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4061,8 +3791,6 @@
       "question_id": "SKD26-SET04-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4091,8 +3819,6 @@
       "question_id": "SKD26-SET04-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4121,8 +3847,6 @@
       "question_id": "SKD26-SET04-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4151,8 +3875,6 @@
       "question_id": "SKD26-SET04-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4181,8 +3903,6 @@
       "question_id": "SKD26-SET04-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4211,8 +3931,6 @@
       "question_id": "SKD26-SET04-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4241,8 +3959,6 @@
       "question_id": "SKD26-SET04-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4271,8 +3987,6 @@
       "question_id": "SKD26-SET04-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4301,8 +4015,6 @@
       "question_id": "SKD26-SET04-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4331,8 +4043,6 @@
       "question_id": "SKD26-SET04-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4361,8 +4071,6 @@
       "question_id": "SKD26-SET04-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4391,8 +4099,6 @@
       "question_id": "SKD26-SET04-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4421,8 +4127,6 @@
       "question_id": "SKD26-SET04-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4451,8 +4155,6 @@
       "question_id": "SKD26-SET04-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4481,8 +4183,6 @@
       "question_id": "SKD26-SET04-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4511,8 +4211,6 @@
       "question_id": "SKD26-SET04-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4541,8 +4239,6 @@
       "question_id": "SKD26-SET04-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4571,8 +4267,6 @@
       "question_id": "SKD26-SET04-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4601,8 +4295,6 @@
       "question_id": "SKD26-SET04-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4631,8 +4323,6 @@
       "question_id": "SKD26-SET04-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4661,8 +4351,6 @@
       "question_id": "SKD26-SET04-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4691,8 +4379,6 @@
       "question_id": "SKD26-SET04-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4721,8 +4407,6 @@
       "question_id": "SKD26-SET04-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4751,8 +4435,6 @@
       "question_id": "SKD26-SET04-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4781,8 +4463,6 @@
       "question_id": "SKD26-SET04-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4811,8 +4491,6 @@
       "question_id": "SKD26-SET04-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4841,8 +4519,6 @@
       "question_id": "SKD26-SET04-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4871,8 +4547,6 @@
       "question_id": "SKD26-SET04-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4901,8 +4575,6 @@
       "question_id": "SKD26-SET04-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4931,8 +4603,6 @@
       "question_id": "SKD26-SET04-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4961,8 +4631,6 @@
       "question_id": "SKD26-SET04-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -4991,8 +4659,6 @@
       "question_id": "SKD26-SET04-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5021,8 +4687,6 @@
       "question_id": "SKD26-SET04-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5051,8 +4715,6 @@
       "question_id": "SKD26-SET04-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5081,8 +4743,6 @@
       "question_id": "SKD26-SET04-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5111,8 +4771,6 @@
       "question_id": "SKD26-SET04-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5141,8 +4799,6 @@
       "question_id": "SKD26-SET04-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5171,8 +4827,6 @@
       "question_id": "SKD26-SET04-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5201,8 +4855,6 @@
       "question_id": "SKD26-SET04-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5231,8 +4883,6 @@
       "question_id": "SKD26-SET04-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5261,8 +4911,6 @@
       "question_id": "SKD26-SET04-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5291,8 +4939,6 @@
       "question_id": "SKD26-SET04-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5321,8 +4967,6 @@
       "question_id": "SKD26-SET04-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5351,8 +4995,6 @@
       "question_id": "SKD26-SET04-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5381,8 +5023,6 @@
       "question_id": "SKD26-SET04-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5411,8 +5051,6 @@
       "question_id": "SKD26-SET05-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5441,8 +5079,6 @@
       "question_id": "SKD26-SET05-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5471,8 +5107,6 @@
       "question_id": "SKD26-SET05-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5501,8 +5135,6 @@
       "question_id": "SKD26-SET05-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5531,8 +5163,6 @@
       "question_id": "SKD26-SET05-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5561,8 +5191,6 @@
       "question_id": "SKD26-SET05-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5591,8 +5219,6 @@
       "question_id": "SKD26-SET05-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5621,8 +5247,6 @@
       "question_id": "SKD26-SET05-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5651,8 +5275,6 @@
       "question_id": "SKD26-SET05-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5681,8 +5303,6 @@
       "question_id": "SKD26-SET05-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5711,8 +5331,6 @@
       "question_id": "SKD26-SET05-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5741,8 +5359,6 @@
       "question_id": "SKD26-SET05-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5771,8 +5387,6 @@
       "question_id": "SKD26-SET05-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5801,8 +5415,6 @@
       "question_id": "SKD26-SET05-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5831,8 +5443,6 @@
       "question_id": "SKD26-SET05-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5861,8 +5471,6 @@
       "question_id": "SKD26-SET05-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5891,8 +5499,6 @@
       "question_id": "SKD26-SET05-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5921,8 +5527,6 @@
       "question_id": "SKD26-SET05-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5951,8 +5555,6 @@
       "question_id": "SKD26-SET05-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -5981,8 +5583,6 @@
       "question_id": "SKD26-SET05-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6011,8 +5611,6 @@
       "question_id": "SKD26-SET05-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6041,8 +5639,6 @@
       "question_id": "SKD26-SET05-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6071,8 +5667,6 @@
       "question_id": "SKD26-SET05-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6101,8 +5695,6 @@
       "question_id": "SKD26-SET05-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6131,8 +5723,6 @@
       "question_id": "SKD26-SET05-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6161,8 +5751,6 @@
       "question_id": "SKD26-SET05-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6191,8 +5779,6 @@
       "question_id": "SKD26-SET05-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6221,8 +5807,6 @@
       "question_id": "SKD26-SET05-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6251,8 +5835,6 @@
       "question_id": "SKD26-SET05-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6281,8 +5863,6 @@
       "question_id": "SKD26-SET05-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6311,8 +5891,6 @@
       "question_id": "SKD26-SET05-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6341,8 +5919,6 @@
       "question_id": "SKD26-SET05-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6371,8 +5947,6 @@
       "question_id": "SKD26-SET05-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6401,8 +5975,6 @@
       "question_id": "SKD26-SET05-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6431,8 +6003,6 @@
       "question_id": "SKD26-SET05-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6461,8 +6031,6 @@
       "question_id": "SKD26-SET05-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6491,8 +6059,6 @@
       "question_id": "SKD26-SET05-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6521,8 +6087,6 @@
       "question_id": "SKD26-SET05-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6551,8 +6115,6 @@
       "question_id": "SKD26-SET05-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6581,8 +6143,6 @@
       "question_id": "SKD26-SET05-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6611,8 +6171,6 @@
       "question_id": "SKD26-SET05-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6641,8 +6199,6 @@
       "question_id": "SKD26-SET05-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6671,8 +6227,6 @@
       "question_id": "SKD26-SET05-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6701,8 +6255,6 @@
       "question_id": "SKD26-SET05-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6731,8 +6283,6 @@
       "question_id": "SKD26-SET05-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6761,8 +6311,6 @@
       "question_id": "SKD26-SET06-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6791,8 +6339,6 @@
       "question_id": "SKD26-SET06-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6821,8 +6367,6 @@
       "question_id": "SKD26-SET06-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6851,8 +6395,6 @@
       "question_id": "SKD26-SET06-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6881,8 +6423,6 @@
       "question_id": "SKD26-SET06-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6911,8 +6451,6 @@
       "question_id": "SKD26-SET06-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6941,8 +6479,6 @@
       "question_id": "SKD26-SET06-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -6971,8 +6507,6 @@
       "question_id": "SKD26-SET06-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7001,8 +6535,6 @@
       "question_id": "SKD26-SET06-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7031,8 +6563,6 @@
       "question_id": "SKD26-SET06-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7061,8 +6591,6 @@
       "question_id": "SKD26-SET06-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7091,8 +6619,6 @@
       "question_id": "SKD26-SET06-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7121,8 +6647,6 @@
       "question_id": "SKD26-SET06-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7151,8 +6675,6 @@
       "question_id": "SKD26-SET06-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7181,8 +6703,6 @@
       "question_id": "SKD26-SET06-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7211,8 +6731,6 @@
       "question_id": "SKD26-SET06-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7241,8 +6759,6 @@
       "question_id": "SKD26-SET06-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7271,8 +6787,6 @@
       "question_id": "SKD26-SET06-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7301,8 +6815,6 @@
       "question_id": "SKD26-SET06-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7331,8 +6843,6 @@
       "question_id": "SKD26-SET06-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7361,8 +6871,6 @@
       "question_id": "SKD26-SET06-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7391,8 +6899,6 @@
       "question_id": "SKD26-SET06-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7421,8 +6927,6 @@
       "question_id": "SKD26-SET06-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7451,8 +6955,6 @@
       "question_id": "SKD26-SET06-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7481,8 +6983,6 @@
       "question_id": "SKD26-SET06-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7511,8 +7011,6 @@
       "question_id": "SKD26-SET06-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7541,8 +7039,6 @@
       "question_id": "SKD26-SET06-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7571,8 +7067,6 @@
       "question_id": "SKD26-SET06-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7601,8 +7095,6 @@
       "question_id": "SKD26-SET06-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7631,8 +7123,6 @@
       "question_id": "SKD26-SET06-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7661,8 +7151,6 @@
       "question_id": "SKD26-SET06-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7691,8 +7179,6 @@
       "question_id": "SKD26-SET06-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7721,8 +7207,6 @@
       "question_id": "SKD26-SET06-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7751,8 +7235,6 @@
       "question_id": "SKD26-SET06-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7781,8 +7263,6 @@
       "question_id": "SKD26-SET06-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7811,8 +7291,6 @@
       "question_id": "SKD26-SET06-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7841,8 +7319,6 @@
       "question_id": "SKD26-SET06-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7871,8 +7347,6 @@
       "question_id": "SKD26-SET06-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7901,8 +7375,6 @@
       "question_id": "SKD26-SET06-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7931,8 +7403,6 @@
       "question_id": "SKD26-SET06-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7961,8 +7431,6 @@
       "question_id": "SKD26-SET06-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -7991,8 +7459,6 @@
       "question_id": "SKD26-SET06-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8021,8 +7487,6 @@
       "question_id": "SKD26-SET06-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8051,8 +7515,6 @@
       "question_id": "SKD26-SET06-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8081,8 +7543,6 @@
       "question_id": "SKD26-SET06-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8111,8 +7571,6 @@
       "question_id": "SKD26-SET07-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8141,8 +7599,6 @@
       "question_id": "SKD26-SET07-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8171,8 +7627,6 @@
       "question_id": "SKD26-SET07-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8201,8 +7655,6 @@
       "question_id": "SKD26-SET07-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8231,8 +7683,6 @@
       "question_id": "SKD26-SET07-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8261,8 +7711,6 @@
       "question_id": "SKD26-SET07-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8291,8 +7739,6 @@
       "question_id": "SKD26-SET07-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8321,8 +7767,6 @@
       "question_id": "SKD26-SET07-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8351,8 +7795,6 @@
       "question_id": "SKD26-SET07-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8381,8 +7823,6 @@
       "question_id": "SKD26-SET07-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8411,8 +7851,6 @@
       "question_id": "SKD26-SET07-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8441,8 +7879,6 @@
       "question_id": "SKD26-SET07-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8471,8 +7907,6 @@
       "question_id": "SKD26-SET07-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8501,8 +7935,6 @@
       "question_id": "SKD26-SET07-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8531,8 +7963,6 @@
       "question_id": "SKD26-SET07-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8561,8 +7991,6 @@
       "question_id": "SKD26-SET07-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8591,8 +8019,6 @@
       "question_id": "SKD26-SET07-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8621,8 +8047,6 @@
       "question_id": "SKD26-SET07-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8651,8 +8075,6 @@
       "question_id": "SKD26-SET07-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8681,8 +8103,6 @@
       "question_id": "SKD26-SET07-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8711,8 +8131,6 @@
       "question_id": "SKD26-SET07-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8741,8 +8159,6 @@
       "question_id": "SKD26-SET07-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8771,8 +8187,6 @@
       "question_id": "SKD26-SET07-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8801,8 +8215,6 @@
       "question_id": "SKD26-SET07-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8831,8 +8243,6 @@
       "question_id": "SKD26-SET07-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8861,8 +8271,6 @@
       "question_id": "SKD26-SET07-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8891,8 +8299,6 @@
       "question_id": "SKD26-SET07-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8921,8 +8327,6 @@
       "question_id": "SKD26-SET07-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8951,8 +8355,6 @@
       "question_id": "SKD26-SET07-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -8981,8 +8383,6 @@
       "question_id": "SKD26-SET07-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9011,8 +8411,6 @@
       "question_id": "SKD26-SET07-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9041,8 +8439,6 @@
       "question_id": "SKD26-SET07-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9071,8 +8467,6 @@
       "question_id": "SKD26-SET07-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9101,8 +8495,6 @@
       "question_id": "SKD26-SET07-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9131,8 +8523,6 @@
       "question_id": "SKD26-SET07-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9161,8 +8551,6 @@
       "question_id": "SKD26-SET07-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9191,8 +8579,6 @@
       "question_id": "SKD26-SET07-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9221,8 +8607,6 @@
       "question_id": "SKD26-SET07-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9251,8 +8635,6 @@
       "question_id": "SKD26-SET07-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9281,8 +8663,6 @@
       "question_id": "SKD26-SET07-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9311,8 +8691,6 @@
       "question_id": "SKD26-SET07-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9341,8 +8719,6 @@
       "question_id": "SKD26-SET07-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9371,8 +8747,6 @@
       "question_id": "SKD26-SET07-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9401,8 +8775,6 @@
       "question_id": "SKD26-SET07-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9431,8 +8803,6 @@
       "question_id": "SKD26-SET07-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9461,8 +8831,6 @@
       "question_id": "SKD26-SET08-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9491,8 +8859,6 @@
       "question_id": "SKD26-SET08-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9521,8 +8887,6 @@
       "question_id": "SKD26-SET08-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9551,8 +8915,6 @@
       "question_id": "SKD26-SET08-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9581,8 +8943,6 @@
       "question_id": "SKD26-SET08-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9611,8 +8971,6 @@
       "question_id": "SKD26-SET08-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9641,8 +8999,6 @@
       "question_id": "SKD26-SET08-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9671,8 +9027,6 @@
       "question_id": "SKD26-SET08-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9701,8 +9055,6 @@
       "question_id": "SKD26-SET08-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9731,8 +9083,6 @@
       "question_id": "SKD26-SET08-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9761,8 +9111,6 @@
       "question_id": "SKD26-SET08-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9791,8 +9139,6 @@
       "question_id": "SKD26-SET08-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9821,8 +9167,6 @@
       "question_id": "SKD26-SET08-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9851,8 +9195,6 @@
       "question_id": "SKD26-SET08-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9881,8 +9223,6 @@
       "question_id": "SKD26-SET08-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9911,8 +9251,6 @@
       "question_id": "SKD26-SET08-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9941,8 +9279,6 @@
       "question_id": "SKD26-SET08-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -9971,8 +9307,6 @@
       "question_id": "SKD26-SET08-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10001,8 +9335,6 @@
       "question_id": "SKD26-SET08-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10031,8 +9363,6 @@
       "question_id": "SKD26-SET08-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10061,8 +9391,6 @@
       "question_id": "SKD26-SET08-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10091,8 +9419,6 @@
       "question_id": "SKD26-SET08-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10121,8 +9447,6 @@
       "question_id": "SKD26-SET08-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10151,8 +9475,6 @@
       "question_id": "SKD26-SET08-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10181,8 +9503,6 @@
       "question_id": "SKD26-SET08-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10211,8 +9531,6 @@
       "question_id": "SKD26-SET08-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10241,8 +9559,6 @@
       "question_id": "SKD26-SET08-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10271,8 +9587,6 @@
       "question_id": "SKD26-SET08-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10301,8 +9615,6 @@
       "question_id": "SKD26-SET08-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10331,8 +9643,6 @@
       "question_id": "SKD26-SET08-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10361,8 +9671,6 @@
       "question_id": "SKD26-SET08-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10391,8 +9699,6 @@
       "question_id": "SKD26-SET08-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10421,8 +9727,6 @@
       "question_id": "SKD26-SET08-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10451,8 +9755,6 @@
       "question_id": "SKD26-SET08-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10481,8 +9783,6 @@
       "question_id": "SKD26-SET08-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10511,8 +9811,6 @@
       "question_id": "SKD26-SET08-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10541,8 +9839,6 @@
       "question_id": "SKD26-SET08-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10571,8 +9867,6 @@
       "question_id": "SKD26-SET08-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10601,8 +9895,6 @@
       "question_id": "SKD26-SET08-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10631,8 +9923,6 @@
       "question_id": "SKD26-SET08-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10661,8 +9951,6 @@
       "question_id": "SKD26-SET08-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10691,8 +9979,6 @@
       "question_id": "SKD26-SET08-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10721,8 +10007,6 @@
       "question_id": "SKD26-SET08-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10751,8 +10035,6 @@
       "question_id": "SKD26-SET08-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10781,8 +10063,6 @@
       "question_id": "SKD26-SET08-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10811,8 +10091,6 @@
       "question_id": "SKD26-SET09-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10841,8 +10119,6 @@
       "question_id": "SKD26-SET09-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10871,8 +10147,6 @@
       "question_id": "SKD26-SET09-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10901,8 +10175,6 @@
       "question_id": "SKD26-SET09-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10931,8 +10203,6 @@
       "question_id": "SKD26-SET09-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10961,8 +10231,6 @@
       "question_id": "SKD26-SET09-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -10991,8 +10259,6 @@
       "question_id": "SKD26-SET09-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11021,8 +10287,6 @@
       "question_id": "SKD26-SET09-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11051,8 +10315,6 @@
       "question_id": "SKD26-SET09-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11081,8 +10343,6 @@
       "question_id": "SKD26-SET09-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11111,8 +10371,6 @@
       "question_id": "SKD26-SET09-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11141,8 +10399,6 @@
       "question_id": "SKD26-SET09-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11171,8 +10427,6 @@
       "question_id": "SKD26-SET09-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11201,8 +10455,6 @@
       "question_id": "SKD26-SET09-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11231,8 +10483,6 @@
       "question_id": "SKD26-SET09-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11261,8 +10511,6 @@
       "question_id": "SKD26-SET09-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11291,8 +10539,6 @@
       "question_id": "SKD26-SET09-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11321,8 +10567,6 @@
       "question_id": "SKD26-SET09-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11351,8 +10595,6 @@
       "question_id": "SKD26-SET09-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11381,8 +10623,6 @@
       "question_id": "SKD26-SET09-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11411,8 +10651,6 @@
       "question_id": "SKD26-SET09-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11441,8 +10679,6 @@
       "question_id": "SKD26-SET09-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11471,8 +10707,6 @@
       "question_id": "SKD26-SET09-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11501,8 +10735,6 @@
       "question_id": "SKD26-SET09-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11531,8 +10763,6 @@
       "question_id": "SKD26-SET09-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11561,8 +10791,6 @@
       "question_id": "SKD26-SET09-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11591,8 +10819,6 @@
       "question_id": "SKD26-SET09-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11621,8 +10847,6 @@
       "question_id": "SKD26-SET09-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11651,8 +10875,6 @@
       "question_id": "SKD26-SET09-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11681,8 +10903,6 @@
       "question_id": "SKD26-SET09-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11711,8 +10931,6 @@
       "question_id": "SKD26-SET09-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11741,8 +10959,6 @@
       "question_id": "SKD26-SET09-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11771,8 +10987,6 @@
       "question_id": "SKD26-SET09-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11801,8 +11015,6 @@
       "question_id": "SKD26-SET09-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11831,8 +11043,6 @@
       "question_id": "SKD26-SET09-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11861,8 +11071,6 @@
       "question_id": "SKD26-SET09-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11891,8 +11099,6 @@
       "question_id": "SKD26-SET09-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11921,8 +11127,6 @@
       "question_id": "SKD26-SET09-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11951,8 +11155,6 @@
       "question_id": "SKD26-SET09-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -11981,8 +11183,6 @@
       "question_id": "SKD26-SET09-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12011,8 +11211,6 @@
       "question_id": "SKD26-SET09-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12041,8 +11239,6 @@
       "question_id": "SKD26-SET09-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12071,8 +11267,6 @@
       "question_id": "SKD26-SET09-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12101,8 +11295,6 @@
       "question_id": "SKD26-SET09-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12131,8 +11323,6 @@
       "question_id": "SKD26-SET09-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12161,8 +11351,6 @@
       "question_id": "SKD26-SET10-TKP-001",
       "archetype_id": "TKP-001",
       "topic": "Pelayanan publik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Antrean meningkat setelah sistem nomor antrean terganggu dan warga mulai gelisah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12191,8 +11379,6 @@
       "question_id": "SKD26-SET10-TKP-002",
       "archetype_id": "TKP-002",
       "topic": "Integritas",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Atasan meminta angka capaian diubah agar laporan terlihat memenuhi target. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12221,8 +11407,6 @@
       "question_id": "SKD26-SET10-TKP-003",
       "archetype_id": "TKP-003",
       "topic": "Kerja sama",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Rekan satu tim terlambat menyelesaikan bagian pekerjaan sehingga tenggat bersama terancam. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12251,8 +11435,6 @@
       "question_id": "SKD26-SET10-TKP-004",
       "archetype_id": "TKP-004",
       "topic": "Adaptasi teknologi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Aplikasi layanan baru diterapkan, tetapi sebagian pegawai belum memahami fitur penting. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12281,8 +11463,6 @@
       "question_id": "SKD26-SET10-TKP-005",
       "archetype_id": "TKP-005",
       "topic": "Orientasi hasil",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Target penyelesaian pekerjaan meningkat sementara sumber daya tetap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12311,8 +11491,6 @@
       "question_id": "SKD26-SET10-TKP-006",
       "archetype_id": "TKP-006",
       "topic": "Komunikasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Warga salah memahami perubahan persyaratan dan menyampaikan protes dengan nada tinggi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12341,8 +11519,6 @@
       "question_id": "SKD26-SET10-TKP-007",
       "archetype_id": "TKP-007",
       "topic": "Pengembangan diri",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Umpan balik menunjukkan hasil kerja sering terlambat karena penguasaan perangkat analisis masih kurang. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12371,8 +11547,6 @@
       "question_id": "SKD26-SET10-TKP-008",
       "archetype_id": "TKP-008",
       "topic": "Pengambilan keputusan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Dua alternatif kebijakan sama-sama memiliki manfaat, tetapi data dampaknya belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12401,8 +11575,6 @@
       "question_id": "SKD26-SET10-TKP-009",
       "archetype_id": "TKP-009",
       "topic": "Manajemen konflik",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Dua rekan berselisih dan konflik mulai mengganggu pelayanan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12431,8 +11603,6 @@
       "question_id": "SKD26-SET10-TKP-010",
       "archetype_id": "TKP-010",
       "topic": "Keamanan informasi",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Rekan meminta kata sandi akun kerja karena akunnya terkunci dan pekerjaan mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12461,8 +11631,6 @@
       "question_id": "SKD26-SET10-TKP-011",
       "archetype_id": "TKP-011",
       "topic": "Inisiatif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Anda melihat formulir berulang menyebabkan warga mengisi informasi yang sama berkali-kali. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12491,8 +11659,6 @@
       "question_id": "SKD26-SET10-TKP-012",
       "archetype_id": "TKP-012",
       "topic": "Profesionalisme",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Anda menerima tugas baru yang belum pernah dikerjakan dan memiliki tenggat jelas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12521,8 +11687,6 @@
       "question_id": "SKD26-SET10-TKP-013",
       "archetype_id": "TKP-013",
       "topic": "Empati",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Seorang pemohon tampak kebingungan dan kesulitan menjelaskan kebutuhannya. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12551,8 +11715,6 @@
       "question_id": "SKD26-SET10-TKP-014",
       "archetype_id": "TKP-014",
       "topic": "Akuntabilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Anda menemukan kesalahan input pada laporan yang sudah dikirim ke pimpinan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12581,8 +11743,6 @@
       "question_id": "SKD26-SET10-TKP-015",
       "archetype_id": "TKP-015",
       "topic": "Keadilan layanan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Dua pemohon memiliki tingkat urgensi dan kelengkapan yang sama, tetapi salah satunya kenalan petugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12611,8 +11771,6 @@
       "question_id": "SKD26-SET10-TKP-016",
       "archetype_id": "TKP-016",
       "topic": "Berorientasi pelayanan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Pengguna menyampaikan keluhan berulang tentang tahapan layanan yang membingungkan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12641,8 +11799,6 @@
       "question_id": "SKD26-SET10-TKP-017",
       "archetype_id": "TKP-017",
       "topic": "Kerja lintas unit",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di sekolah negeri, Penyelesaian permohonan membutuhkan data dari dua unit yang memiliki jadwal berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12671,8 +11827,6 @@
       "question_id": "SKD26-SET10-TKP-018",
       "archetype_id": "TKP-018",
       "topic": "Ketelitian",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Dokumen pemohon memiliki perbedaan satu digit pada nomor identitas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12701,8 +11855,6 @@
       "question_id": "SKD26-SET10-TKP-019",
       "archetype_id": "TKP-019",
       "topic": "Ketahanan kerja",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Volume pekerjaan meningkat tajam dan beberapa permohonan memiliki tenggat berdekatan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12731,8 +11883,6 @@
       "question_id": "SKD26-SET10-TKP-020",
       "archetype_id": "TKP-020",
       "topic": "Kepatuhan prosedur",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di dinas pelayanan terpadu, Pemohon meminta pengecualian persyaratan yang sebenarnya diwajibkan aturan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12761,8 +11911,6 @@
       "question_id": "SKD26-SET10-TKP-021",
       "archetype_id": "TKP-021",
       "topic": "Orientasi mutu",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Hasil pemeriksaan cepat tetapi menunjukkan tingkat kesalahan yang meningkat. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12791,8 +11939,6 @@
       "question_id": "SKD26-SET10-TKP-022",
       "archetype_id": "TKP-022",
       "topic": "Kerahasiaan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Anda menerima berkas yang berisi data pribadi dan diminta mengirimkannya ke grup besar. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12821,8 +11967,6 @@
       "question_id": "SKD26-SET10-TKP-023",
       "archetype_id": "TKP-023",
       "topic": "Kepemimpinan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di pusat layanan kesehatan daerah, Tim kehilangan arah setelah prioritas program berubah mendadak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12851,8 +11995,6 @@
       "question_id": "SKD26-SET10-TKP-024",
       "archetype_id": "TKP-024",
       "topic": "Pelayanan inklusif",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Pengguna tunanetra kesulitan mengakses informasi pada layar layanan mandiri. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12881,8 +12023,6 @@
       "question_id": "SKD26-SET10-TKP-025",
       "archetype_id": "TKP-025",
       "topic": "Pengelolaan risiko",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Sebuah perubahan prosedur dapat mempercepat layanan tetapi berpotensi menimbulkan kesalahan data. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12911,8 +12051,6 @@
       "question_id": "SKD26-SET10-TKP-026",
       "archetype_id": "TKP-026",
       "topic": "Pengelolaan waktu",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit pengadaan pemerintah, Beberapa tugas penting memiliki tenggat pada hari yang sama. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12941,8 +12079,6 @@
       "question_id": "SKD26-SET10-TKP-027",
       "archetype_id": "TKP-027",
       "topic": "Pembelajaran dari kesalahan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Kesalahan serupa terulang meskipun sudah pernah diperbaiki. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -12971,8 +12107,6 @@
       "question_id": "SKD26-SET10-TKP-028",
       "archetype_id": "TKP-028",
       "topic": "Orientasi masyarakat",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola data daerah, Program baru mendapat penolakan karena kebutuhan warga belum dipahami. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13001,8 +12135,6 @@
       "question_id": "SKD26-SET10-TKP-029",
       "archetype_id": "TKP-029",
       "topic": "Pengelolaan perubahan",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di posko penanganan bencana, Sebagian pegawai menolak perubahan alur kerja karena khawatir beban bertambah. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13031,8 +12163,6 @@
       "question_id": "SKD26-SET10-TKP-030",
       "archetype_id": "TKP-030",
       "topic": "Etika profesional",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Anda mengetahui rekan dekat melakukan kesalahan yang berpotensi merugikan pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13061,8 +12191,6 @@
       "question_id": "SKD26-SET10-TKP-031",
       "archetype_id": "TKP-031",
       "topic": "Pengelolaan antrean",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di tim kerja lintas instansi, Kelompok rentan dan pemohon umum datang bersamaan saat kapasitas loket terbatas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13091,8 +12219,6 @@
       "question_id": "SKD26-SET10-TKP-032",
       "archetype_id": "TKP-032",
       "topic": "Penyelesaian masalah",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di unit administrasi kependudukan, Gangguan layanan terjadi berulang tetapi penyebabnya belum diketahui. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13121,8 +12247,6 @@
       "question_id": "SKD26-SET10-TKP-033",
       "archetype_id": "TKP-033",
       "topic": "Negosiasi",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Dua unit memiliki kebutuhan sumber daya yang sama-sama mendesak. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13151,8 +12275,6 @@
       "question_id": "SKD26-SET10-TKP-034",
       "archetype_id": "TKP-034",
       "topic": "Pelayanan pada situasi darurat",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di tim pengelola bantuan sosial, Seseorang membutuhkan layanan mendesak sementara dokumen pendukung belum lengkap akibat bencana. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13181,8 +12303,6 @@
       "question_id": "SKD26-SET10-TKP-035",
       "archetype_id": "TKP-035",
       "topic": "Kreativitas kerja",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di kantor pelayanan perizinan, Proses berulang memakan waktu lama dan tim memiliki usulan penyederhanaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13211,8 +12331,6 @@
       "question_id": "SKD26-SET10-TKP-036",
       "archetype_id": "TKP-036",
       "topic": "Keselamatan kerja",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di unit pengadaan pemerintah, Anda melihat kabel listrik terkelupas di area yang dilalui pengunjung. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13241,8 +12359,6 @@
       "question_id": "SKD26-SET10-TKP-037",
       "archetype_id": "TKP-037",
       "topic": "Pengelolaan pengetahuan",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di sekolah negeri, Pegawai berpengalaman akan pindah tugas dan banyak prosedur belum terdokumentasi. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13271,8 +12387,6 @@
       "question_id": "SKD26-SET10-TKP-038",
       "archetype_id": "TKP-038",
       "topic": "Pengambilan perspektif",
-      "priority": "medium",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola data daerah, Kebijakan yang sama menimbulkan dampak berbeda bagi kelompok pengguna. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13301,8 +12415,6 @@
       "question_id": "SKD26-SET10-TKP-039",
       "archetype_id": "TKP-039",
       "topic": "Pengendalian mutu data",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di posko penanganan bencana, Dua basis data menunjukkan jumlah penerima manfaat yang berbeda. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13331,8 +12443,6 @@
       "question_id": "SKD26-SET10-TKP-040",
       "archetype_id": "TKP-040",
       "topic": "Etika penggunaan AI",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di dinas pelayanan terpadu, Rekan mengusulkan memasukkan data pribadi pemohon ke layanan AI publik untuk mempercepat analisis. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13361,8 +12471,6 @@
       "question_id": "SKD26-SET10-TKP-041",
       "archetype_id": "TKP-041",
       "topic": "Penanganan pengaduan",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim kerja lintas instansi, Pengaduan warga menyebut petugas tertentu melakukan pungutan tidak resmi, tetapi bukti awal belum lengkap. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13391,8 +12499,6 @@
       "question_id": "SKD26-SET10-TKP-042",
       "archetype_id": "TKP-042",
       "topic": "Pengelolaan sumber daya",
-      "priority": "medium",
-      "difficulty": "Sedang",
       "prompt": "Di unit administrasi kependudukan, Peralatan kerja terbatas sementara beberapa kegiatan berlangsung bersamaan. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13421,8 +12527,6 @@
       "question_id": "SKD26-SET10-TKP-043",
       "archetype_id": "TKP-043",
       "topic": "Orientasi keberlanjutan",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di pusat layanan kesehatan daerah, Program berhasil pada tahun pertama tetapi berisiko berhenti ketika pendanaan proyek berakhir. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13451,8 +12555,6 @@
       "question_id": "SKD26-SET10-TKP-044",
       "archetype_id": "TKP-044",
       "topic": "Etika penggunaan fasilitas",
-      "priority": "high",
-      "difficulty": "Sulit",
       "prompt": "Di tim pengelola bantuan sosial, Anda mengetahui kendaraan dinas akan digunakan untuk keperluan pribadi di luar tugas. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
@@ -13481,8 +12583,6 @@
       "question_id": "SKD26-SET10-TKP-045",
       "archetype_id": "TKP-045",
       "topic": "Pengelolaan ekspektasi pengguna",
-      "priority": "high",
-      "difficulty": "Sedang",
       "prompt": "Di kantor pelayanan perizinan, Pemohon meminta hasil selesai lebih cepat dari standar waktu yang dapat dipenuhi unit. Apa tindakan Anda yang paling efektif?",
       "options": [
         {
