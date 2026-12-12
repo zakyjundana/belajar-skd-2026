@@ -83,7 +83,7 @@ test("all ten figural analogies apply the same transformation to the second arro
   assert.equal(items.length,10);
   for(const question of items){
     assert.equal(question.topic,"Figural – Analogi (transformasi arah)");
-    const match=question.q.match(/hubungan gambar: (.) berubah menjadi (\.).*perubahan yang sama, (.) berubah menjadi/);
+    const match=question.q.match(/hubungan gambar: (.) berubah menjadi (.).*perubahan yang sama, (.) berubah menjadi/);
     assert.ok(match,question.id);
     const a=direction.indexOf(match[1]),b=direction.indexOf(match[2]),c=direction.indexOf(match[3]);
     assert.ok(a>=0&&b>=0&&c>=0);
