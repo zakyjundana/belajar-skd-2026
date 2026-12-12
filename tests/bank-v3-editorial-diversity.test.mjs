@@ -97,7 +97,7 @@ test("all ten source figural matrices are synchronized to Batch 02 with valid ke
 
     const batchItem = batchById.get(question.id);
     assert.ok(batchItem, question.id);
-    assert.deepEqual(batchItem.o, question.options.map((option) => option.text), question.id);
+    assert.deepEqual(Array.from(batchItem.o), question.options.map((option) => option.text), question.id);
     assert.equal(batchItem.a, "ABCDE".indexOf(question.answer), question.id);
     assert.equal(batchItem.p, question.explanation, question.id);
     assert.match(batchItem.q, /<table><tbody>/, question.id);
