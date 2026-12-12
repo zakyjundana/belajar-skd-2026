@@ -27,6 +27,7 @@ test("the displayed SKD subject labels and ordering follow KepmenPANRB 674/2026"
   assert.ok(app.indexOf("{k:'fse'") < app.indexOf("{k:'fan'"));
   assert.match(app, /Perbandingan kuantitatif mengukur kemampuan menarik kesimpulan berdasarkan dua atau tiga data kuantitatif/);
   assert.doesNotMatch(app, /const KD\s*=|kd\(/);
+  assert.doesNotMatch(app.toLowerCase(), /kecukupan data/);
 });
 
 test("general and special needs thresholds are shown with the right context", () => {
