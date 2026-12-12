@@ -30,3 +30,10 @@ Jangan menyebut penjelasan ini telah disahkan BKN/PANRB atau telah divalidasi ah
 ## Validasi otomatis yang ditambahkan
 
 Tes memeriksa 650 soal objektif, cakupan A–E, jumlah 645 × 5 penjelasan baru, panjang minimum penjelasan, dan tidak berubahnya stem, opsi, kunci, maupun pembahasan utama. Tes ini mengukur integritas data dan kelengkapan field, bukan ketepatan substantif seluruh penjelasan.
+
+
+## Pass lanjutan — kekhususan distraktor TWK
+
+Setelah pass pertama, audit teks menemukan 595 penjelasan TWK masih memakai kalimat fallback yang terlalu generik walaupun telah menyebut teks opsi. Kelima ratus sembilan puluh lima catatan itu kemudian diganti dengan alasan konseptual yang lebih spesifik berdasarkan opsi dan kompetensi, termasuk keseimbangan hak/kewajiban, pembagian kewenangan, anti-diskriminasi, konflik kepentingan/gratifikasi, akuntabilitas, bahasa resmi, partisipasi publik, kebebasan berpendapat, wawasan nusantara, akses layanan, pembatasan hak, keterbukaan informasi, lingkungan, kebijakan berbasis bukti, serta netralitas ASN.
+
+Tes regresi kini menolak placeholder generik tersebut. Perubahan ini meningkatkan kekhususan editorial, namun tetap belum menggantikan review manusia atas seluruh opsi, konteks skenario, dan dasar hukum.
