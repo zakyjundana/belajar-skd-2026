@@ -223,6 +223,9 @@ if (Array.isArray(window.SKD_BATCH_01?.questions)) {
 if (Array.isArray(window.SKD_BATCH_02?.questions)) {
  window.SKD_BATCH_02.questions.forEach(item=>Q.push({...item}));
 }
+if (Array.isArray(window.SKD_ANTI_RAD_PRACTICE?.questions)) {
+ window.SKD_ANTI_RAD_PRACTICE.questions.forEach(item=>Q.push({...item}));
+}
 const rationaleApplied=[],rationaleUnmatched=[];
 for(const spec of (window.SKD_LEGACY_RATIONALES||[])){
  const item=Q.find(x=>x.k===spec.k&&x.q.includes(spec.needle)&&!x[spec.field]);
