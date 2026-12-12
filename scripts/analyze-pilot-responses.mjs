@@ -93,18 +93,20 @@ export function analyzePilot(questions, rawRows, options = {}) {
     const participantId = String(row.participant_id || "").trim();
     const sessionId = String(row.session_id || "pilot-1").trim();
     const questionId = String(row.question_id || "").trim();
-    const optionIndex = Number(row.option_index);
-    if (!participantId || !questionId || !Number.isInteger(optionIndex) || optionIndex < 0 || optionIndex > 4) {
+    const rawOptionIndex = String(row.option_index ?? "").trim();
+    const optionIndex = rawOptionIndex === "" ? null : Number(rawOptionIndex);
+    if (!participantId || !questionId ||
+        (optionIndex !== null && (!Number.isInteger(optionIndex) || optionIndex < 0 || optionIndex > 4))) {
       invalidRows += 1; continue;
     }
     const q = questions.get(questionId);
     if (!q) { unknownIds += 1; continue; }
     const key = participantId + "::" + sessionId + "::" + questionId;
     if (responsesByKey.has(key)) duplicateRows += 1;
-    const earned = q.subtest === "TKP"
+    const earned = optionIndex === null ? 0 : q.subtest === "TKP"
       ? Number(q.scores?.[optionIndex] ?? (5 - optionIndex))
       : (q.keyIndex === optionIndex ? 1 : 0);
-    responsesByKey.set(key, { participantId, sessionId, questionId, optionIndex, earned, q });
+    responsesByKey.set(key, { participantId, sessionId, questionId, optionIndex, responded: optionIndex !== null, earned, q });
   }
 
   if (invalidRows) warnings.push(`Ignored ${invalidRows} malformed response row(s).`);
@@ -145,21 +147,25 @@ export function analyzePilot(questions, rawRows, options = {}) {
     const itemRestCorrelation = pearson(responseValues, restValues);
     const optionReports = LETTERS.map((letter, optionIndex) => {
       const selected = itemResponses.filter((response) => response.optionIndex === optionIndex);
+      const answeredCount = itemResponses.filter((response) => response.responded).length;
       const percentage = n ? Number((selected.length / n * 100).toFixed(1)) : 0;
+      const answeredPercentage = answeredCount ? Number((selected.length / answeredCount * 100).toFixed(1)) : 0;
       const restForOption = selected.map((response) => totals.get(response.participantId + "::" + response.sessionId)[q.subtest] - response.earned);
       const optionIndicator = itemResponses.map((response) => response.optionIndex === optionIndex ? 1 : 0);
       const optionRpb = pearson(optionIndicator, restValues);
       const report = {
         option: letter, canonicalOptionIndex: optionIndex,
         optionText: q.options[optionIndex], selectedCount: selected.length,
-        selectedPercent: percentage, optionRestCorrelation: optionRpb
+        selectedPercent: percentage,
+        selectedPercentOfAnswered: answeredPercentage,
+        optionRestCorrelation: optionRpb
       };
       if (q.subtest === "TKP") {
         report.assignedEditorialScore = Number(q.scores?.[optionIndex] ?? (5 - optionIndex));
         report.meanRestScoreOfChoosers = restForOption.length ? Number(mean(restForOption).toFixed(3)) : null;
       } else {
         report.isKey = optionIndex === q.keyIndex;
-        report.nonFunctioningDistractor = !report.isKey && percentage < 5;
+        report.nonFunctioningDistractor = !report.isKey && answeredCount > 0 && answeredPercentage < 5;
         report.suspectPositiveDistractorCorrelation = !report.isKey && optionRpb !== null && optionRpb > 0.1;
       }
       return report;
@@ -168,6 +174,9 @@ export function analyzePilot(questions, rawRows, options = {}) {
     const report = {
       questionId, subtest: q.subtest, topic: q.topic, difficultyLabel: q.difficultyLabel,
       responseCount: n,
+      answeredCount: itemResponses.filter((response) => response.responded).length,
+      omittedCount: itemResponses.filter((response) => !response.responded).length,
+      omissionPercent: n ? Number((itemResponses.filter((response) => !response.responded).length / n * 100).toFixed(1)) : 0,
       itemRestCorrelation,
       upperLowerDiscrimination: discrimination,
       upperGroupMean: upperMean === null ? null : Number(upperMean.toFixed(3)),
@@ -181,6 +190,7 @@ export function analyzePilot(questions, rawRows, options = {}) {
       const p = mean(responseValues);
       report.proportionCorrect = Number(p.toFixed(4));
       report.empiricalDifficulty = p >= 0.8 ? "easy" : p < 0.3 ? "difficult" : "moderate";
+      report.difficultyDenominator = "all administered participants, including omissions scored as 0";
       if (discrimination !== null && discrimination < 0) report.flags.push("negative_discrimination_review_key_or_item");
       else if (discrimination !== null && discrimination < 0.2) report.flags.push("weak_discrimination");
       for (const option of optionReports) {
@@ -225,7 +235,8 @@ export function analyzePilot(questions, rawRows, options = {}) {
       objectiveDiscrimination: "upper 27% minus lower 27% correct rate, grouped by subtest total excluding the item",
       itemRestCorrelation: "Pearson correlation between item score and same-subtest rest score",
       tkp: "descriptive distribution of editorial 1–5 scores; this does not validate the score rubric as an official key",
-      optionMapping: "option_index is the canonical, pre-shuffle bank index (0–4), not the displayed A–E letter"
+      optionMapping: "option_index is the canonical, pre-shuffle bank index (0–4), not the displayed A–E letter; blank option_index means omitted and contributes 0 to the subtest score",
+      omissionHandling: "each exported question row represents an administered item; a blank option_index is an omission, retained in the denominator and scored as 0"
     },
     sample: { participantSessions: sessions.size, validResponses: responses.length, invalidRows, unknownIds, duplicateRows },
     summary, itemReports, warnings, errors
