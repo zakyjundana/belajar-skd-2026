@@ -9517,7 +9517,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Semua kata dalam kelompok berikut sudah ditulis dalam bentuk baku, yaitu ...",
+     "question": "Manakah deret kata yang seluruhnya ditulis sesuai dengan bentuk baku dalam KBBI?",
      "options": [
       {
        "key": "A",
@@ -9545,7 +9545,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -14208,7 +14208,7 @@
      "number": 8,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+     "question": "Perhatikan kapitalisasi kata tugas dan nama jabatan umum. Kalimat manakah yang sesuai kaidah?",
      "options": [
       {
        "key": "A",
@@ -14236,7 +14236,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -14248,7 +14248,7 @@
      "number": 9,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penggunaan tanda koma yang tepat terdapat pada kalimat ...",
+     "question": "Pada kalimat majemuk setara dengan kata hubung “tetapi”, penempatan tanda koma yang tepat adalah ...",
      "options": [
       {
        "key": "A",
@@ -14276,7 +14276,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -14288,7 +14288,7 @@
      "number": 10,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan kata yang tepat terdapat pada kalimat ...",
+     "question": "Pilih kalimat yang menuliskan awalan di- dan kata depan di/ke secara tepat.",
      "options": [
       {
        "key": "A",
@@ -14316,7 +14316,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -14328,7 +14328,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Pada notula rapat, kalimat manakah yang menyampaikan pokok pembahasan secara ringkas tanpa pleonasme?",
      "options": [
       {
        "key": "A",
@@ -14356,7 +14356,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -15245,35 +15245,35 @@
      "number": 4,
      "topic": "Numerik – Persentase",
      "difficulty": "Sedang",
-     "question": "Sebuah unit menerima 300 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+     "question": "Sebuah unit menerima 420 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
      "options": [
       {
        "key": "A",
-       "text": "40"
+       "text": "55"
       },
       {
        "key": "B",
-       "text": "45"
+       "text": "73"
       },
       {
        "key": "C",
-       "text": "33"
+       "text": "63"
       },
       {
        "key": "D",
-       "text": "58"
+       "text": "48"
       },
       {
        "key": "E",
-       "text": "52"
+       "text": "67"
       }
      ],
-     "answer": "B",
-     "explanation": "Berkas yang diperiksa ulang = 15% × 300 = 300 × 15/100 = 45 berkas.",
+     "answer": "C",
+     "explanation": "Berkas yang diperiksa ulang = 15% × 420 = 420 × 15/100 = 63 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "REVISE",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; angka dan opsi diperbarui; kunci dihitung ulang untuk variasi numerik",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -18819,7 +18819,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kelompok kata berikut yang seluruhnya baku adalah ...",
+     "question": "Tentukan kelompok kata yang seluruh ejaannya baku dalam bahasa Indonesia.",
      "options": [
       {
        "key": "A",
@@ -18847,7 +18847,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -18859,7 +18859,7 @@
      "number": 8,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+     "question": "Pilih kalimat yang menuliskan jabatan yang diikuti nama wilayah dengan huruf kapital secara tepat.",
      "options": [
       {
        "key": "A",
@@ -18887,7 +18887,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -18899,7 +18899,7 @@
      "number": 9,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penggunaan tanda koma yang tepat terdapat pada kalimat ...",
+     "question": "Pilih penulisan tanda koma yang benar setelah ungkapan penghubung antarkalimat “oleh karena itu”.",
      "options": [
       {
        "key": "A",
@@ -18927,7 +18927,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -18979,7 +18979,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Untuk menggambarkan pemandangan, pilih kalimat yang tidak menumpuk penanda intensitas secara berlebihan.",
      "options": [
       {
        "key": "A",
@@ -19007,7 +19007,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -23470,7 +23470,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Semua kata dalam kelompok berikut sudah ditulis dalam bentuk baku, yaitu ...",
+     "question": "Pilih kelompok kosakata yang seluruh bentuknya sesuai dengan lema baku KBBI.",
      "options": [
       {
        "key": "A",
@@ -23498,7 +23498,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -23510,7 +23510,7 @@
      "number": 8,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+     "question": "Manakah contoh penulisan nama sungai sebagai unsur nama geografi yang benar?",
      "options": [
       {
        "key": "A",
@@ -23538,7 +23538,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -23630,7 +23630,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Manakah kalimat yang memakai kata depan secara tepat dan tidak mengulang keterangan arah?",
      "options": [
       {
        "key": "A",
@@ -23658,7 +23658,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -28121,7 +28121,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Deretan kata yang seluruhnya sesuai KBBI adalah ...",
+     "question": "Manakah kelompok kata yang seluruhnya mengikuti ejaan dan bentuk baku menurut KBBI?",
      "options": [
       {
        "key": "A",
@@ -28149,7 +28149,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -28161,7 +28161,7 @@
      "number": 8,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+     "question": "Pilih kalimat yang menggunakan kapital pada nama bangsa, bukan pada kata umum.",
      "options": [
       {
        "key": "A",
@@ -28189,7 +28189,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -28281,7 +28281,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Dalam laporan program daerah, pilih kalimat yang tidak menggabungkan predikat secara mubazir.",
      "options": [
       {
        "key": "A",
@@ -28309,7 +28309,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -30411,35 +30411,35 @@
      "number": 35,
      "topic": "Figural – Matriks simbol",
      "difficulty": "Sedang",
-     "question": "Lengkapi pola matriks:\n●  ○  ◐\n○  ◐  ●\n◐  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+     "question": "Lengkapi pola matriks:\n●  ◑  ○\n◑  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
      "options": [
       {
        "key": "A",
-       "text": "◑"
+       "text": "○"
       },
       {
        "key": "B",
-       "text": "◐"
-      },
-      {
-       "key": "C",
-       "text": "●"
-      },
-      {
-       "key": "D",
        "text": "◒"
       },
       {
+       "key": "C",
+       "text": "◑"
+      },
+      {
+       "key": "D",
+       "text": "◐"
+      },
+      {
        "key": "E",
-       "text": "○"
+       "text": "●"
       }
      ],
-     "answer": "E",
-     "explanation": "Setiap baris dan setiap kolom memuat ●, ○, dan ◐ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ◐ dan ●, kolom ketiga sudah memuat ◐ dan ●, sehingga sel kosong adalah ○.",
+     "answer": "C",
+     "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◑.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "REVISE",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -32772,7 +32772,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kelompok kata berikut yang seluruhnya baku adalah ...",
+     "question": "Pilih deret kosakata yang tepat untuk digunakan dalam naskah berbahasa Indonesia baku.",
      "options": [
       {
        "key": "A",
@@ -32800,7 +32800,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -32812,7 +32812,7 @@
      "number": 8,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+     "question": "Dalam surat kedinasan, kalimat manakah yang menuliskan nama jabatan dan lembaga secara tepat.",
      "options": [
       {
        "key": "A",
@@ -32840,7 +32840,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -32932,7 +32932,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Untuk menyampaikan batas waktu penyerahan laporan, kalimat manakah yang paling hemat dan jelas?",
      "options": [
       {
        "key": "A",
@@ -32960,7 +32960,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -34005,19 +34005,19 @@
      "number": 8,
      "topic": "Numerik – Persentase",
      "difficulty": "Sedang",
-     "question": "Sebuah unit menerima 460 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+     "question": "Sebuah unit menerima 520 berkas. Sebanyak 35% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
      "options": [
       {
        "key": "A",
-       "text": "161"
+       "text": "175"
       },
       {
        "key": "B",
-       "text": "174"
+       "text": "189"
       },
       {
        "key": "C",
-       "text": "156"
+       "text": "182"
       },
       {
        "key": "D",
@@ -34025,15 +34025,15 @@
       },
       {
        "key": "E",
-       "text": "149"
+       "text": "196"
       }
      ],
-     "answer": "A",
-     "explanation": "Berkas yang diperiksa ulang = 35% × 460 = 460 × 35/100 = 161 berkas.",
+     "answer": "C",
+     "explanation": "Berkas yang diperiksa ulang = 35% × 520 = 520 × 35/100 = 182 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "WRONG_KEY",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; angka dan opsi diperbarui; kunci dihitung ulang untuk variasi numerik",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -35062,35 +35062,35 @@
      "number": 35,
      "topic": "Figural – Matriks simbol",
      "difficulty": "Sedang",
-     "question": "Lengkapi pola matriks:\n○  ◐  ●\n◐  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+     "question": "Lengkapi pola matriks:\n○  ◒  ●\n◒  ●  ○\n●  ○  ?\nSimbol yang tepat untuk tanda tanya adalah...",
      "options": [
       {
        "key": "A",
-       "text": "◑"
-      },
-      {
-       "key": "B",
-       "text": "●"
-      },
-      {
-       "key": "C",
        "text": "◐"
       },
       {
-       "key": "D",
+       "key": "B",
+       "text": "○"
+      },
+      {
+       "key": "C",
        "text": "◒"
       },
       {
+       "key": "D",
+       "text": "◑"
+      },
+      {
        "key": "E",
-       "text": "○"
+       "text": "●"
       }
      ],
      "answer": "C",
-     "explanation": "Setiap baris dan setiap kolom memuat ○, ◐, dan ● tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ● dan ○, kolom ketiga sudah memuat ● dan ○, sehingga sel kosong adalah ◐.",
+     "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◒.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "REVISE",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -37423,7 +37423,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Semua kata dalam kelompok berikut sudah ditulis dalam bentuk baku, yaitu ...",
+     "question": "Untuk menyunting naskah, deret kata manakah yang seluruhnya menggunakan bentuk baku?",
      "options": [
       {
        "key": "A",
@@ -37451,7 +37451,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -37583,7 +37583,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Manakah rumusan simpulan rapat yang tidak memakai penghubung ganda?",
      "options": [
       {
        "key": "A",
@@ -37611,7 +37611,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -39713,7 +39713,7 @@
      "number": 35,
      "topic": "Figural – Matriks simbol",
      "difficulty": "Sedang",
-     "question": "Lengkapi pola matriks:\n◐  ●  ○\n●  ○  ◐\n○  ◐  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+     "question": "Lengkapi pola matriks:\n◑  ○  ●\n○  ●  ◑\n●  ◑  ?\nSimbol yang tepat untuk tanda tanya adalah...",
      "options": [
       {
        "key": "A",
@@ -39736,12 +39736,12 @@
        "text": "●"
       }
      ],
-     "answer": "E",
-     "explanation": "Setiap baris dan setiap kolom memuat ◐, ●, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ◐, kolom ketiga sudah memuat ○ dan ◐, sehingga sel kosong adalah ●.",
+     "answer": "C",
+     "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ○.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "REVISE",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -42074,7 +42074,7 @@
      "number": 7,
      "topic": "Bahasa Indonesia – Kata baku",
      "difficulty": "Belum dikalibrasi",
-     "question": "Deretan kata yang seluruhnya sesuai KBBI adalah ...",
+     "question": "Pilih kelompok kata yang tidak mengandung bentuk tidak baku.",
      "options": [
       {
        "key": "A",
@@ -42102,7 +42102,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -42234,7 +42234,7 @@
      "number": 11,
      "topic": "Bahasa Indonesia – Kaidah EYD",
      "difficulty": "Belum dikalibrasi",
-     "question": "Kalimat berikut yang efektif adalah ...",
+     "question": "Dalam laporan akademik, pilih kalimat yang menyatakan kegiatan penyusunan skripsi secara ringkas.",
      "options": [
       {
        "key": "A",
@@ -42262,7 +42262,7 @@
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD v3; ditulis ulang setelah audit independen v2. Bukan salinan soal resmi.",
      "v2_audit_status": "DROP",
-     "v3_change": "diganti butir baru",
+     "v3_change": "diganti butir baru; redaksi prompt divariasikan untuk menghindari pengulangan stem",
      "review_status": "perlu_tinjauan_SME",
      "review_note": "Butir baru v3 (draf). Wajib ditinjau SME sebelum dipakai sebagai simulasi; tidak setara dan tidak berasal dari soal resmi BKN."
     },
@@ -43151,35 +43151,35 @@
      "number": 4,
      "topic": "Numerik – Persentase",
      "difficulty": "Sedang",
-     "question": "Sebuah unit menerima 400 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
+     "question": "Sebuah unit menerima 440 berkas. Sebanyak 15% berkas harus diperiksa ulang. Berapa berkas yang diperiksa ulang?",
      "options": [
       {
        "key": "A",
-       "text": "73"
+       "text": "61"
       },
       {
        "key": "B",
-       "text": "67"
+       "text": "66"
       },
       {
        "key": "C",
-       "text": "60"
+       "text": "72"
       },
       {
        "key": "D",
-       "text": "55"
+       "text": "58"
       },
       {
        "key": "E",
-       "text": "48"
+       "text": "74"
       }
      ],
-     "answer": "C",
-     "explanation": "Berkas yang diperiksa ulang = 15% × 400 = 400 × 15/100 = 60 berkas.",
+     "answer": "B",
+     "explanation": "Berkas yang diperiksa ulang = 15% × 440 = 440 × 15/100 = 66 berkas.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "WRONG_KEY",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; angka dan opsi diperbarui; kunci dihitung ulang untuk variasi numerik",
      "review_status": "perlu_tinjauan_SME"
     },
     {
@@ -44364,7 +44364,7 @@
      "number": 35,
      "topic": "Figural – Matriks simbol",
      "difficulty": "Sedang",
-     "question": "Lengkapi pola matriks:\n●  ◐  ○\n◐  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
+     "question": "Lengkapi pola matriks:\n●  ◒  ○\n◒  ○  ●\n○  ●  ?\nSimbol yang tepat untuk tanda tanya adalah...",
      "options": [
       {
        "key": "A",
@@ -44387,12 +44387,12 @@
        "text": "◐"
       }
      ],
-     "answer": "E",
-     "explanation": "Setiap baris dan setiap kolom memuat ●, ◐, dan ○ tepat satu kali, dan tiap baris bergeser satu posisi. Baris ketiga sudah memuat ○ dan ●, kolom ketiga sudah memuat ○ dan ●, sehingga sel kosong adalah ◐.",
+     "answer": "D",
+     "explanation": "Setiap baris dan kolom memuat tiga simbol berbeda dengan pergeseran satu posisi. Simbol yang belum muncul pada baris dan kolom terakhir adalah ◒.",
      "scoring": {},
      "provenance": "Soal orisinal Belajar SKD; disusun berdasarkan peta cakupan materi, bukan menyalin redaksi sumber.",
      "v2_audit_status": "REVISE",
-     "v3_change": "dikoreksi",
+     "v3_change": "dikoreksi; pola matriks diperbarui untuk menghilangkan pengulangan dan mempertahankan satu solusi",
      "review_status": "perlu_tinjauan_SME"
     },
     {
