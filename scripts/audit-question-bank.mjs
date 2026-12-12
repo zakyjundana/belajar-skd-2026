@@ -3,7 +3,8 @@ import vm from "node:vm";
 
 const BANK_FILES = [
   "question-bank/batch-01.js",
-  "question-bank/batch-02.js"
+  "question-bank/batch-02.js",
+  "question-bank/anti-radicalism-practice.js"
 ];
 
 const SUBTEST_BY_CODE = {
@@ -19,9 +20,12 @@ export function loadBank(path) {
   const context = { window: {} };
   const source = readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
   vm.runInNewContext(source, context, { filename: path });
-  const bank = path.endsWith("batch-01.js")
-    ? context.window.SKD_BATCH_01
-    : context.window.SKD_BATCH_02;
+  const globalName = path.endsWith("batch-01.js")
+    ? "SKD_BATCH_01"
+    : path.endsWith("anti-radicalism-practice.js")
+      ? "SKD_ANTI_RAD_PRACTICE"
+      : "SKD_BATCH_02";
+  const bank = context.window[globalName];
 
   if (!bank || !Array.isArray(bank.questions)) {
     throw new Error(`Question bank did not expose a valid payload: ${path}`);
