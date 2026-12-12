@@ -75,3 +75,18 @@ test("omitted answers remain in the administered denominator and score zero", ()
   assert.equal(item.proportionCorrect, 0.3333);
   assert.equal(item.options[0].selectedPercentOfAnswered, 50);
 });
+
+test("repeated participant IDs are counted separately from unique participants and flagged", () => {
+  const questions = new Map([
+    ["TWK-1", { id: "TWK-1", subtest: "TWK", keyIndex: 0, options: ["key", "d1", "d2", "d3", "d4"] }]
+  ]);
+  const report = analyzePilot(questions, [
+    { participant_id: "P1", session_id: "S1", question_id: "TWK-1", option_index: "0" },
+    { participant_id: "P1", session_id: "S2", question_id: "TWK-1", option_index: "0" },
+    { participant_id: "P2", session_id: "S1", question_id: "TWK-1", option_index: "1" }
+  ]);
+  assert.equal(report.sample.participants, 2);
+  assert.equal(report.sample.participantSessions, 3);
+  assert.equal(report.sample.repeatedParticipants, 1);
+  assert.ok(report.warnings.some((warning) => warning.includes("multiple sessions")));
+});
