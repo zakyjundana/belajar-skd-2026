@@ -35,6 +35,13 @@ function loadBank(path) {
     vm.runInNewContext(editorialSource, context, {
       filename: "question-bank/batch-02-editorial-explanations.js"
     });
+    const objectiveExplanationSource = readFileSync(
+      new URL("../question-bank/batch-02-objective-option-explanations.js", import.meta.url),
+      "utf8"
+    );
+    vm.runInNewContext(objectiveExplanationSource, context, {
+      filename: "question-bank/batch-02-objective-option-explanations.js"
+    });
     const calibrationSource = readFileSync(
       new URL("../question-bank/batch-02-tkp-calibration.js", import.meta.url),
       "utf8"
