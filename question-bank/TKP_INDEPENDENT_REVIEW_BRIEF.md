@@ -33,6 +33,8 @@ Mohon reviewer menilai tanpa menganggap skor internal yang ada sebagai kunci res
 ## Berkas kerja
 
 - [Matriks reviewer 45 arketipe (CSV)](./tkp-independent-review-matrix.csv)
+- [Paket butir buta 450 soal (JSON, tanpa skor internal)](./tkp-independent-review-packet.json)
+- [Template respons reviewer 450 butir (CSV)](./tkp-independent-review-response-template.csv)
 - [Audit konsistensi internal](./TKP_SCORE_CONSISTENCY_AUDIT.md)
 - [Daftar prioritas dan isu](./tkp-score-review.json)
 - [Rubrik 19 prioritas tinggi](./TKP_SCORE_CALIBRATION_19.md)
@@ -41,3 +43,8 @@ Mohon reviewer menilai tanpa menganggap skor internal yang ada sebagai kunci res
 
 Reviewer diharapkan mengembalikan matriks dengan keputusan, skor independen A–E, alasan, dan identitas kompetensi reviewer. Jangan mengubah bank produksi sebelum hasil review direkonsiliasi.
 
+
+
+## Paket blind review
+
+File JSON menyajikan 450 butir dengan opsi A–E yang diacak secara deterministik untuk setiap pertanyaan. Skor internal dan penjelasan skor tidak disertakan. Reviewer diminta menilai tiap opsi secara mandiri. CSV respons menyediakan kolom skor 1–5 per opsi, alasan, keputusan, isu ambiguitas/bias, dan identitas reviewer. Rekonsiliasi akhir harus menggunakan teks opsi asli, bukan huruf atau urutan lama.
