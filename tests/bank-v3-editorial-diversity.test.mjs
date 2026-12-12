@@ -106,3 +106,38 @@ test("all ten source figural matrices are synchronized to Batch 02 with valid ke
     }
   }
 });
+
+
+test("every compact item preserves its source options, key or TKP score order", async () => {
+  const source = await readJson("data/BelajarSKD_QuestionBank_v3_draft.json");
+  const bank = await readJson("data/bank.json");
+  const sourceById = new Map(source.sets.flatMap((set) => set.questions).map((q) => [q.id, q]));
+  const escapeHtml = (value) => String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#x27;")
+    .replace(/\n/g, "<br>");
+
+  for (const item of bank.items) {
+    const original = sourceById.get(item.id);
+    assert.ok(original, item.id);
+    assert.equal(item.q, escapeHtml(original.question), item.id);
+    assert.equal(item.p, escapeHtml(original.explanation), item.id);
+
+    if (original.section === "TKP") {
+      const order = ["A", "B", "C", "D", "E"].sort(
+        (a, b) => original.scoring[b] - original.scoring[a]
+      );
+      const expectedOptions = order.map((key) =>
+        escapeHtml(original.options.find((option) => option.key === key).text)
+      );
+      assert.equal(item.tkp, 1, item.id);
+      assert.deepEqual(item.o, expectedOptions, item.id);
+    } else {
+      assert.deepEqual(item.o, original.options.map((option) => escapeHtml(option.text)), item.id);
+      assert.equal(item.a, "ABCDE".indexOf(original.answer), item.id);
+    }
+  }
+});
