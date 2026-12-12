@@ -94,3 +94,102 @@ Keep `content_review_status: "review_required"`. Do not describe Batch 02 as fin
 ## 6. Editorial disclosure
 
 All Batch 02 questions are independently authored practice material mapped to the official competency framework. They are not official BKN/PANRB questions, leaked CAT questions or government-endorsed answer keys. For actual selection rules, eligibility and personal exam schedules, users must follow the latest government and recruiting-agency announcements.
+
+
+---
+
+## 7. Follow-up audit pass — 12 December 2026
+
+This addendum records the latest review of the current Preview branch after option-bias correction.
+
+### 7.1 Structural checks re-run on the current 1,100-question file
+
+| Check | Result |
+|---|---:|
+| Records | 1,100 |
+| Unique IDs | 1,100 |
+| Exact duplicate prompts | 0 |
+| Empty prompts | 0 |
+| Objective keys outside A–E / missing | 0 |
+| TKP score arrays not containing five integers from 1–5 | 0 |
+| TWK / TIU / TKP | 300 / 350 / 450 |
+
+These checks establish data integrity, not factual or pedagogical correctness.
+
+### 7.2 TWK option-bias correction
+
+Before this pass, all 300 TWK items had their keyed answer as the uniquely longest option. This created a systematic test-taking clue independent of understanding the subject.
+
+- Rewrote all four distractors for each of the 30 TWK archetypes and propagated those distractors across their 10 contextual variants: 1,200 distractor positions revised.
+- Preserved all 300 answer-key indices and the intended keyed-answer text.
+- Rechecked all 300 prompts: the keyed answer is no longer the uniquely longest option in any of them.
+- The 10 variants under each archetype still reuse the same option set and score/key logic. This remains a memorisation and item-diversity risk; balanced option length alone does not resolve it.
+
+The revised distractors should still receive an editorial plausibility pass: some deliberately incorrect alternatives may be too obviously unreasonable, even though the length clue has been removed.
+
+### 7.3 TIU audit findings
+
+The 350 TIU questions were reviewed by question family. Independent recalculation and rule-based checks matched the keyed answers in the reviewed numerical and reasoning families:
+
+| Family | Count | Audit outcome |
+|---|---:|---|
+| Number series | 30 | Key matches the stated pattern |
+| Percentage / arithmetic | 60 | Key matches recalculation |
+| Quantitative ratio | 50 | Key matches ratio calculation |
+| Combined work-rate story problems | 40 | Key matches combined-rate calculation |
+| Inductive reasoning | 40 | Key matches the stated pattern |
+| Syllogism | 50 | Key follows the stated premises |
+| Analytical constraints / ordering | 40 | Key follows the stated constraints |
+| Figural analogy / serial / matrix | 40 | Key checked against the displayed transformation or matrix rule |
+
+Known quality notes:
+- SKD26-SET07-TIU-032 previously repeated the same arrow as the source and target input, making the analogy trivial. It has been changed to use a different second input and the keyed rotation result was recalculated.
+- Serial-pattern items use a small number of recurring, relatively simple archetypes. Their answer keys match the patterns, but variety and discrimination should be improved in a later editorial pass.
+- The figural checks are editorial rule checks, not psychometric evidence.
+
+### 7.4 TKP audit findings and limits
+
+- The 450 Batch 02 TKP items use 45 archetypes × 10 contextual variants.
+- The two calibration sidecars cover 27 and 18 archetypes respectively: all 450 records receive an internal five-option score ladder and A–E score rationales when the files are loaded in application order.
+- The internal ladders are consistent score assignments from 1 to 5. They are not per-option government keys. KepmenPANRB No. 674/2026 specifies the score scale; it does not provide the official option-level answers for this independently authored bank.
+- 19 archetypes are tagged high priority and 26 medium priority for independent review.
+
+Priority cases that should remain on the independent-review list include teamwork and taking over work without coordination (TKP-003), leader-preference versus evidence-based decisions (TKP-008), favoritism and recusal (TKP-015), handling an unsafe electrical cable (TKP-036), data and personal information in public AI services (TKP-040), allegations of unofficial payments (TKP-041), resource allocation (TKP-033), and the other high-priority cases listed in tkp-score-review.json.
+
+### 7.5 TKP coverage gap: anti-radicalism
+
+The official TKP framework includes six domains: public service, work networking, socio-cultural relations, ICT adaptation, professionalism and anti-radicalism.
+
+- Batch 02 has 0 questions explicitly mapped to anti-radicalism.
+- Batch 01 has 2 questions explicitly mapped to that domain.
+- The current combined app pool therefore has only 2 explicitly mapped anti-radicalism questions.
+
+The decree does not establish a required quota for each subdomain, so this is recorded as a coverage and variety gap, not a formal claim of regulatory non-compliance. A dedicated anti-radicalism practice set should be authored and reviewed before describing domain coverage as balanced.
+
+### 7.6 Explanation coverage
+
+At application load order, five TWK items have A–E option explanations and all 450 TKP items have A–E score rationales: 455 of 1,100 items (41%). The remaining 645 objective items (295 TWK and 350 TIU) have a main explanation, but not five item-specific option explanations.
+
+The main explanation field contains 389 distinct texts. 91 texts are reused across 802 records, generally across contextual variants of a shared archetype. This may be acceptable for a shared concept only where the explanation still addresses the facts of the particular scenario. A contextualisation pass remains required.
+
+### 7.7 Specific TWK source-review holds
+
+The TWK bank is scenario-based and mostly applies broad constitutional and civic principles. The following themes should not be treated as legally certified until their source notes and wording are checked against the current law text:
+
+- limits on constitutional rights and emergency restrictions (TWK-026 family);
+- public information disclosure versus protected personal data (TWK-027 family);
+- regional authority and division of government affairs (TWK-008 family);
+- gratification and reporting mechanisms (TWK-013 family);
+- Bahasa Indonesia requirements in official correspondence (TWK-015, TWK-020 families).
+
+Do not add an article number or legal deadline to these rationales unless it has been checked against the exact applicable government source.
+
+## 8. Revised release decision
+
+Batch 02 remains review_required.
+
+**Suitable to continue internal Preview testing:** structural checks, the reviewed TIU calculations and logic families, TWK distractor-bias correction, and internal TKP score-array consistency.
+
+**Not ready to describe as final:** independent legal/factual verification of all TWK claims, item-specific explanations for the remaining 645 objective items, stronger contextual variation and distractor plausibility, anti-radicalism coverage, independent TKP scoring review, and psychometric validation.
+
+No government body has endorsed this bank. The questions and editorial score ladders are independently authored learning material mapped to the official framework.
