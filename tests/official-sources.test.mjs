@@ -57,3 +57,59 @@ test("the 1,100-question Batch 02 bank is disclosed as independent and still und
   assert.match(bank.editorial_notice, /Bukan soal resmi/);
   assert.match(app, /isi bank editorial masih ditinjau bertahap/);
 });
+
+
+test("the full Batch 02 bank passes substantive structural and bias regression checks", () => {
+  const context = { window: {} };
+  const load = (path) => vm.runInNewContext(read(path), context, { filename: path });
+  load("question-bank/batch-02.js");
+  load("question-bank/batch-02-editorial-explanations.js");
+  load("question-bank/batch-02-tkp-calibration.js");
+  load("question-bank/batch-02-tkp-calibration-rest.js");
+
+  const questions = context.window.SKD_BATCH_02.questions;
+  assert.equal(questions.length, 1100);
+  assert.equal(new Set(questions.map((question) => question.id)).size, 1100);
+
+  const normalize = (value) => String(value || "").replace(/\\s+/g, " ").trim().toLowerCase();
+  assert.equal(new Set(questions.map((question) => normalize(question.q))).size, 1100);
+
+  const twk = questions.filter((question) => question.id.includes("-TWK-"));
+  const tiu = questions.filter((question) => question.id.includes("-TIU-"));
+  const tkp = questions.filter((question) => question.id.includes("-TKP-"));
+  assert.equal(twk.length, 300);
+  assert.equal(tiu.length, 350);
+  assert.equal(tkp.length, 450);
+
+  for (const question of twk) {
+    assert.ok(Number.isInteger(question.a) && question.a >= 0 && question.a < 5, question.id + " answer key");
+    const keyedLength = question.o[question.a].length;
+    const longestDistractor = Math.max(...question.o.filter((_, index) => index !== question.a).map((option) => option.length));
+    assert.ok(keyedLength < longestDistractor, question.id + " must not expose the answer as the uniquely longest option");
+  }
+
+  for (const question of tiu) {
+    assert.ok(Number.isInteger(question.a) && question.a >= 0 && question.a < 5, question.id + " answer key");
+  }
+
+  const calibrated = questions.filter((question) => question.k === "pel" || question.k === "pro" ||
+    question.k === "jej" || question.k === "tik" || question.k === "sos");
+  assert.equal(calibrated.length, 450);
+  for (const question of calibrated) {
+    assert.deepEqual([...question.scores].sort((a,b) => a-b), [1,2,3,4,5], question.id + " score ladder");
+    for (let index = 0; index < 5; index += 1) {
+      const rationale = question.score_rationales?.["ABCDE"[index]];
+      assert.ok(typeof rationale === "string" && rationale.startsWith("Skor " + question.scores[index] + " —"),
+        question.id + " option " + "ABCDE"[index] + " rationale must match score");
+    }
+  }
+
+  const correctedAnalogy = questions.find((question) => question.id === "SKD26-SET07-TIU-032");
+  assert.ok(correctedAnalogy);
+  assert.match(correctedAnalogy.q, /↑ berubah menjadi/);
+  assert.equal(correctedAnalogy.o[correctedAnalogy.a], "↘");
+  assert.match(correctedAnalogy.p, /135° searah jarum jam/);
+
+  const antiRadicalismCount = questions.filter((question) => question.k === "rad").length;
+  assert.equal(antiRadicalismCount, 0, "Batch 02 coverage gap must remain visible until an approved item set is added");
+});
