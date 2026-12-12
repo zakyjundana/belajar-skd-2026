@@ -63,7 +63,7 @@ test("TIU option notes distinguish syllogism errors and avoid unit duplication",
   assert.match(syllogismNotes.E, /mengubah kuantor “sebagian” menjadi “semua”/);
 
   const negativeSyllogism = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-020");
-  assert.match(negativeSyllogism.option_explanations.D, /dua premis telah membentuk rantai/);
+  assert.match(negativeSyllogism.option_explanations.D, /hubungan tidak diketahui, padahal dua premis telah membentuk rantai/);
   assert.match(negativeSyllogism.option_explanations.E, /Membalik arah hubungan/);
 
   const workRate = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-015");
@@ -71,4 +71,11 @@ test("TIU option notes distinguish syllogism errors and avoid unit duplication",
 
   const matrix = bank.questions.find((q) => q.id === "SKD26-SET01-TIU-035");
   assert.match(matrix.option_explanations.B, /siklus simbolnya adalah/);
+});
+
+test("a negative universal conclusion rejects positive claims about the same relation", () => {
+  const q = bank.questions.find((item) => item.id === "SKD26-SET01-TIU-020");
+  assert.match(q.option_explanations.B, /bertentangan langsung dengan kesimpulan/);
+  assert.match(q.option_explanations.C, /bertentangan langsung dengan kesimpulan/);
+  assert.match(q.option_explanations.E, /membalik arah hubungan/);
 });
