@@ -22,6 +22,10 @@ Materi menilai perilaku, bukti, keselamatan, penghormatan hak, dan prosedur yang
 
 Setiap item memiliki lima opsi dengan skor 1–5 dan pembahasan A–E. Seluruh urutan skor merupakan **rubrik editorial internal** untuk latihan, bukan kunci skor resmi BKN/PANRB. KepmenPANRB No. 674 Tahun 2026 memberi kerangka kompetensi dan rentang skor TKP, tetapi tidak memberikan skor resmi per opsi bagi soal orisinal ini.
 
+## Materi pembelajaran
+
+Bagian materi TKP Anti Radikalisme pada aplikasi juga sudah diperluas. Materi membahas definisi kompetensi menurut kerangka resmi, indikator perilaku yang relevan, pembedaan kritik/aksi damai dari ajakan kekerasan, tindakan aman berbasis bukti, dan larangan profiling atau main hakim sendiri. Materi secara eksplisit menyatakan bahwa skor A–E adalah rubrik editorial internal, bukan kunci skor resmi.
+
 ## Integrasi teknis
 
 - File: `question-bank/anti-radicalism-practice.js`
