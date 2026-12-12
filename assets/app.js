@@ -42,7 +42,14 @@ jej:{r:['Membangun dan memelihara relasi kerja, berbagi informasi, kolaborasi li
 sos:{r:['Menghargai keberagaman, mudah beradaptasi dengan lingkungan baru, tidak diskriminatif.'],t:'Skor tertinggi: aktif berbaur dan menghormati perbedaan, bukan sekadar toleran pasif.'},
 tik:{r:['Fokus 2026: <b>adaptasi terhadap perkembangan</b> TIK, misalnya aplikasi baru, layanan digital, AI, keamanan data.','Sikap ideal: mau belajar cepat, menjaga kerahasiaan data, memakai teknologi untuk meningkatkan layanan.'],t:'Pilih respons yang antusias belajar dan juga memperhatikan keamanan data dan aturan.'},
 pro:{r:['Bekerja sesuai standar, tanggung jawab, tuntas, terus mengembangkan diri, memisahkan urusan pribadi dan pekerjaan.'],t:'Skor 5: menyelesaikan tugas dengan kualitas terbaik tanpa melanggar aturan atau mengorbankan tim.'},
-rad:{r:['Menolak paham kekerasan dan intoleransi, setia pada Pancasila, menangkal hoaks dan ujaran kebencian.'],t:'Pilih tindakan yang tegas menolak radikalisme tapi tetap persuasif dan lewat jalur resmi.'}
+rad:{r:[
+ 'Kerangka kompetensi resmi SKD (KepmenPANRB Nomor 674 Tahun 2026, Lampiran II) menempatkan Anti Radikalisme sebagai kemampuan berpikir dan bertindak bijak, menolak kekerasan atau pemaksaan kehendak, serta menghormati perbedaan yang tidak bertentangan dengan ideologi bangsa.',
+ 'Fokus pada perilaku dan tindakan: ajakan kekerasan, intimidasi, pengucilan, diskriminasi, perekrutan untuk melakukan kekerasan, atau fasilitasi serangan. Periksa bukti dan konteks sebelum menyimpulkan adanya ancaman.',
+ 'Kritik terhadap kebijakan, perbedaan pendapat, aksi damai, keyakinan agama, etnis, pakaian, atau identitas pribadi bukan indikator otomatis radikalisme. Hindari profiling dan jangan memberi label berdasarkan identitas atau pendapat semata.',
+ 'Respons yang aman: hentikan atau jangan perluas penyebaran konten berbahaya, simpan bukti seperlunya, verifikasi informasi melalui sumber tepercaya, dukung pihak terdampak, dan laporkan ancaman konkret melalui kanal yang berwenang.',
+ 'Jangan melakukan main hakim sendiri, ancaman balasan, penyebaran ulang materi kebencian, doxing, pengawasan tanpa dasar, atau konfrontasi berisiko. Utamakan keselamatan, privasi, dialog setara, dan tindakan sesuai kewenangan.',
+ 'Untuk soal TKP, tindakan paling kuat biasanya aktif mencegah bahaya, berbasis fakta, menghormati hak semua pihak, proporsional, dan memastikan tindak lanjut. Skor 1–5 pada soal latihan ini adalah rubrik editorial internal, bukan kunci skor resmi BKN/PANRB.'
+ ],t:'Bedakan kritik damai dari ajakan kekerasan. Pilih tindakan yang melindungi keselamatan dan hak, berbasis bukti, tidak diskriminatif, serta melalui jalur yang berwenang. Rujukan kompetensi: KepmenPANRB No. 674/2026; bukan kunci resmi per opsi.'}
 };
 const OLD={kon:'Pilar Negara',bhs:'Bahasa Negara',ind:'Analogi: 2 Kata, Kalimat',fma:'Ketidaksamaan',tik:'Teknologi Informasi dan Komunikasi'};
 
