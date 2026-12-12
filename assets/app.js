@@ -689,7 +689,7 @@ function build(){const tw=shuf(TOP.TWK.flatMap(t=>pool(t.k))).slice(0,30).map(in
  const tp=shuf(TOP.TKP.flatMap(t=>pool(t.k))).slice(0,45).map(inst);
  return[...tw.map(x=>({...x,s:'TWK'})),...ti.map(x=>({...x,s:'TIU'})),...tp.map(x=>({...x,s:'TKP'}))]}
 function buildPilot(){
- const take=(items,n,s)=>{const unique=new Map();for(const item of items){if(item&&typeof item.id==='string'&&item.id.trim())unique.set(item.id,item)}return shuf([...unique.values()]).slice(0,n).map(item=>({...inst(item),s}))};
+ const take=(items,n,s)=>shuf(window.SKD_PILOT_CAPTURE.selectUniqueItems(items,n)).map(item=>({...inst(item),s}));
  const tw=take(TOP.TWK.flatMap(t=>pool(t.k)),30,'TWK');
  const ti=[];for(const [k,n] of Object.entries(COMP.TIU))ti.push(...take(pool(k),n,'TIU'));
  const tp=take(TOP.TKP.flatMap(t=>pool(t.k)),45,'TKP');
