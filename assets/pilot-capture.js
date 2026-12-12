@@ -24,6 +24,11 @@
     }
   }
 
+  function resetParticipantId() {
+    try { localStorage.removeItem(STORAGE_KEY); } catch {}
+    return participantId();
+  }
+
   function csvCell(value) {
     const text = String(value ?? "");
     return /[",\r\n]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
@@ -74,5 +79,5 @@
     return { rowCount: payload.rowCount, filename: payload.filename };
   }
 
-  window.SKD_PILOT_CAPTURE = { createCsv, download };
+  window.SKD_PILOT_CAPTURE = { createCsv, download, resetParticipantId };
 })();
