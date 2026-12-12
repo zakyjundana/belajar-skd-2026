@@ -108,7 +108,7 @@ q('ind','Kota P dan kota Q memiliki jumlah penduduk, iklim, dan pola transportas
 q('ind','Data lima tahun menunjukkan pengajuan izin usaha selalu meningkat pada bulan setelah sosialisasi daring dilakukan. Pernyataan yang paling tepat adalah ...',['Sosialisasi daring kemungkinan berkaitan dengan kenaikan pengajuan izin','Sosialisasi daring adalah satu-satunya penyebab kenaikan','Pengajuan izin tidak akan naik tanpa sosialisasi','Sosialisasi tatap muka tidak ada gunanya','Kenaikan pengajuan terjadi secara kebetulan setiap tahun'],0,'Pola berulang menunjukkan hubungan, tetapi tidak membuktikan penyebab tunggal.');
 
 // TIU numerik: perbandingan kuantitatif mengikuti deskripsi KepmenPANRB 674/2026.
-// Soal kuantitatif editorial berada pada bank latihan; tidak memakai format kecukupan data.
+// Soal kuantitatif editorial berada pada bank latihan; dipetakan ke kompetensi perbandingan kuantitatif.
 
 // TIU numerik: soal cerita tabel pernyataan
 const tb=(h,rows)=>'<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>';
