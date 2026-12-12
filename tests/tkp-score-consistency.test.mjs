@@ -82,7 +82,7 @@ test("the remaining 18 archetypes receive 180 calibrated variants and 900 A–E 
     const variants = batch02.questions.filter(question => question.id.endsWith("-TKP-"+suffix));
     assert.equal(variants.length, 10, "TKP-"+suffix+" must have ten contextual variants");
     for (const question of variants) {
-      assert.deepEqual(question.scores.slice().sort((a,b)=>a-b), [1,2,3,4,5]);
+      assert.deepEqual(Array.from(question.scores).sort((a,b)=>a-b), [1,2,3,4,5]);
       assert.deepEqual(Object.keys(question.score_rationales).sort(), ["A","B","C","D","E"]);
       question.scores.forEach((score,index) => {
         assert.ok(question.score_rationales["ABCDE"[index]].startsWith("Skor "+score+" —"));
