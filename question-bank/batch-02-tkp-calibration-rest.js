@@ -552,9 +552,16 @@
     const matches=questions.filter(q=>q.id.endsWith("-"+archetype));
     if(matches.length!==10)throw new Error(archetype+" must have ten contextual variants; found "+matches.length);
     for(const q of matches){
-      if(q.score_rationales)throw new Error("Refusing to overwrite TKP rationale "+q.id);
       if(!Array.isArray(q.o)||q.o.length!==5||!Array.isArray(q.scores)||q.scores.length!==5) {
         throw new Error("Invalid options or scores: "+q.id);
+      }
+      if(q.score_rationales) {
+        for(let index=0;index<5;index++) {
+          const oldNote=q.score_rationales["ABCDE"[index]];
+          if(typeof oldNote!=="string"||!oldNote.startsWith("Skor "+q.scores[index]+" —")) {
+            throw new Error("Existing rationale does not match its original score: "+q.id+" / option "+"ABCDE"[index]);
+          }
+        }
       }
       const scores=[],notes={};
       q.o.forEach((option,index)=>{
