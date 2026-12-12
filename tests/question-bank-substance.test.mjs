@@ -65,10 +65,10 @@ test("every TIU story work-rate question matches combined-rate arithmetic", () =
   const items = questions.filter(question => question.k === "cer" && /bekerja bersama dengan laju tetap/.test(question.q));
   assert.equal(items.length, 40);
   for (const question of items) {
-    const match = question.q.match(/(?:tim|kelompok|regu|operator|unit) A menyelesaikan pekerjaan dalam (\d+) hari dan (?:tim|kelompok|regu|operator|unit) B dalam (\d+) hari/i);
+    const match = question.q.match(/^(.+?) A menyelesaikan pekerjaan dalam (\d+) hari dan \1 B dalam (\d+) hari/i);
     assert.ok(match, question.id + " must state two work rates");
-    const a = Number(match[1]);
-    const b = Number(match[2]);
+    const a = Number(match[2]);
+    const b = Number(match[3]);
     const expected = Number((a * b / (a + b)).toFixed(2));
     const selected = Number(String(question.o[question.a]).replace(",", ".").match(/[\d.]+/)?.[0]);
     assert.equal(selected, expected, question.id + " answer must equal combined-rate time");
