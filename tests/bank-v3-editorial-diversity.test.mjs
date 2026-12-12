@@ -9,16 +9,16 @@ const readJson = async (path) => JSON.parse(await readText(path));
 const normalize = (value) => String(value ?? "")
   .normalize("NFKC")
   .trim()
-  .replace(/\\s+/g, " ")
+  .replace(/\s+/g, " ")
   .toLocaleLowerCase("id-ID");
 
 function uniquePrompts(items, getPrompt, label) {
   const seen = new Map();
   for (const item of items) {
     const prompt = normalize(getPrompt(item));
-    assert.ok(prompt, `${label}: empty prompt ${item.id}`);
+    assert.ok(prompt, label + ": empty prompt " + item.id);
     const firstId = seen.get(prompt);
-    assert.equal(firstId, undefined, `${label}: duplicate prompt in ${firstId} and ${item.id}`);
+    assert.equal(firstId, undefined, label + ": duplicate prompt in " + firstId + " and " + item.id);
     seen.set(prompt, item.id);
   }
 }
@@ -77,23 +77,23 @@ test("all ten source figural matrices are synchronized to Batch 02 with valid ke
   assert.equal(sourceMatrices.length, 10);
 
   for (const question of sourceMatrices) {
-    const rows = question.question.split("\\n").slice(1, 4)
-      .map((line) => line.trim().split(/\\s+/));
+    const rows = question.question.split("\n").slice(1, 4)
+      .map((line) => line.trim().split(/\s+/));
     assert.equal(rows.length, 3, question.id);
     assert.ok(rows.every((row) => row.length === 3), question.id);
+    assert.equal(new Set(rows[0]).size, 3, question.id);
+    assert.equal(new Set(rows[1]).size, 3, question.id);
+    assert.equal(new Set(rows[2].filter((symbol) => symbol !== "?")).size, 2, question.id);
 
-    const symbols = [...new Set(rows.flat().filter((symbol) => symbol !== "?"))];
-    assert.equal(symbols.length, 3, question.id);
-    for (const row of rows) {
-      assert.equal(new Set(row.filter((symbol) => symbol !== "?")).size, 3, question.id);
-    }
+    // The second and third rows each shift the first row one position to the left.
+    assert.deepEqual(rows[1], [rows[0][1], rows[0][2], rows[0][0]], question.id);
+    assert.equal(rows[2][0], rows[0][2], question.id);
+    assert.equal(rows[2][1], rows[0][0], question.id);
 
-    const missingInLastRow = symbols.find((symbol) => !rows[2].includes(symbol));
-    const missingInLastColumn = symbols.find((symbol) => !rows.slice(0, 2).some((row) => row[2] === symbol));
-    assert.equal(missingInLastRow, missingInLastColumn, question.id);
-
+    const missing = rows[0][1];
+    assert.equal(rows[2][2], "?", question.id);
     const correctOption = question.options.find((option) => option.key === question.answer)?.text;
-    assert.equal(correctOption, missingInLastRow, question.id);
+    assert.equal(correctOption, missing, question.id);
 
     const batchItem = batchById.get(question.id);
     assert.ok(batchItem, question.id);
@@ -101,5 +101,8 @@ test("all ten source figural matrices are synchronized to Batch 02 with valid ke
     assert.equal(batchItem.a, "ABCDE".indexOf(question.answer), question.id);
     assert.equal(batchItem.p, question.explanation, question.id);
     assert.match(batchItem.q, /<table><tbody>/, question.id);
+    for (const symbol of rows.flat().filter((value) => value !== "?")) {
+      assert.ok(batchItem.q.includes("<td>" + symbol + "</td>"), question.id + ": missing " + symbol);
+    }
   }
 });
