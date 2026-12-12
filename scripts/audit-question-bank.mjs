@@ -42,6 +42,13 @@ function loadBank(path) {
     vm.runInNewContext(calibrationSource, context, {
       filename: "question-bank/batch-02-tkp-calibration.js"
     });
+    const remainingCalibrationSource = readFileSync(
+      new URL("../question-bank/batch-02-tkp-calibration-rest.js", import.meta.url),
+      "utf8"
+    );
+    vm.runInNewContext(remainingCalibrationSource, context, {
+      filename: "question-bank/batch-02-tkp-calibration-rest.js"
+    });
   }
 
   return bank;
