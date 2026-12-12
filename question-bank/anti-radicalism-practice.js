@@ -10,6 +10,7 @@ window.SKD_ANTI_RAD_PRACTICE = {
   content_review_status: "review_required",
   editorial_notice: "Materi latihan orisinal yang dipetakan ke domain Anti Radikalisme pada kerangka resmi SKD. Bukan soal resmi BKN/PANRB dan skor A–E adalah rubrik editorial, bukan kunci skor resmi pemerintah. Penilaian menitikberatkan penolakan kekerasan, penghormatan hak, verifikasi fakta, keselamatan, dan mekanisme yang sah.",
   question_count: 20,
+  distribution: { TWK: 0, TIU: 0, TKP: 20 },
   questions: [
   {
     "id": "RAD-PR-001",
